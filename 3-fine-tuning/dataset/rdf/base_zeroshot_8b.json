@@ -1,0 +1,182 @@
+[
+  {
+    "id": 1,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 2,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n:Teks_Berita :memilikisentimen :Sentimen_Positif .\n:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .\n:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .\n:Sentimen_Positif :sentimen :Virus_Cacar_Monyet .\n:Kutipan_1 :pernyataan :Pj_Gubernur_Dki_Jakarta_Heru_Budi_Hartono .\n:Kutipan_2 :pernyataan :Ngabila_Salama .\n:Kronologi_1 :berakhirDengan :Kronologi_2 .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n\n:Sentimen_Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif: Pelacakan/tracing dilakukan untuk mencegah penyebaran virus cacar monyet, serta penyediaan vaksin dan pengawatan bagi mereka yang terinfeksi.\"\"\" .\n\n:Kutipan_1 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Dinas Kesehatan DKI Jakarta melakukan tracing ketat terhadap kelompok-kelompok tertentu.\"\"\"\" .\n\n:Kutipan_2 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Semua bergejala ringan, semua tertular dari kontak seksual, semua laki-laki usia 25-50 tahun.\"\"\"\" .\n\n:Kronologi_1 rdf:type :Chronology ;\n    rdfs:label \"\"\"Bulan Agustus 2022: Kasus cacar monyet pertama kali ditemukan\"\"\" .\n\n:Kronologi_2 rdf:type :Chronology ;\n    rdfs:label \"\"\"Saat ini: Ada 25 kasus positif aktif cacar monyet di Jakarta\"\"\" .\n"
+  },
+  {
+    "id": 3,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 4,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n:Teks_Berita :memilikisentimen :Sentimen_Positif .\n:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .\n:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .\n:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .\n:What :merujuk_pada :Pembangunan_Di_Papua .\n:Who :merujuk_pada :Joko_Widodo, :Yosohua_Amsal_Maniani_Kena .\n:When :merujuk_pada :Rabu_2211 .\n:Where :merujuk_pada :Ballroom_Padaido_Swiss-belhotel .\n:Why :merujuk_pada :Untuk_Mencari_Solusi_Atas_Masalah_Pembangunan_Di_Papua .\n:How :merujuk_pada :Melalui_Diskusi_Dan_Saran-saran_Dari_Joko_Widodo .\n:Sentimen_Positif :sentimen :Yosohua_Amsal_Maniani_Kena .\n:Kutipan_1 :pernyataan :Sama_Bangun_Papua .\n:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .\n:Kronologi_2 :berakhirDengan :Kronologi_3 .\n:Yosohua_Amsal_Maniani_Kena :bertanya :Joko_Widodo_Tentang_Cara_Membangun_Papua .\n:Joko_Widodo :memberikanSaran :Yosohua_Amsal_Maniani_Kena .\n:Joko_Widodo :memuji :Pertanyaan_Yosohua_Amsal_Maniani_Kena .\n:Joko_Widodo :memberikanHadiah :Yosohua_Amsal_Maniani_Kena .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n\n:What rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"What\"\"\" .\n\n:Who rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Who\"\"\" .\n\n:When rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"When\"\"\" .\n\n:Where rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Where\"\"\" .\n\n:Why rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Why\"\"\" .\n\n:How rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"How\"\"\" .\n\n:Sentimen_Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif: Joko Widodo menghargai dan menerima pertanyaan Yosohua Amsal Maniani Kena dengan baik.\"\"\" .\n\n:Kutipan_1 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Dimulai dari mana? Dimulai dari belajar, kalau anak-anak belajar semuanya. Belajar-anak-anak tugasnya belajar, dimulai dari situ. Anak-anak belajar, nanti pintar semuanya bersama\"\"\" .\n\n:Kutipan_2 rdf:type :Quotes ;\n    rdfs:label \"\"\"Joko Widodo\"\"\" .\n\n:Kronologi_1 rdf:type :Chronology ;\n    rdfs:label \"\"\"Kunjungan Joko Widodo ke Papua\"\"\" .\n\n:Kronologi_2 rdf:type :Chronology ;\n    rdfs:label \"\"\"Diskusi Joko Widodo dengan perwakilan siswa SD dan SMP Kabupaten Biak Numfor\"\"\" .\n\n:Kronologi_3 rdf:type :Chronology ;\n    rdfs:label \"\"\"Pertanyaan Yosohua Amsal Maniani Kena kepada Joko Widodo\"\"\" .\n"
+  },
+  {
+    "id": 5,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .\n:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .\n:Teks_Berita :memilikikronologi :Kronologi_1 .\n:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .\n:What :merujuk_pada :Meninggal_Dunia_Akibat_Gigitan_Anjing .\n:Who :merujuk_pada :Anak_Dan_Balita, :Dewasa .\n:When :merujuk_pada :Sepanjang_Bulan_Januari-november_2023 .\n:Where :merujuk_pada :Nusa_Tenggara_Timur_Ntt, :Pulau_Flores, :Pulau_Timor .\n:Why :merujuk_pada :Karena_Sangat_Dekat_Dan_Rentan_Dengan_Anjing .\n:How :merujuk_pada :Melalui_Gigitan_Anjing .\n:Sentimen_Positif :sentimen :Korban .\n:Sentimen_Netral :sentimen :Korban .\n:Kutipan_1 :pernyataan :Ruth_Laiskodat .\n:Kutipan_2 :pernyataan :Ruth_Laiskodat .\n:Anak_Dan_Balita :menjadiKorban :Gigitan_Anjing .\n:Anak_Dan_Balita :memilikiUsiaTertentu :0-4_Tahun_5-9_Tahun_10-14_Tahun_15-19_Tahun .\n:Dewasa :memilikiUsiaTertentu :24_Tahun_Hingga_64_Tahun .\n:Kepala_Dinas_Kesehatan_Kependudukan_Dan_Pencatatan_Sipil_Provinsi_Nusa_Tenggara_Timur_Ruth_Laiskodat :memberikanInformasi :Tentang_Korban-korban .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n\n:What rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"What\"\"\" .\n\n:Who rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Who\"\"\" .\n\n:When rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"When\"\"\" .\n\n:Where rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Where\"\"\" .\n\n:Why rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Why\"\"\" .\n\n:How rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"How\"\"\" .\n\n:Sentimen_Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif: Informasi tentang korban-korban dan upaya penyampaian informasi oleh kepala dinas kesehatan.\"\"\" .\n\n:Sentimen_Netral rdf:type :Sentiment ;\n    rdfs:label \"\"\"Netral: Data statistik tentang korban-korban dan distribusi usia mereka.\"\"\" .\n\n:Kutipan_1 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"17 korban tersebut, tiga orang adalah balita berusia antara tiga tahun hingga empat tahun.\"\"\"\" .\n\n:Kutipan_2 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Jadi yang paling banyak itu anak-anak umur 5 sampai 9 tahun,\"\"\"\" .\n\n:Kronologi_1 rdf:type :Chronology ;\n    rdfs:label \"\"\"\"\"\" .\n"
+  },
+  {
+    "id": 6,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n:Teks_Berita :memilikisentimen :Sentimen_Netral .\n:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3 .\n:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .\n:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .\n:What :merujuk_pada :Terjadinya_Kecelakaan_Pesawat .\n:Who :merujuk_pada :Tetapi_Beberapa_Orang_Telah_Melapor, :Tidak_Diketahui_Jumlah_Awak .\n:When :merujuk_pada :16_November, :Belum_Diketahui_Tanggal_Pasti, :Tapi_Kejadian_Terjadi_Di_Hari_Yang_Sama_Kamis .\n:Where :merujuk_pada :Jawa_Timur, :Wilayah_Pasuruan .\n:Why :merujuk_pada :Penyebab_Kecelakaan_Belum_Diketahui .\n:How :merujuk_pada :Belum_Diketahui_Cara_Kecelakaan_Terjadi .\n:Kutipan_1 :pernyataan :Marsekal_Fadjar_Prasetyo .\n:Kutipan_2 :pernyataan :Irsya_Priyongko .\n:Kutipan_3 :pernyataan :Hendra .\n:Kronologi_1 :berakhirDengan :Kronologi_2 .\n:Ksau :memiliki :Pesawat_Milik_Tni_Au .\n:Ksau :melibatkan :Kapten_Dam_Vbrawijaya_Kolonel_Inf_Rendra_Dwi_Ardhani .\n:Irsya_Priyongko :memberikanInformasi :Polsek .\n:Polsek :menerimaInformasi :Irsya_Priyongko .\n:Bb_Tnbts :memiliki :Petugas .\n:Petugas :memberikanInformasi :Bb_Tnbts .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n\n:What rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"What\"\"\" .\n\n:Who rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Who\"\"\" .\n\n:When rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"When\"\"\" .\n\n:Where rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Where\"\"\" .\n\n:Why rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Why\"\"\" .\n\n:How rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"How\"\"\" .\n\n:Sentimen_Netral rdf:type :Sentiment ;\n    rdfs:label \"\"\"Netral: Informasi tentang kecelakaan pesawat masih dalam proses investigasi.\"\"\" .\n\n:Kutipan_1 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Betul. Ada dua (pesawat jatuh)\"\"\"\" .\n\n:Kutipan_2 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Anggota Polsek infonya baru ditemukan satu pesawat\"\"\"\" .\n\n:Kutipan_3 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Kalau Informasi dari rekan-rekan di lapangan memang ada pesawat jatuh di dekat desa Kedawung, Puspo, Kabupaten Pasuran\"\"\"\" .\n\n:Kronologi_1 rdf:type :Chronology ;\n    rdfs:label \"\"\"Kejadian 1: Jurnalisme Irsya Priyongko melaporkan bahwa salah satu pesawat sudah ditemukan\"\"\" .\n\n:Kronologi_2 rdf:type :Chronology ;\n    rdfs:label \"\"\"Kejadian 2: Laporan dari Polsek menyatakan bahwa mereka baru saja menemukan satu pesawat\"\"\" .\n"
+  },
+  {
+    "id": 7,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 8,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 9,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .\n:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3 .\n:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .\n:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .\n:What :merujuk_pada :Penutupan_Jalan_Mh_Thamrin-jalan_Sudirman_Selama_Pelaksanaan_Car_Free_Night .\n:Who :merujuk_pada :Penduduk_Dki_Jakarta, :Pengguna_Jalan .\n:When :merujuk_pada :Malam_Perayaan_Tahun_Baru_2024, :Minggu_3112 .\n:Where :merujuk_pada :Dki_Jakarta, :Jalan_Mh_Thamrin-jalan_Sudirman .\n:Why :merujuk_pada :Untuk_Meningkatkan_Kenyamanan_Dan_Keamanan_Pengguna_Jalan .\n:How :merujuk_pada :Melalui_Penutupan_Jalan_Dan_Operasional_Transportasi_Umum_Yang_Efektif .\n:Sentimen_Positif :sentimen :Pengguna_Jalan .\n:Kutipan_1 :pernyataan :Kombes_Latif_Usman .\n:Kutipan_2 :pernyataan :Kombes_Latif_Usman .\n:Kutipan_3 :pernyataan :Kombes_Latif_Usman .\n:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .\n:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .\n:Kronologi_3 :berakhirDengan :Kronologi_4 .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n\n:What rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"What\"\"\" .\n\n:Who rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Who\"\"\" .\n\n:When rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"When\"\"\" .\n\n:Where rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Where\"\"\" .\n\n:Why rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"Why\"\"\" .\n\n:How rdf:type :5W1H_Elemen ;\n    rdfs:label \"\"\"How\"\"\" .\n\n:Sentimen_Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif: Pelaksanaan Car Free Night dapat meningkatkan kenyamanan dan keamanan pengguna jalan.\"\"\" .\n\n:Sentimen_Netral rdf:type :Sentiment ;\n    rdfs:label \"\"\"Netral: Informasi tentang penutupan jalan dan operasional transportasi umum disampaikan dengan jelas.\"\"\" .\n\n:Kutipan_1 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Tentunya rekayasa akan kita lakukan nanti.\"\"\"\" .\n\n:Kutipan_2 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Penutupan car free night akan kita mulai dari jam 18.00.\"\"\"\" .\n\n:Kutipan_3 rdf:type :Quotes ;\n    rdfs:label \"\"\"\"Kalau memang Bundaran HI sudah penuh pasti akan kita mainkan sampai Semanggi.\"\"\"\" .\n\n:Kronologi_1 rdf:type :Chronology ;\n    rdfs:label \"\"\"1. Pemprov DKI Jakarta mengumumkan pelaksanaan Car Free Night di Jalan M.H. Thamrin-Jalan Sudirman pada malam perayaan tahun baru 2024.\"\"\" .\n\n:Kronologi_2 rdf:type :Chronology ;\n    rdfs:label \"\"\"2. Kombes Latif Usman menjelaskan bahwa penutupan jalan akan dimulai pada pukul 18.00 WIB.\"\"\" .\n\n:Kronologi_3 rdf:type :Chronology ;\n    rdfs:label \"\"\"3. Operasional MRT dan TransJakarta akan tetap berlangsung secara normal.\"\"\" .\n\n:Kronologi_4 rdf:type :Chronology ;\n    rdfs:label \"\"\"4. Apabila terjadi kepadatan masyarakat di Bundaran HI, operasional TransJakarta akan dihentikan hingga Semanggi.\"\"\" .\n"
+  },
+  {
+    "id": 10,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 11,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 12,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 13,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 14,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 15,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Teks_Berita :memiliki5w1h :Node_5W1H .\n\n# Definisi Node Non-Entity\n:Node_5W1H rdf:type :5W1H_Utama ;\n    rdfs:label \"\"\"5W1H\"\"\" .\n"
+  },
+  {
+    "id": 16,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 17,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Penelitian :memilikiMasalah :Masalah_Penelitian .\n:Penelitian :bertopik :Topik_Penelitian .\n:Penelitian :berjudul :Judul_Penelitian .\n:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .\n:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .\n:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .\n\n# Definisi Node Non-Entity\n:Masalah_Penelitian rdf:type :Problem ;\n    rdfs:label \"\"\"Mempertimbangkan variasi parameter-orbit bintang yang mengelilingi lubang hitam di galaksi SgrA, serta meningkatkan pemahaman tentang dinamika galaksi tersebut.\"\"\" .\n\n:Topik_Penelitian rdf:type :Topic ;\n    rdfs:label \"\"\"Ilmu Astronomi dan Fisika Bintang\"\"\" .\n\n:Judul_Penelitian rdf:type :Title ;\n    rdfs:label \"\"\"Tidak disebutkan secara spesifik, tetapi dapat diasumsikan bahwa judul penelitian adalah \"Parameter Orbit Bintang Mengelilingi Lubang Hitam di Galaksi SgrA\"\"\"\" .\n\n:Metodologi_Penelitian rdf:type :Methodology ;\n    rdfs:label \"\"\"Data dari penelitian sebelumnya digunakan untuk menghitung rata-rata dan akurasi pengukuran parameter-orbit bintang.\"\"\" .\n\n:Sumber_Data_Penelitian rdf:type :DataSource ;\n    rdfs:label \"\"\"Data dari penelitian sebelumnya (tidak disebutkan secara spesifik).\"\"\" .\n\n:Indikator_Evaluasi rdf:type :EvaluationIndicator ;\n    rdfs:label \"\"\"Tidak disebutkan secara spesifik.\"\"\" .\n"
+  },
+  {
+    "id": 18,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 19,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 20,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 21,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 22,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 23,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 24,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 25,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 26,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 27,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 28,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 29,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 30,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+    {
+    "id": 31,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Perusahaan_Saudi_Aramco .\n:Unggahan :memilikitopik :Topik .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Permasalahan hidup\"\"\" .\n"
+  },
+  {
+    "id": 32,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Pelaku .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Netral .\n:Netral :memilikiAlasan :Pertanyaan_Ini_Bertujuan_Untuk_Menggali_Informasi_Tentang_Hal_Tertentu_Bukan_Sebagai_Pengutipan_Pendapat .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Pengembangan kasus hukum\"\"\" .\n\n:Netral rdf:type :Sentiment ;\n    rdfs:label \"\"\"Netral\"\"\" .\n\n:Pertanyaan_Ini_Bertujuan_Untuk_Menggali_Informasi_Tentang_Hal_Tertentu_Bukan_Sebagai_Pengutipan_Pendapat rdf:type :Sentiment ;\n    rdfs:label \"\"\"Pertanyaan ini bertujuan untuk menggali informasi tentang hal tertentu bukan sebagai pengutipan pendapat.\"\"\" .\n"
+  },
+  {
+    "id": 33,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Rekan_Kerja .\n:Rekan_Kerja :memiliki :Kelahiran_2004, :Kelahiran_2005 .\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 34,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 35,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 36,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Ayam .\n:Unggahan :memilikisentimen :Positif .\n:Positif :memilikiAlasan :Penyebutan_Kata-kata_Seperti_Mengindikasikan_Bahwa_Penulis_Memiliki_Sisi_Positif_Terhadap_Kejadian_Tersebut_Selain_Itu_Adanya_Ungkapan_Aku_Jadi_Bisa_Icip_Juga_Memberikan_Kesan_Positif .\n:Ayam :terkaitDengan :Korea .\n:Ayam :tersediaDi :Jakarta .\n:Penggemar_Drama :dipengaruhiOleh :Drakor_Goblin_Dan_Crash_Landing_On_You .\n\n# Definisi Node Non-Entity\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:Penyebutan_Kata-kata_Seperti_Mengindikasikan_Bahwa_Penulis_Memiliki_Sisi_Positif_Terhadap_Kejadian_Tersebut_Selain_Itu_Adanya_Ungkapan_Aku_Jadi_Bisa_Icip_Juga_Memberikan_Kesan_Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Penyebutan kata-kata seperti \"😊\", \"😋\" mengindikasikan bahwa penulis memiliki sisi positif terhadap kejadian tersebut. Selain itu, adanya ungkapan \"aku jadi bisa icip\" juga memberikan kesan positif.\"\"\" .\n"
+  },
+  {
+    "id": 37,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Dangdut .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Positif .\n:Positif :memilikiAlasan :Penyebutan_Bisa_Dan_Pleaseee_Mengindikasikan_Dukungan_Dan_Keinginan_Positif_Terhadap_Pengembangan_Dangdut_Sebagai_Soft_Power_Indonesia .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"- Pengembangan potensial dangdut sebagai simbol budaya nasional Indonesia untuk meningkatkan citra internasional\"\"\" .\n\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:Penyebutan_Bisa_Dan_Pleaseee_Mengindikasikan_Dukungan_Dan_Keinginan_Positif_Terhadap_Pengembangan_Dangdut_Sebagai_Soft_Power_Indonesia rdf:type :Sentiment ;\n    rdfs:label \"\"\"Penyebutan \"bisa\" dan \"pleaseee\" mengindikasikan dukungan dan keinginan positif terhadap pengembangan dangdut sebagai soft power Indonesia.\"\"\" .\n"
+  },
+  {
+    "id": 38,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Kuliah .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Positif .\n:Positif :memilikiAlasan :Karena_Kuliah_Dikatakan_Asik_Dan_Memiliki_Kelebihan_Seperti_Fokus_Belajar_Membangun_Relasifriendship_Serta_Fasilitas_Terjamin .\n:Kuliah :bangetJikaNggaMikirin :Kerja .\n:Kuliah :dibandingkanDengan :Nabung_Demi_Kelangsungan_Hidup .\n:Fasilitas_Terjamin :dimilikiOleh :Kuliah .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Pendidikan dan Kebijaksanaan Pribadi\"\"\" .\n\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:Karena_Kuliah_Dikatakan_Asik_Dan_Memiliki_Kelebihan_Seperti_Fokus_Belajar_Membangun_Relasifriendship_Serta_Fasilitas_Terjamin rdf:type :Sentiment ;\n    rdfs:label \"\"\"karena kuliah dikatakan \"asik\" dan memiliki kelebihan seperti \"fokus belajar\", \"membangun relasi/friendship\", serta \"fasilitas terjamin\".\"\"\" .\n"
+  },
+  {
+    "id": 39,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 40,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Gue .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Positif .\n:Positif :memilikiAlasan :Menggambarkan_Bahwa_Usia_Gue_Masih_Sangat_Muda_Dan_Belum_Dewasa .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Umur gue\"\"\" .\n\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:Menggambarkan_Bahwa_Usia_Gue_Masih_Sangat_Muda_Dan_Belum_Dewasa rdf:type :Sentiment ;\n    rdfs:label \"\"\"Menggambarkan bahwa usia gue masih sangat muda dan belum dewasa.\"\"\" .\n"
+  },
+  {
+    "id": 41,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Grok .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Negatif .\n:Negatif :memilikiAlasan :Penyebab_Kekecewaan_Atas_Kurangnya_Perlindungan_Dan_Pemikiran_Tentang_Dampak_Teknologi_Kepada_Masyarakat .\n:Tech_Bros :hidup :Bubble .\n:User :menggunakan :Fitur_Ai .\n:Pengguna :menginginkan :Rail_Guards .\n:Pengguna :melihat :Angka_Penggunaan_Fitur_Ai .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Pengembangan Teknologi dan Keamanan Fitur AI\"\"\" .\n\n:Negatif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Negatif\"\"\" .\n\n:Penyebab_Kekecewaan_Atas_Kurangnya_Perlindungan_Dan_Pemikiran_Tentang_Dampak_Teknologi_Kepada_Masyarakat rdf:type :Sentiment ;\n    rdfs:label \"\"\"Penyebab kekecewaan atas kurangnya perlindungan dan pemikiran tentang dampak teknologi kepada masyarakat.\"\"\" .\n"
+  },
+  {
+    "id": 42,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 43,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Hidup .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Negatif, :Netral, :Positif .\n:Positif :memilikiAlasan :- .\n:Netral :memilikiAlasan :- .\n:Negatif :memilikiAlasan :Beberapa_Alasan_Seperti_Ga_Olahraga_Kurang_Kena_Matahari_Dapat_Dikoreksi_Untuk_Menghilangkan_Stres .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Alasan Kenapa Orang-orang Mengalami Stres\"\"\" .\n\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:- rdf:type :Sentiment ;\n    rdfs:label \"\"\"-\"\"\" .\n\n:Netral rdf:type :Sentiment ;\n    rdfs:label \"\"\"Netral\"\"\" .\n\n:Negatif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Negatif\"\"\" .\n\n:Beberapa_Alasan_Seperti_Ga_Olahraga_Kurang_Kena_Matahari_Dapat_Dikoreksi_Untuk_Menghilangkan_Stres rdf:type :Sentiment ;\n    rdfs:label \"\"\"Beberapa alasan seperti \"ga olahraga\", \"kurang kena matahari\" dapat dikoreksi untuk menghilangkan stres.\"\"\" .\n"
+  },
+  {
+    "id": 44,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n\n# Definisi Node Non-Entity"
+  },
+  {
+    "id": 45,
+    "text": "@prefix : <http://example.org/> .\n@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .\n@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .\n@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .\n\n# Triples\n:Unggahan :mengenai :Agnez .\n:Unggahan :memilikitopik :Topik .\n:Unggahan :memilikisentimen :Positif .\n:Positif :memilikiAlasan :Pembelaan_Atas_Kecurigaan_Palsunya_Sendiri_Agar_Tidak_Salah_Sasaran .\n\n# Definisi Node Non-Entity\n:Topik rdf:type :Topic ;\n    rdfs:label \"\"\"Pembelaan Agnez dari tuduhan bahwa dia dimusuhi oleh pengguna palsu (\"set up acc\") yang menyamar sebagai fansnya.\"\"\" .\n\n:Positif rdf:type :Sentiment ;\n    rdfs:label \"\"\"Positif\"\"\" .\n\n:Pembelaan_Atas_Kecurigaan_Palsunya_Sendiri_Agar_Tidak_Salah_Sasaran rdf:type :Sentiment ;\n    rdfs:label \"\"\"Pembelaan atas kecurigaan palsunya sendiri agar tidak salah sasaran.\"\"\" .\n"
+  }
+]

@@ -1,0 +1,86 @@
+{
+  "berita": {
+    "word_stats": {
+      "mean": 163.89,
+      "median": 163.0,
+      "min": 137,
+      "max": 204
+    },
+    "duplicates": {
+      "total": 1070,
+      "exact_duplicates": 0,
+      "near_duplicates": 0,
+      "exact_dupe_pct": 0.0,
+      "near_dupe_pct": 0.0,
+      "unique_exact": 1070,
+      "unique_exact_pct": 100.0
+    },
+    "self_bleu": {
+      "mean": 0.1416,
+      "median": 0.1372,
+      "sample_size": 1070,
+      "interpretation": "very diverse"
+    },
+    "ttr": {
+      "per_doc_mean": 0.8034,
+      "per_doc_median": 0.8057,
+      "per_doc_std": 0.0318
+    }
+  },
+  "abstrak": {
+    "word_stats": {
+      "mean": 99.5,
+      "median": 99.0,
+      "min": 73,
+      "max": 130
+    },
+    "duplicates": {
+      "total": 1070,
+      "exact_duplicates": 0,
+      "near_duplicates": 0,
+      "exact_dupe_pct": 0.0,
+      "near_dupe_pct": 0.0,
+      "unique_exact": 1070,
+      "unique_exact_pct": 100.0
+    },
+    "self_bleu": {
+      "mean": 0.1156,
+      "median": 0.1101,
+      "sample_size": 1070,
+      "interpretation": "very diverse"
+    },
+    "ttr": {
+      "per_doc_mean": 0.8343,
+      "per_doc_median": 0.8365,
+      "per_doc_std": 0.042
+    }
+  },
+  "tweet": {
+    "word_stats": {
+      "mean": 31.17,
+      "median": 31.0,
+      "min": 17,
+      "max": 47
+    },
+    "duplicates": {
+      "total": 1070,
+      "exact_duplicates": 0,
+      "near_duplicates": 0,
+      "exact_dupe_pct": 0.0,
+      "near_dupe_pct": 0.0,
+      "unique_exact": 1070,
+      "unique_exact_pct": 100.0
+    },
+    "self_bleu": {
+      "mean": 0.0389,
+      "median": 0.0274,
+      "sample_size": 1070,
+      "interpretation": "very diverse"
+    },
+    "ttr": {
+      "per_doc_mean": 0.948,
+      "per_doc_median": 0.9512,
+      "per_doc_std": 0.0387
+    }
+  }
+}

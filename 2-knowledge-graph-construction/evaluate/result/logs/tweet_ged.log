@@ -1,0 +1,921 @@
+================================================================================
+SAMPLE ID : 44
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'penulis (pembicara)')
+  ('unggahan', 'memilikitopik', 'kunjungan penulis ke perpustakaan smpn12, suasana yang nyaman, kedatangan buku baru termasuk novel sci‐fi, serta ajakan membaca bersama teman.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis mengekspresikan rasa senang karena suasana “cozy banget”, buku‐buku baru yang masuk, dan novel sci‐fi yang “seru”, serta antusiasme mengajak teman membaca bersama.')
+  ('penulis', 'mampir ke', 'perpustakaan smp @smpn12')
+  ('suasana', 'bersifat', 'cozy')
+  ('buku‐buku baru', 'masuk ke', 'perpustakaan smp @smpn12')
+  ('novel sci‐fi', 'termasuk dalam', 'buku‐buku baru')
+  ('penulis', 'mengajak', 'teman')
+  ('penulis', 'membaca bersama', 'novel sci‐fi')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman mengunjungi perpustakaan smp dengan suasana nyaman dan koleksi buku baru yang menarik')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menikmati suasana perpustakaan dan tertarik dengan buku-buku yang tersedia')
+  ('aku', 'mampir ke', 'perpustakaan smp @smpn12')
+  ('perpustakaan smp @smpn12', 'memiliki', 'suasana cozy')
+  ('perpustakaan smp @smpn12', 'memiliki', 'buku-buku baru')
+  ('buku-buku baru', 'mencakup', 'novel sci-fi')
+
+[RESULT]
+GED              : 7.3192
+Normalized GED   : 0.3327
+Similarity       : 0.6673
+Num Operations   : 10
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.538, {'from': 'penulis (pembicara)', 'to': 'novel sci-fi'}
+  node_substitution: cost=0.205, {'from': 'kunjungan penulis ke perpustakaan smpn12, suasana yang nyaman, kedatangan buku baru termasuk novel sci‐fi, serta ajakan membaca bersama teman.', 'to': 'pengalaman mengunjungi perpustakaan smp dengan suasana nyaman dan koleksi buku baru yang menarik'}
+  node_substitution: cost=0.251, {'from': 'penulis mengekspresikan rasa senang karena suasana “cozy banget”, buku‐buku baru yang masuk, dan novel sci‐fi yang “seru”, serta antusiasme mengajak teman membaca bersama.', 'to': 'penulis menikmati suasana perpustakaan dan tertarik dengan buku-buku yang tersedia'}
+  node_deletion: cost=1.000, {'node': 'penulis'}
+  node_deletion: cost=1.000, {'node': 'perpustakaan smp @smpn12'}
+  node_substitution: cost=0.426, {'from': 'suasana', 'to': 'aku'}
+  node_substitution: cost=0.120, {'from': 'cozy', 'to': 'suasana cozy'}
+  node_substitution: cost=0.006, {'from': 'buku‐buku baru', 'to': 'buku-buku baru'}
+  node_substitution: cost=0.773, {'from': 'novel sci‐fi', 'to': 'perpustakaan smp @smpn12'}
+  node_deletion: cost=1.000, {'node': 'teman'}
+
+
+================================================================================
+SAMPLE ID : 189
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'aku')
+  ('unggahan', 'memilikitopik', 'pengalaman meminjam uang melalui platform p2p lending lendmeid dengan suku bunga 8 % per tahun, proses cepat 2 hari, cocok untuk renovasi rumah kecil, serta pentingnya memilih borrower yang memiliki reputasi baik.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'platform lendmeid menawarkan suku bunga yang kompetitif (8 % per tahun) dan proses cepat (2 hari), sehingga cocok untuk renovasi rumah kecil‐kecilan.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis memperingatkan perlunya kehati‐hatian dalam memilih borrower karena reputasi borrower sangat penting.')
+  ('aku', 'mencoba pinjam uang', 'platform p2p lending lendmeid')
+  ('platform p2p lending lendmeid', 'menawarkan', 'suku bunga 8 % per tahun')
+  ('platform p2p lending lendmeid', 'proses pinjaman dalam', '2 hari')
+  ('pinjaman', 'cocok untuk', 'renovasi rumah kecil‐kecilan')
+  ('aku', 'harus hati‐hati memilih', 'borrower')
+  ('reputasi', 'penting bagi', 'borrower')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menggunakan platform p2p lending untuk pinjaman dengan proses cepat serta pentingnya memilih borrower dengan reputasi baik')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'proses cepat dan bunga jelas membuat platform terasa cocok digunakan')
+  ('unggahan', 'memilikisentimen', 'netral')
+  ('netral', 'memiliki alasan', 'ada peringatan untuk berhati-hati dalam memilih borrower')
+  ('aku', 'meminjam uang melalui', 'platform p2p lending @lendmeid')
+  ('platform p2p lending @lendmeid', 'menawarkan', 'suku bunga 8% per tahun')
+  ('proses', 'berlangsung selama', '2 hari')
+  ('pinjaman', 'digunakan untuk', 'renovasi rumah kecil-kecilan')
+
+[RESULT]
+GED              : 6.7260
+Normalized GED   : 0.2587
+Similarity       : 0.7413
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.169, {'from': 'pengalaman meminjam uang melalui platform p2p lending lendmeid dengan suku bunga 8 % per tahun, proses cepat 2 hari, cocok untuk renovasi rumah kecil, serta pentingnya memilih borrower yang memiliki reputasi baik.', 'to': 'pengalaman menggunakan platform p2p lending untuk pinjaman dengan proses cepat serta pentingnya memilih borrower dengan reputasi baik'}
+  node_substitution: cost=0.415, {'from': 'platform lendmeid menawarkan suku bunga yang kompetitif (8 % per tahun) dan proses cepat (2 hari), sehingga cocok untuk renovasi rumah kecil‐kecilan.', 'to': 'proses cepat dan bunga jelas membuat platform terasa cocok digunakan'}
+  node_substitution: cost=0.314, {'from': 'negatif', 'to': 'netral'}
+  node_substitution: cost=0.091, {'from': 'penulis memperingatkan perlunya kehati‐hatian dalam memilih borrower karena reputasi borrower sangat penting.', 'to': 'ada peringatan untuk berhati-hati dalam memilih borrower'}
+  node_substitution: cost=0.080, {'from': 'platform p2p lending lendmeid', 'to': 'platform p2p lending @lendmeid'}
+  node_substitution: cost=0.003, {'from': 'suku bunga 8 % per tahun', 'to': 'suku bunga 8% per tahun'}
+  node_substitution: cost=0.013, {'from': 'renovasi rumah kecil‐kecilan', 'to': 'renovasi rumah kecil-kecilan'}
+  node_deletion: cost=1.000, {'node': 'borrower'}
+  node_substitution: cost=0.640, {'from': 'reputasi', 'to': 'proses'}
+
+
+================================================================================
+SAMPLE ID : 232
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'chatgpt')
+  ('unggahan', 'memilikitopik', 'penggunaan ai (chatgpt/openai api) dalam pembelajaran bahasa indonesia serta kekhawatiran tentang potensi ai menggantikan peran guru.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'murid merasa senang karena ai membantu mengoreksi tugas.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'ada kekhawatiran bahwa ai dapat menggantikan guru.')
+  ('chatgpt', 'masuk ke', 'kelas bahasa indonesia')
+  ('guru', 'menggunakan', 'openai api')
+  ('openai api', 'membantu koreksi', 'tugas')
+  ('murid', 'senang', 'penggunaan ai dalam kelas')
+  ('ada yang', 'takut', 'ai menggantikan guru')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'penggunaan chatgpt dan openai api dalam pembelajaran bahasa indonesia serta reaksi murid terhadap kehadiran ai')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'murid senang dengan bantuan ai dalam koreksi tugas')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'ada kekhawatiran ai akan menggantikan guru')
+  ('chatgpt', 'masuk', 'kelas bahasa indonesia')
+  ('guru', 'menggunakan', '@openai api')
+  ('@openai api', 'untuk membantu', 'koreksi tugas')
+  ('murid', 'merasa', 'senang')
+  ('murid', 'merasa', 'takut')
+  ('ai', 'berpotensi menggantikan', 'guru')
+
+[RESULT]
+GED              : 6.4383
+Normalized GED   : 0.2476
+Similarity       : 0.7524
+Num Operations   : 10
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.778, {'from': 'chatgpt', 'to': 'guru'}
+  node_substitution: cost=0.145, {'from': 'penggunaan ai (chatgpt/openai api) dalam pembelajaran bahasa indonesia serta kekhawatiran tentang potensi ai menggantikan peran guru.', 'to': 'penggunaan chatgpt dan openai api dalam pembelajaran bahasa indonesia serta reaksi murid terhadap kehadiran ai'}
+  node_substitution: cost=0.102, {'from': 'murid merasa senang karena ai membantu mengoreksi tugas.', 'to': 'murid senang dengan bantuan ai dalam koreksi tugas'}
+  node_substitution: cost=0.037, {'from': 'ada kekhawatiran bahwa ai dapat menggantikan guru.', 'to': 'ada kekhawatiran ai akan menggantikan guru'}
+  node_substitution: cost=0.778, {'from': 'guru', 'to': 'chatgpt'}
+  node_substitution: cost=0.432, {'from': 'openai api', 'to': '@openai api'}
+  node_substitution: cost=0.278, {'from': 'tugas', 'to': 'koreksi tugas'}
+  node_substitution: cost=0.747, {'from': 'penggunaan ai dalam kelas', 'to': 'takut'}
+  node_substitution: cost=0.354, {'from': 'ada yang', 'to': 'ai'}
+  node_substitution: cost=0.788, {'from': 'ai menggantikan guru', 'to': 'senang'}
+
+
+================================================================================
+SAMPLE ID : 294
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'penulis')
+  ('unggahan', 'memilikitopik', 'pengalaman penulis menggunakan aplikasi fitlife dan mengikuti tantangan 10 000 langkah harian, serta dampak positifnya pada energi.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis merasa energi meningkat dan antusias mengajak orang lain untuk ikut tantangan.')
+  ('penulis', 'meng‐install', 'aplikasi fitlife')
+  ('penulis', 'ikut', 'tantangan 10k steps tiap hari')
+  ('hari pertama', 'memiliki', '7 k steps')
+  ('penulis', 'merasakan', 'energi (naik)')
+  ('penulis', 'berjalan', 'keliling kantor saat istirahat kerja')
+  ('penulis', 'menanyakan', 'siapa lagi yang suka challenge')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menggunakan aplikasi fitlife dan mengikuti tantangan langkah harian untuk meningkatkan aktivitas fisik')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis merasa energi meningkat dan menunjukkan antusiasme terhadap challenge')
+  ('aku', 'install', 'aplikasi fitlife')
+  ('aku', 'ikut', 'tantangan 10k steps tiap hari')
+  ('hari pertama', 'mencapai', '7k steps')
+  ('aku', 'merasakan', 'energi naik')
+  ('aku', 'berjalan keliling', 'kantor')
+  ('aktivitas berjalan', 'dilakukan saat', 'istirahat kerja')
+  ('aku', 'menyukai', 'challenge')
+
+[RESULT]
+GED              : 5.6204
+Normalized GED   : 0.2342
+Similarity       : 0.7658
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.556, {'from': 'penulis', 'to': 'aku'}
+  node_substitution: cost=0.163, {'from': 'pengalaman penulis menggunakan aplikasi fitlife dan mengikuti tantangan 10 000 langkah harian, serta dampak positifnya pada energi.', 'to': 'pengalaman menggunakan aplikasi fitlife dan mengikuti tantangan langkah harian untuk meningkatkan aktivitas fisik'}
+  node_substitution: cost=0.045, {'from': 'penulis merasa energi meningkat dan antusias mengajak orang lain untuk ikut tantangan.', 'to': 'penulis merasa energi meningkat dan menunjukkan antusiasme terhadap challenge'}
+  node_substitution: cost=0.052, {'from': '7 k steps', 'to': '7k steps'}
+  node_substitution: cost=0.210, {'from': 'energi (naik)', 'to': 'energi naik'}
+  node_substitution: cost=0.221, {'from': 'keliling kantor saat istirahat kerja', 'to': 'istirahat kerja'}
+  node_substitution: cost=0.374, {'from': 'siapa lagi yang suka challenge', 'to': 'challenge'}
+  node_insertion: cost=1.000, {'node': 'kantor'}
+  node_insertion: cost=1.000, {'node': 'aktivitas berjalan'}
+
+
+================================================================================
+SAMPLE ID : 337
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'kento momota')
+  ('unggahan', 'memilikitopik', 'penampilan kento momota dalam final olimpiade beijing 2024 yang berhasil mengalahkan anak‐anak muda dengan stamina luar biasa.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis mengapresiasi kemampuan kento momota dan mengekspresikan kekaguman serta dukungan.')
+  ('kento momota', 'menunjukkan kelasnya', 'final olimpiade beijing 2024')
+  ('kento momota', 'ngelawan', 'anak muda')
+  ('anak muda', 'memiliki', 'stamina luar biasa')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menonton final olimpiade beijing 2024 dan kekaguman terhadap performa kento momota')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis kagum terhadap performa dan stamina kento momota')
+  ('aku', 'menonton', 'live streaming')
+  ('live streaming', 'tentang', 'final olimpiade beijing 2024')
+  ('kento momota', 'bermain di', 'final olimpiade beijing 2024')
+  ('kento momota', 'melawan', 'anak muda')
+  ('kento momota', 'dengan', 'stamina luar biasa')
+
+[RESULT]
+GED              : 5.9242
+Normalized GED   : 0.3291
+Similarity       : 0.6709
+Num Operations   : 8
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.451, {'from': 'unggahan', 'to': 'kento momota'}
+  node_substitution: cost=0.451, {'from': 'kento momota', 'to': 'unggahan'}
+  node_substitution: cost=0.605, {'from': 'penampilan kento momota dalam final olimpiade beijing 2024 yang berhasil mengalahkan anak‐anak muda dengan stamina luar biasa.', 'to': 'anak muda'}
+  node_substitution: cost=0.352, {'from': 'penulis mengapresiasi kemampuan kento momota dan mengekspresikan kekaguman serta dukungan.', 'to': 'penulis kagum terhadap performa dan stamina kento momota'}
+  node_substitution: cost=0.179, {'from': 'final olimpiade beijing 2024', 'to': 'pengalaman menonton final olimpiade beijing 2024 dan kekaguman terhadap performa kento momota'}
+  node_substitution: cost=0.885, {'from': 'anak muda', 'to': 'live streaming'}
+  node_insertion: cost=1.000, {'node': 'aku'}
+  node_insertion: cost=1.000, {'node': 'final olimpiade beijing 2024'}
+
+
+================================================================================
+SAMPLE ID : 347
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'marvel')
+  ('unggahan', 'memilikitopik', 'peluncuran film marvel “guardians of the galaxy vol. 4”, penilaian visual dan humor yang memukau, ending yang bersifat cliffhanger, serta antisipasi penonton terhadap sequel selanjutnya.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'visual memukau, humor on point, antusias menunggu sequel.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'ending terasa agak cliffhanger, menimbulkan ketegangan.')
+  ('marvel', 'merilis', 'guardians of the galaxy vol. 4')
+  ('visual', 'memukau', 'guardians of the galaxy vol. 4')
+  ('humor', 'tetap on point', 'guardians of the galaxy vol. 4')
+  ('ending', 'agak cliffhanger', 'guardians of the galaxy vol. 4')
+  ('penulis', 'siap nunggu', 'sequel')
+  ('sequel', 'akan datang setelah', 'guardians of the galaxy vol. 4')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'tanggapan terhadap film guardians of the galaxy vol. 4 dari marvel termasuk visual, humor, dan ending yang menggantung')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis mengapresiasi visual dan humor film')
+  ('unggahan', 'memilikisentimen', 'netral')
+  ('netral', 'memiliki alasan', 'penulis menyebut ending cliffhanger sebagai catatan tanpa penilaian ekstrem')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis antusias menunggu sequel selanjutnya')
+  ('marvel', 'merilis', 'guardians of the galaxy vol. 4')
+  ('guardians of the galaxy vol. 4', 'memiliki', 'visual memukau')
+  ('guardians of the galaxy vol. 4', 'memiliki', 'humor')
+  ('guardians of the galaxy vol. 4', 'memiliki', 'ending')
+  ('ending', 'bersifat', 'cliffhanger')
+  ('aku', 'menunggu', 'sequel selanjutnya')
+
+[RESULT]
+GED              : 16.0690
+Normalized GED   : 0.5951
+Similarity       : 0.4049
+Num Operations   : 11
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.352, {'from': 'marvel', 'to': 'visual memukau'}
+  node_substitution: cost=0.484, {'from': 'peluncuran film marvel “guardians of the galaxy vol. 4”, penilaian visual dan humor yang memukau, ending yang bersifat cliffhanger, serta antisipasi penonton terhadap sequel selanjutnya.', 'to': 'penulis menyebut ending cliffhanger sebagai catatan tanpa penilaian ekstrem'}
+  node_substitution: cost=0.232, {'from': 'visual memukau, humor on point, antusias menunggu sequel.', 'to': 'penulis antusias menunggu sequel selanjutnya'}
+  node_substitution: cost=0.314, {'from': 'negatif', 'to': 'netral'}
+  node_substitution: cost=0.220, {'from': 'ending terasa agak cliffhanger, menimbulkan ketegangan.', 'to': 'cliffhanger'}
+  node_substitution: cost=0.224, {'from': 'guardians of the galaxy vol. 4', 'to': 'tanggapan terhadap film guardians of the galaxy vol. 4 dari marvel termasuk visual, humor, dan ending yang menggantung'}
+  node_substitution: cost=0.614, {'from': 'visual', 'to': 'marvel'}
+  node_substitution: cost=0.556, {'from': 'penulis', 'to': 'aku'}
+  node_substitution: cost=0.073, {'from': 'sequel', 'to': 'sequel selanjutnya'}
+  node_insertion: cost=1.000, {'node': 'penulis mengapresiasi visual dan humor film'}
+  node_insertion: cost=1.000, {'node': 'guardians of the galaxy vol. 4'}
+
+
+================================================================================
+SAMPLE ID : 527
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'mahkamah agung (ma)')
+  ('unggahan', 'memilikitopik', 'keputusan mahkamah agung yang baru‐baru ini mengenai sengketa tanah di bandung, yang menguatkan hak pengembang dan melindungi korporasi, sementara mengabaikan hak warga setempat yang telah lama tinggal di lokasi tersebut.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis merasa sangat kecewa karena keputusan tersebut dianggap tidak adil bagi warga setempat dan lebih memihak korporasi.')
+  ('mahkamah agung', 'mengeluarkan', 'keputusan ma')
+  ('keputusan ma', 'terkait dengan', 'sengketa tanah di bandung')
+  ('keputusan ma', 'menguatkan', 'hak pengembang')
+  ('keputusan ma', 'melindungi', 'korporasi')
+  ('warga setempat', 'tinggal di', 'bandung')
+  ('warga setempat', 'telah tinggal di', 'lokasi sengketa tanah (puluhan tahun)')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'kekecewaan terhadap keputusan mahkamah agung terkait sengketa tanah di bandung yang dianggap merugikan warga dan menguntungkan pengembang')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis kecewa terhadap keputusan ma yang dinilai tidak adil')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis menilai keputusan lebih berpihak pada pengembang/korporasi daripada warga')
+  ('aku', 'merasa', 'kecewa')
+  ('kecewa', 'terhadap', 'keputusan ma')
+  ('keputusan ma', 'terkait dengan', 'sengketa tanah')
+  ('sengketa tanah', 'di', 'bandung')
+  ('keputusan ma', 'menguatkan', 'hak pengembang')
+  ('warga setempat', 'tinggal selama', 'puluhan tahun')
+  ('keputusan ma', 'dianggap tidak memberikan', 'keadilan')
+  ('keputusan ma', 'dianggap melindungi', 'korporasi')
+
+[RESULT]
+GED              : 8.3014
+Normalized GED   : 0.3075
+Similarity       : 0.6925
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.390, {'from': 'mahkamah agung (ma)', 'to': 'keadilan'}
+  node_substitution: cost=0.503, {'from': 'keputusan mahkamah agung yang baru‐baru ini mengenai sengketa tanah di bandung, yang menguatkan hak pengembang dan melindungi korporasi, sementara mengabaikan hak warga setempat yang telah lama tinggal di lokasi tersebut.', 'to': 'penulis menilai keputusan lebih berpihak pada pengembang/korporasi daripada warga'}
+  node_substitution: cost=0.496, {'from': 'negatif', 'to': 'kecewa'}
+  node_substitution: cost=0.210, {'from': 'penulis merasa sangat kecewa karena keputusan tersebut dianggap tidak adil bagi warga setempat dan lebih memihak korporasi.', 'to': 'penulis kecewa terhadap keputusan ma yang dinilai tidak adil'}
+  node_substitution: cost=0.790, {'from': 'mahkamah agung', 'to': 'aku'}
+  node_substitution: cost=0.395, {'from': 'sengketa tanah di bandung', 'to': 'kekecewaan terhadap keputusan mahkamah agung terkait sengketa tanah di bandung yang dianggap merugikan warga dan menguntungkan pengembang'}
+  node_substitution: cost=0.517, {'from': 'lokasi sengketa tanah (puluhan tahun)', 'to': 'puluhan tahun'}
+  node_insertion: cost=1.000, {'node': 'negatif'}
+  node_insertion: cost=1.000, {'node': 'sengketa tanah'}
+
+
+================================================================================
+SAMPLE ID : 631
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', '@jakartaconcert (konser)')
+  ('unggahan', 'memilikitopik', 'pengalaman menonton konser @jakartaconcert di senayan yang menonjolkan sound system berkualitas, antusiasme penonton, serta penampilan tamu surprise dari @raisaofficial, serta harapan akan tour selanjutnya.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menyatakan kepuasan tinggi dengan vibe konser, kualitas sound system, antusiasme penonton, dan penampilan tamu, serta menantikan tour berikutnya.')
+  ('@jakartaconcert', 'berada di', 'senayan')
+  ('sound system', 'mantap', '(menunjang) @jakartaconcert')
+  ('penonton', 'super antusias', '(di) @jakartaconcert')
+  ('@raisaofficial', 'melakukan', 'surprise guest appearance (di) @jakartaconcert')
+  ('surprise guest appearance', 'membuat', 'malam makin epic (di) @jakartaconcert')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menghadiri konser di senayan dengan suasana meriah dan penampilan tamu spesial raisa')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis sangat menikmati konser dan antusias menunggu tour berikutnya')
+  ('aku', 'menghadiri', 'konser @jakartaconcert')
+  ('konser @jakartaconcert', 'berlangsung di', 'senayan')
+  ('konser @jakartaconcert', 'memiliki', 'vibe luar biasa')
+  ('konser @jakartaconcert', 'memiliki', 'sound system yang mantap')
+  ('penonton', 'menunjukkan', 'antusias')
+  ('@raisaofficial', 'menjadi', 'guest appearance')
+  ('guest appearance', 'membuat', 'malam makin epic')
+  ('aku', 'menantikan', 'tour selanjutnya')
+
+[RESULT]
+GED              : 9.4899
+Normalized GED   : 0.3650
+Similarity       : 0.6350
+Num Operations   : 11
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.680, {'from': 'unggahan', 'to': 'konser @jakartaconcert'}
+  node_substitution: cost=0.697, {'from': '@jakartaconcert (konser)', 'to': 'tour selanjutnya'}
+  node_substitution: cost=0.223, {'from': 'pengalaman menonton konser @jakartaconcert di senayan yang menonjolkan sound system berkualitas, antusiasme penonton, serta penampilan tamu surprise dari @raisaofficial, serta harapan akan tour selanjutnya.', 'to': 'pengalaman menghadiri konser di senayan dengan suasana meriah dan penampilan tamu spesial raisa'}
+  node_substitution: cost=0.139, {'from': 'penulis menyatakan kepuasan tinggi dengan vibe konser, kualitas sound system, antusiasme penonton, dan penampilan tamu, serta menantikan tour berikutnya.', 'to': 'penulis sangat menikmati konser dan antusias menunggu tour berikutnya'}
+  node_substitution: cost=0.469, {'from': '@jakartaconcert', 'to': 'unggahan'}
+  node_substitution: cost=0.801, {'from': 'sound system', 'to': 'aku'}
+  node_substitution: cost=0.779, {'from': '(menunjang) @jakartaconcert', 'to': 'sound system yang mantap'}
+  node_substitution: cost=0.697, {'from': '(di) @jakartaconcert', 'to': 'antusias'}
+  node_substitution: cost=0.582, {'from': 'surprise guest appearance (di) @jakartaconcert', 'to': 'vibe luar biasa'}
+  node_substitution: cost=0.117, {'from': 'surprise guest appearance', 'to': 'guest appearance'}
+  node_substitution: cost=0.305, {'from': 'malam makin epic (di) @jakartaconcert', 'to': 'malam makin epic'}
+
+
+================================================================================
+SAMPLE ID : 651
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'ramen')
+  ('unggahan', 'memilikitopik', 'pengalaman mencicipi ramen di warung baru @ramenjakarta, jakarta, yang dianggap lezat, pas pedas, dengan topping chashu lembut, serta rekomendasi bagi #foodie yang suka bereksperimen.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menilai kuah ramen “legit banget”, pedas “pas”, topping chashu “lembut”, dan menyebutnya “worth it” untuk para #foodie, menunjukkan kepuasan dan antusiasme terhadap tempat tersebut.')
+  ('ramen', 'disajikan di', 'warung baru @ramenjakarta')
+  ('kuah', 'legit', '(deskripsi)')
+  ('pedas', 'pas', '(deskripsi)')
+  ('topping chashu', 'lembut', '(deskripsi)')
+  ('jakarta', 'memiliki', 'spot ramen')
+  ('spot ramen', 'bikin kangen', 'jepang')
+  ('spot ramen', 'worth it untuk', '#foodie')
+  ('#foodie', 'suka', 'eksperimen')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman mencoba ramen di warung baru di jakarta dengan rasa yang autentik seperti di jepang')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis sangat puas dengan rasa ramen dan merekomendasikan untuk pecinta kuliner')
+  ('aku', 'mencoba', 'ramen')
+  ('ramen', 'di', 'warung baru @ramenjakarta')
+  ('kuah', 'memiliki rasa', 'legit')
+  ('ramen', 'memiliki tingkat', 'pedas yang pas')
+  ('ramen', 'memiliki', 'topping chashu lembut')
+  ('jakarta', 'memiliki', 'spot ramen')
+  ('spot ramen', 'mengingatkan pada', 'jepang')
+
+[RESULT]
+GED              : 8.5977
+Normalized GED   : 0.3184
+Similarity       : 0.6816
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.138, {'from': 'ramen', 'to': 'spot ramen'}
+  node_substitution: cost=0.110, {'from': 'pengalaman mencicipi ramen di warung baru @ramenjakarta, jakarta, yang dianggap lezat, pas pedas, dengan topping chashu lembut, serta rekomendasi bagi #foodie yang suka bereksperimen.', 'to': 'pengalaman mencoba ramen di warung baru di jakarta dengan rasa yang autentik seperti di jepang'}
+  node_substitution: cost=0.127, {'from': 'penulis menilai kuah ramen “legit banget”, pedas “pas”, topping chashu “lembut”, dan menyebutnya “worth it” untuk para #foodie, menunjukkan kepuasan dan antusiasme terhadap tempat tersebut.', 'to': 'penulis sangat puas dengan rasa ramen dan merekomendasikan untuk pecinta kuliner'}
+  node_deletion: cost=1.000, {'node': '(deskripsi)'}
+  node_substitution: cost=0.538, {'from': 'pedas', 'to': 'aku'}
+  node_substitution: cost=0.189, {'from': 'topping chashu', 'to': 'topping chashu lembut'}
+  node_substitution: cost=0.138, {'from': 'spot ramen', 'to': 'ramen'}
+  node_substitution: cost=0.591, {'from': '#foodie', 'to': 'pedas yang pas'}
+  node_substitution: cost=0.765, {'from': 'eksperimen', 'to': 'legit'}
+
+
+================================================================================
+SAMPLE ID : 656
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'pantai kuta')
+  ('unggahan', 'memilikitopik', 'pengalaman liburan di pantai kuta, bali dengan cuaca cerah, pasir halus, ombak cocok untuk belajar surfing, serta informasi spot tersembunyi yang tidak ramai dari @balitourism.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menyampaikan kepuasan atas cuaca, kondisi pantai, dan spot tersembunyi yang tidak ramai, serta mengucapkan terima kasih kepada @balitourism.')
+  ('pantai kuta', 'bali', 'memiliki, cuaca cerah')
+  ('pantai kuta', 'bali', 'memiliki, pasir putih')
+  ('pasir putih', 'masih', 'halus')
+  ('ombak', 'pas untuk', 'belajar surfing')
+  ('@balitourism', 'memberi', 'info spot tersembunyi')
+  ('spot tersembunyi', 'menjadi', 'tidak ramai')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman liburan di pantai kuta bali dengan kondisi pantai yang menyenangkan dan tidak terlalu ramai berkat rekomendasi spot tersembunyi')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menikmati cuaca, kondisi pantai, dan suasana yang tidak ramai')
+  ('aku', 'pulang dari', 'pantai kuta')
+  ('pantai kuta', 'di', 'bali')
+  ('cuaca', 'dalam kondisi', 'cerah')
+  ('pasir putih', 'memiliki kondisi', 'halus')
+  ('ombak', 'cocok untuk', 'surfing')
+  ('@balitourism', 'memberikan', 'info spot tersembunyi')
+  ('info spot tersembunyi', 'membuat', 'tidak rame')
+
+[RESULT]
+GED              : 6.5670
+Normalized GED   : 0.2526
+Similarity       : 0.7474
+Num Operations   : 8
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.111, {'from': 'pengalaman liburan di pantai kuta, bali dengan cuaca cerah, pasir halus, ombak cocok untuk belajar surfing, serta informasi spot tersembunyi yang tidak ramai dari @balitourism.', 'to': 'pengalaman liburan di pantai kuta bali dengan kondisi pantai yang menyenangkan dan tidak terlalu ramai berkat rekomendasi spot tersembunyi'}
+  node_substitution: cost=0.158, {'from': 'penulis menyampaikan kepuasan atas cuaca, kondisi pantai, dan spot tersembunyi yang tidak ramai, serta mengucapkan terima kasih kepada @balitourism.', 'to': 'penulis menikmati cuaca, kondisi pantai, dan suasana yang tidak ramai'}
+  node_substitution: cost=0.543, {'from': 'memiliki, cuaca cerah', 'to': 'cerah'}
+  node_substitution: cost=0.606, {'from': 'memiliki, pasir putih', 'to': 'bali'}
+  node_substitution: cost=0.124, {'from': 'belajar surfing', 'to': 'surfing'}
+  node_substitution: cost=0.714, {'from': 'spot tersembunyi', 'to': 'aku'}
+  node_substitution: cost=0.312, {'from': 'tidak ramai', 'to': 'tidak rame'}
+  node_insertion: cost=1.000, {'node': 'cuaca'}
+
+
+================================================================================
+SAMPLE ID : 684
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'saya (penulis)')
+  ('unggahan', 'memilikitopik', 'pengalaman mengikuti workshop tentang product‐market fit di @accelerateid, dengan mentor yang memberikan insight, ruang yang sempit namun vibe yang sangat inspiratif, serta ajakan untuk bergabung batch selanjutnya.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'mentor memberikan insight yang bermanfaat dan vibe workshop sangat inspiratif.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'ruang workshop terasa sempit.')
+  ('saya', 'ikut', 'workshop')
+  ('workshop', 'diadakan di', '@accelerateid')
+  ('mentor', 'memberi', 'insight tentang product‐market fit')
+  ('ruang', 'bersifat', 'sempit')
+  ('vibe', 'bersifat', 'super inspiratif')
+  ('orang lain', 'ingin join', 'batch selanjutnya')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman mengikuti workshop di accelerateid dengan insight tentang product-market fit serta suasana acara')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'mentor memberikan insight yang bermanfaat dan suasana inspiratif')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'ruang workshop sempit')
+  ('aku', 'mengikuti', 'workshop')
+  ('workshop', 'di', '@accelerateid')
+  ('workshop', 'pada', 'minggu lalu')
+  ('mentor', 'memberikan', 'insight')
+  ('insight', 'tentang', 'product-market fit')
+  ('ruang', 'memiliki kondisi', 'sempit')
+  ('vibe', 'memiliki kondisi', 'inspiratif')
+
+[RESULT]
+GED              : 5.5788
+Normalized GED   : 0.1860
+Similarity       : 0.8140
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.561, {'from': 'saya (penulis)', 'to': 'insight'}
+  node_substitution: cost=0.151, {'from': 'pengalaman mengikuti workshop tentang product‐market fit di @accelerateid, dengan mentor yang memberikan insight, ruang yang sempit namun vibe yang sangat inspiratif, serta ajakan untuk bergabung batch selanjutnya.', 'to': 'pengalaman mengikuti workshop di accelerateid dengan insight tentang product-market fit serta suasana acara'}
+  node_substitution: cost=0.065, {'from': 'mentor memberikan insight yang bermanfaat dan vibe workshop sangat inspiratif.', 'to': 'mentor memberikan insight yang bermanfaat dan suasana inspiratif'}
+  node_substitution: cost=0.054, {'from': 'ruang workshop terasa sempit.', 'to': 'ruang workshop sempit'}
+  node_substitution: cost=0.009, {'from': 'saya', 'to': 'aku'}
+  node_substitution: cost=0.043, {'from': 'insight tentang product‐market fit', 'to': 'product-market fit'}
+  node_substitution: cost=0.099, {'from': 'super inspiratif', 'to': 'inspiratif'}
+  node_deletion: cost=1.000, {'node': 'orang lain'}
+  node_substitution: cost=0.596, {'from': 'batch selanjutnya', 'to': 'minggu lalu'}
+
+
+================================================================================
+SAMPLE ID : 706
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'tarif mrt jakarta')
+  ('unggahan', 'memilikitopik', 'kenaikan tarif mrt jakarta dan pertanyaan tentang kewajaran kenaikan tersebut.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis merasa terkejut dan tidak menyangka harus membayar lebih per perjalanan akibat naiknya tarif mrt jakarta.')
+  ('tarif mrt jakarta', 'naik', '(lagi)')
+  ('naiknya tarif mrt jakarta', 'menyebabkan', 'harus bayar ekstra tiap perjalanan')
+  ('penulis', 'menanyakan kepada', 'kalian (apakah naiknya wajar)')
+  ('tarif mrt jakarta', 'terkait dengan', 'mrt jakarta')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'kenaikan tarif mrt jakarta dan pertanyaan mengenai kewajaran kenaikan tersebut')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis terkejut dan keberatan dengan kenaikan tarif')
+  ('unggahan', 'memilikisentimen', 'netral')
+  ('netral', 'memiliki alasan', 'penulis meminta pendapat orang lain tentang kewajaran kenaikan')
+  ('tarif mrt jakarta', 'mengalami', 'kenaikan')
+  ('penumpang', 'harus membayar', 'tarif ekstra mrt jakarta')
+  ('tarif ekstra mrt jakarta', 'berlaku untuk', 'tiap perjalanan')
+
+[RESULT]
+GED              : 4.9024
+Normalized GED   : 0.2580
+Similarity       : 0.7420
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.041, {'from': 'tarif mrt jakarta', 'to': 'tarif ekstra mrt jakarta'}
+  node_substitution: cost=0.009, {'from': 'kenaikan tarif mrt jakarta dan pertanyaan tentang kewajaran kenaikan tersebut.', 'to': 'kenaikan tarif mrt jakarta dan pertanyaan mengenai kewajaran kenaikan tersebut'}
+  node_substitution: cost=0.327, {'from': 'penulis merasa terkejut dan tidak menyangka harus membayar lebih per perjalanan akibat naiknya tarif mrt jakarta.', 'to': 'penulis terkejut dan keberatan dengan kenaikan tarif'}
+  node_substitution: cost=0.314, {'from': '(lagi)', 'to': 'kenaikan'}
+  node_substitution: cost=0.211, {'from': 'naiknya tarif mrt jakarta', 'to': 'tarif mrt jakarta'}
+  node_substitution: cost=0.424, {'from': 'harus bayar ekstra tiap perjalanan', 'to': 'tiap perjalanan'}
+  node_substitution: cost=0.567, {'from': 'penulis', 'to': 'penumpang'}
+  node_substitution: cost=0.441, {'from': 'kalian (apakah naiknya wajar)', 'to': 'penulis meminta pendapat orang lain tentang kewajaran kenaikan'}
+  node_substitution: cost=0.567, {'from': 'mrt jakarta', 'to': 'netral'}
+
+
+================================================================================
+SAMPLE ID : 798
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'aku (penulis tweet)')
+  ('unggahan', 'memilikitopik', 'perpanjangan jam operasional perpustakaan unpad hingga pukul 22.00 mulai minggu depan.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis senang karena perpustakaan akan buka lebih lama, sehingga dapat belajar lebih lama tanpa harus pulang malam; ia mengucapkan terima kasih kepada admin.')
+  ('perpustakaan unpad', 'akan buka sampai', 'jam 22.00')
+  ('perpustakaan unpad', 'mulai buka pada', 'minggu depan')
+  ('jam 22.00', 'memungkinkan', 'belajar lebih lama (tanpa pulang malam)')
+  ('aku', 'mengucapkan terima kasih kepada', 'admin')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'informasi tentang perpanjangan jam operasional perpustakaan unpad yang memungkinkan mahasiswa belajar lebih lama')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis senang dengan kebijakan baru dan berterima kasih kepada admin')
+  ('perpustakaan unpad', 'buka sampai', 'jam 22.00')
+  ('kebijakan baru', 'mulai pada', 'minggu depan')
+  ('kebijakan baru', 'memungkinkan bisa', 'belajar lebih lama')
+
+[RESULT]
+GED              : 5.9199
+Normalized GED   : 0.3116
+Similarity       : 0.6884
+Num Operations   : 8
+
+[EDIT OPERATIONS]
+  node_deletion: cost=1.000, {'node': 'aku (penulis tweet)'}
+  node_substitution: cost=0.559, {'from': 'perpanjangan jam operasional perpustakaan unpad hingga pukul 22.00 mulai minggu depan.', 'to': 'jam 22.00'}
+  node_substitution: cost=0.267, {'from': 'penulis senang karena perpustakaan akan buka lebih lama, sehingga dapat belajar lebih lama tanpa harus pulang malam; ia mengucapkan terima kasih kepada admin.', 'to': 'informasi tentang perpanjangan jam operasional perpustakaan unpad yang memungkinkan mahasiswa belajar lebih lama'}
+  node_substitution: cost=0.753, {'from': 'perpustakaan unpad', 'to': 'kebijakan baru'}
+  node_deletion: cost=1.000, {'node': 'jam 22.00'}
+  node_substitution: cost=0.068, {'from': 'belajar lebih lama (tanpa pulang malam)', 'to': 'belajar lebih lama'}
+  node_substitution: cost=0.816, {'from': 'aku', 'to': 'perpustakaan unpad'}
+  node_substitution: cost=0.456, {'from': 'admin', 'to': 'penulis senang dengan kebijakan baru dan berterima kasih kepada admin'}
+
+
+================================================================================
+SAMPLE ID : 863
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'brt surabaya')
+  ('unggahan', 'memilikitopik', 'brt surabaya membuka rute baru ke gubeng, namun jam operasional belum optimal dan bus sering datang 15 menit telat; harapannya operator memperbaiki jadwal agar layanan lebih nyaman.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penumpang antusias terhadap rute baru brt surabaya.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'jam operasional belum optimal dan bus datang 15 menit telat, sehingga penulis mengharapkan perbaikan jadwal.')
+  ('brt surabaya', 'membuka', 'rute baru ke gubeng')
+  ('penumpang', 'antusias terhadap', 'rute baru brt surabaya')
+  ('jam operasional', 'belum optimal', '(tidak ada objek tambahan)')
+  ('bus', 'datang', '15 menit telat')
+  ('operator', 'diharapkan memperbaiki', 'jadwal')
+  ('jadwal', 'diperbaiki', 'agar semakin nyaman')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pembukaan rute baru brt surabaya ke gubeng disertai antusiasme penumpang namun masih ada masalah pada jam operasional dan ketepatan waktu')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penumpang antusias terhadap rute baru')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'jam operasional belum optimal dan bus sering terlambat')
+  ('brt surabaya', 'membuka', 'rute baru')
+  ('rute baru', 'ke', 'gubeng')
+  ('penumpang', 'menunjukkan', 'antusias')
+  ('jam operasional', 'belum', 'optimal')
+  ('bus', 'terlambat', '15 menit')
+  ('operator', 'diharapkan memperbaiki', 'jadwal')
+
+[RESULT]
+GED              : 5.6354
+Normalized GED   : 0.1943
+Similarity       : 0.8057
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.187, {'from': 'brt surabaya membuka rute baru ke gubeng, namun jam operasional belum optimal dan bus sering datang 15 menit telat; harapannya operator memperbaiki jadwal agar layanan lebih nyaman.', 'to': 'pembukaan rute baru brt surabaya ke gubeng disertai antusiasme penumpang namun masih ada masalah pada jam operasional dan ketepatan waktu'}
+  node_substitution: cost=0.026, {'from': 'penumpang antusias terhadap rute baru brt surabaya.', 'to': 'penumpang antusias terhadap rute baru'}
+  node_substitution: cost=0.157, {'from': 'jam operasional belum optimal dan bus datang 15 menit telat, sehingga penulis mengharapkan perbaikan jadwal.', 'to': 'jam operasional belum optimal dan bus sering terlambat'}
+  node_substitution: cost=0.485, {'from': 'rute baru ke gubeng', 'to': 'gubeng'}
+  node_substitution: cost=0.616, {'from': 'rute baru brt surabaya', 'to': 'jadwal'}
+  node_substitution: cost=0.672, {'from': '(tidak ada objek tambahan)', 'to': 'optimal'}
+  node_substitution: cost=0.305, {'from': '15 menit telat', 'to': '15 menit'}
+  node_substitution: cost=0.551, {'from': 'jadwal', 'to': 'rute baru'}
+  node_substitution: cost=0.636, {'from': 'agar semakin nyaman', 'to': 'antusias'}
+
+
+================================================================================
+SAMPLE ID : 897
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'squid game')
+  ('unggahan', 'memilikitopik', 'perbandingan antara squid game yang sudah menjadi ikon dengan drama korea “all of us are dead” yang menegangkan, serta apresiasi terhadap kualitas produksi yang tinggi berkat dukungan @huluid.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis mengungkapkan kegembiraan dan kepuasan terhadap drama “all of us are dead” serta memuji peningkatan kualitas produksi yang dibantu oleh @huluid.')
+  ('squid game', 'menjadi', 'ikon')
+  ('all of us are dead', 'membuat', 'penonton deg‐degan')
+  ('all of us are dead', 'merupakan', 'drama korea')
+  ('@huluid', 'berkontribusi pada', 'peningkatan kualitas produksi')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'perbandingan popularitas dan kualitas drama korea seperti squid game dan all of us are dead serta peningkatan kualitas produksinya')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis mengapresiasi kualitas produksi dan efek menegangkan dari drama korea')
+  ('squid game', 'menjadi', 'ikon')
+  ('all of us are dead', 'termasuk dalam', 'drama korea')
+  ('all of us are dead', 'membuat', 'penonton deg-degan')
+  ('kualitas produksi', 'menjadi', 'semakin tinggi')
+
+[RESULT]
+GED              : 4.1535
+Normalized GED   : 0.2186
+Similarity       : 0.7814
+Num Operations   : 5
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.152, {'from': 'perbandingan antara squid game yang sudah menjadi ikon dengan drama korea “all of us are dead” yang menegangkan, serta apresiasi terhadap kualitas produksi yang tinggi berkat dukungan @huluid.', 'to': 'perbandingan popularitas dan kualitas drama korea seperti squid game dan all of us are dead serta peningkatan kualitas produksinya'}
+  node_substitution: cost=0.545, {'from': 'penulis mengungkapkan kegembiraan dan kepuasan terhadap drama “all of us are dead” serta memuji peningkatan kualitas produksi yang dibantu oleh @huluid.', 'to': 'penulis mengapresiasi kualitas produksi dan efek menegangkan dari drama korea'}
+  node_substitution: cost=0.023, {'from': 'penonton deg‐degan', 'to': 'penonton deg-degan'}
+  node_substitution: cost=0.803, {'from': '@huluid', 'to': 'kualitas produksi'}
+  node_substitution: cost=0.632, {'from': 'peningkatan kualitas produksi', 'to': 'semakin tinggi'}
+
+
+================================================================================
+SAMPLE ID : 955
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'gofood')
+  ('unggahan', 'memilikitopik', 'order gofood mengalami keterlambatan karena driver tersesat ke kantor pos, namun makanan tetap panas sehingga pelanggan tetap senyum.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'driver nyasar dan terlambat 30 menit.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'makanan masih panas, pelanggan masih senyum.')
+  ('driver', 'nyasar ke', 'kantor pos')
+  ('driver', 'terlambat selama', '30 menit')
+  ('makanan', 'masih panas', '(status)')
+  ('makanan panas', 'menyebabkan', 'pelanggan senyum')
+  ('order', 'berasal dari', 'gofood')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman keterlambatan pengiriman gofood akibat driver tersesat namun pelanggan tetap puas karena makanan masih panas')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'keterlambatan pengiriman karena driver nyasar')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'makanan masih panas dan pelanggan tetap senyum')
+  ('aku', 'mendapatkan', 'order gofood')
+  ('driver', 'nyasar ke', 'kantor pos')
+  ('driver', 'terlambat', '30 menit')
+  ('makanan', 'dalam kondisi', 'panas')
+  ('pelanggan', 'tetap', 'senyum')
+
+[RESULT]
+GED              : 4.9574
+Normalized GED   : 0.1907
+Similarity       : 0.8093
+Num Operations   : 8
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.100, {'from': 'gofood', 'to': 'order gofood'}
+  node_substitution: cost=0.087, {'from': 'order gofood mengalami keterlambatan karena driver tersesat ke kantor pos, namun makanan tetap panas sehingga pelanggan tetap senyum.', 'to': 'pengalaman keterlambatan pengiriman gofood akibat driver tersesat namun pelanggan tetap puas karena makanan masih panas'}
+  node_substitution: cost=0.297, {'from': 'driver nyasar dan terlambat 30 menit.', 'to': 'keterlambatan pengiriman karena driver nyasar'}
+  node_substitution: cost=0.009, {'from': 'makanan masih panas, pelanggan masih senyum.', 'to': 'makanan masih panas dan pelanggan tetap senyum'}
+  node_substitution: cost=0.911, {'from': '(status)', 'to': 'panas'}
+  node_substitution: cost=0.687, {'from': 'makanan panas', 'to': 'aku'}
+  node_substitution: cost=0.222, {'from': 'pelanggan senyum', 'to': 'senyum'}
+  node_substitution: cost=0.644, {'from': 'order', 'to': 'pelanggan'}
+
+
+================================================================================
+SAMPLE ID : 984
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'gue')
+  ('unggahan', 'memilikitopik', 'pengalaman menonton konser stray kids di gelora bung karno, dengan sorotan khusus pada penampilan lagu “back door” bersama penonton.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis sangat menikmati konser, menyebut vibe “gila”, penampilan “perfect”, dan menyatakan konser tersebut “worth it”.')
+  ('gue', 'menghadiri', 'konser stray kids')
+  ('konser', 'dilaksanakan di', 'gelora bung karno')
+  ('stage lighting', 'menjadi bagian dari', 'konser')
+  ('fan chant', 'menjadi bagian dari', 'konser')
+  ('stray kids', 'menyanyikan', '“back door” bersama penonton')
+  ('gue', 'merasakan', 'vibe (gila)')
+  ('gue', 'menilai', 'konser worth it')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menghadiri konser stray kids di gelora bung karno dengan suasana meriah dan momen berkesan saat menyanyikan back door bersama penonton')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis sangat menikmati konser dan menilai pengalaman tersebut sangat berkesan serta worth it')
+  ('aku', 'menghadiri', 'konser')
+  ('konser', 'menampilkan', '@straykidsofficial')
+  ('konser', 'di', 'gelora bung karno')
+  ('konser', 'memiliki', 'vibe')
+  ('konser', 'memiliki', 'stage lighting')
+  ('konser', 'memiliki', 'fan chant')
+  ('@straykidsofficial', 'menyanyikan', 'back door')
+  ('back door', 'dinyanyikan bersama', 'penonton')
+
+[RESULT]
+GED              : 10.6987
+Normalized GED   : 0.4279
+Similarity       : 0.5721
+Num Operations   : 11
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.627, {'from': 'gue', 'to': 'konser'}
+  node_substitution: cost=0.045, {'from': 'pengalaman menonton konser stray kids di gelora bung karno, dengan sorotan khusus pada penampilan lagu “back door” bersama penonton.', 'to': 'pengalaman menghadiri konser stray kids di gelora bung karno dengan suasana meriah dan momen berkesan saat menyanyikan back door bersama penonton'}
+  node_substitution: cost=0.076, {'from': 'penulis sangat menikmati konser, menyebut vibe “gila”, penampilan “perfect”, dan menyatakan konser tersebut “worth it”.', 'to': 'penulis sangat menikmati konser dan menilai pengalaman tersebut sangat berkesan serta worth it'}
+  node_substitution: cost=0.627, {'from': 'konser stray kids', 'to': 'fan chant'}
+  node_deletion: cost=1.000, {'node': 'konser'}
+  node_substitution: cost=0.799, {'from': 'stage lighting', 'to': 'back door'}
+  node_substitution: cost=0.651, {'from': 'fan chant', 'to': 'aku'}
+  node_substitution: cost=0.683, {'from': 'stray kids', 'to': '@straykidsofficial'}
+  node_substitution: cost=0.371, {'from': '“back door” bersama penonton', 'to': 'penonton'}
+  node_substitution: cost=0.098, {'from': 'vibe (gila)', 'to': 'vibe'}
+  node_substitution: cost=0.722, {'from': 'konser worth it', 'to': 'stage lighting'}
+
+
+================================================================================
+SAMPLE ID : 995
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'gue')
+  ('unggahan', 'memilikitopik', 'pembuatan playlist bertema “travel asia” di spotify yang berisi lagu tradisional thailand, vietnam, malaysia, serta hits k‐pop terbaru, serta ajakan kepada orang lain untuk bergabung dan membayangkan liburan ke bangkok atau seoul.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis antusias dengan playlist yang dibuat, merasa terinspirasi untuk liburan, dan mengundang orang lain dengan semangat.')
+  ('gue', 'membuat', 'playlist ‘travel asia’')
+  ('playlist ‘travel asia’', 'berada di', 'spotify')
+  ('playlist ‘travel asia’', 'berisi', 'lagu tradisional thailand')
+  ('playlist ‘travel asia’', 'berisi', 'lagu tradisional vietnam')
+  ('playlist ‘travel asia’', 'berisi', 'lagu tradisional malaysia')
+  ('playlist ‘travel asia’', 'berisi', 'hits k‐pop terbaru')
+  ('mendengar playlist ‘travel asia’', 'membangkitkan bayangan liburan ke', 'bangkok')
+  ('mendengar playlist ‘travel asia’', 'membangkitkan bayangan liburan ke', 'seoul')
+  ('gue', 'mengajak', 'orang untuk join')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'eksperimen membuat playlist bertema travel asia di spotify yang membangkitkan suasana liburan ke berbagai negara asia')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menikmati playlist dan merasa terinspirasi suasana liburan')
+  ('aku', 'membuat', "playlist 'travel asia'")
+  ("playlist 'travel asia'", 'di', 'spotify')
+  ("playlist 'travel asia'", 'berisi', 'lagu tradisional thailand')
+  ("playlist 'travel asia'", 'berisi', 'lagu tradisional vietnam')
+  ("playlist 'travel asia'", 'berisi', 'lagu tradisional malaysia')
+  ("playlist 'travel asia'", 'berisi', 'hits k-pop terbaru')
+  ('lagu', 'membuat jadi terbayang', 'liburan di bangkok')
+  ('lagu', 'membuat jadi terbayang', 'liburan di seoul')
+
+[RESULT]
+GED              : 5.4552
+Normalized GED   : 0.1948
+Similarity       : 0.8052
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.092, {'from': 'gue', 'to': 'aku'}
+  node_substitution: cost=0.140, {'from': 'pembuatan playlist bertema “travel asia” di spotify yang berisi lagu tradisional thailand, vietnam, malaysia, serta hits k‐pop terbaru, serta ajakan kepada orang lain untuk bergabung dan membayangkan liburan ke bangkok atau seoul.', 'to': 'eksperimen membuat playlist bertema travel asia di spotify yang membangkitkan suasana liburan ke berbagai negara asia'}
+  node_substitution: cost=0.147, {'from': 'penulis antusias dengan playlist yang dibuat, merasa terinspirasi untuk liburan, dan mengundang orang lain dengan semangat.', 'to': 'penulis menikmati playlist dan merasa terinspirasi suasana liburan'}
+  node_substitution: cost=0.002, {'from': 'playlist ‘travel asia’', 'to': "playlist 'travel asia'"}
+  node_substitution: cost=0.003, {'from': 'hits k‐pop terbaru', 'to': 'hits k-pop terbaru'}
+  node_substitution: cost=0.614, {'from': 'mendengar playlist ‘travel asia’', 'to': 'lagu'}
+  node_substitution: cost=0.217, {'from': 'bangkok', 'to': 'liburan di bangkok'}
+  node_substitution: cost=0.239, {'from': 'seoul', 'to': 'liburan di seoul'}
+  node_deletion: cost=1.000, {'node': 'orang untuk join'}
+
+
+================================================================================
+SAMPLE ID : 996
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'penulis (saya)')
+  ('unggahan', 'memilikitopik', 'pengalaman menonton debat pilpres 2024 via zoom bersama teman, kritik terhadap cara kandidat a membahas ekonomi yang dianggap ngelantur, serta harapan agar @kpu mengatur waktu debat lebih adil sehingga semua kandidat mendapat panggung.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis merasa seru menonton debat #pilpres2024 bersama teman.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis menilai pembicaraan kandidat a tentang ekonomi ngelantur.')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis mengkritik @kpu karena belum mengatur waktu debat secara adil untuk semua kandidat.')
+  ('penulis', 'menonton', 'debat #pilpres2024')
+  ('penulis', 'menonton bersama', 'teman')
+  ('debat #pilpres2024', 'menggunakan', 'zoom')
+  ('kandidat a', 'membicarakan', 'ekonomi')
+  ('kandidat a', 'ngomong (ngelantur)', 'ekonomi')
+  ('@kpu', 'harus mengatur', 'waktu (lebih adil)')
+  ('waktu (lebih adil)', 'memberi', 'panggung (untuk semua)')
+  ('penulis', 'meminta pendapat', 'kalian')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'pengalaman menonton debat pilpres 2024 dan opini tentang performa kandidat serta pengaturan waktu oleh kpu')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis merasa debat seru')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis menilai kandidat a berbicara ngelantur')
+  ('unggahan', 'memilikisentimen', 'negatif')
+  ('negatif', 'memiliki alasan', 'penulis mengkritik pengaturan waktu oleh kpu')
+  ('aku', 'menonton', 'debat')
+  ('debat', 'terkait dengan', '#pilpres2024')
+  ('aku', 'menggunakan', 'zoom')
+  ('aku', 'menonton bersama', 'teman')
+  ('kandidat a', 'membahas', 'ekonomi')
+  ('kandidat a', 'berbicara', 'ngelantur')
+  ('@kpu', 'harus mengatur', 'waktu')
+  ('waktu', 'dengan', 'lebih adil')
+  ('waktu', 'mempengaruhi', 'panggung')
+
+[RESULT]
+GED              : 6.9762
+Normalized GED   : 0.2052
+Similarity       : 0.7948
+Num Operations   : 11
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.602, {'from': 'penulis (saya)', 'to': '#pilpres2024'}
+  node_substitution: cost=0.135, {'from': 'pengalaman menonton debat pilpres 2024 via zoom bersama teman, kritik terhadap cara kandidat a membahas ekonomi yang dianggap ngelantur, serta harapan agar @kpu mengatur waktu debat lebih adil sehingga semua kandidat mendapat panggung.', 'to': 'pengalaman menonton debat pilpres 2024 dan opini tentang performa kandidat serta pengaturan waktu oleh kpu'}
+  node_substitution: cost=0.196, {'from': 'penulis merasa seru menonton debat #pilpres2024 bersama teman.', 'to': 'penulis merasa debat seru'}
+  node_substitution: cost=0.295, {'from': 'penulis menilai pembicaraan kandidat a tentang ekonomi ngelantur.', 'to': 'penulis menilai kandidat a berbicara ngelantur'}
+  node_substitution: cost=0.346, {'from': 'penulis mengkritik @kpu karena belum mengatur waktu debat secara adil untuk semua kandidat.', 'to': 'penulis mengkritik pengaturan waktu oleh kpu'}
+  node_substitution: cost=0.556, {'from': 'penulis', 'to': 'aku'}
+  node_substitution: cost=0.284, {'from': 'debat #pilpres2024', 'to': 'debat'}
+  node_substitution: cost=0.137, {'from': 'waktu (lebih adil)', 'to': 'waktu'}
+  node_substitution: cost=0.166, {'from': 'panggung (untuk semua)', 'to': 'panggung'}
+  node_substitution: cost=0.261, {'from': 'kalian', 'to': 'ngelantur'}
+  node_insertion: cost=1.000, {'node': 'lebih adil'}
+
+
+================================================================================
+SAMPLE ID : 1002
+
+[PREDICTION TRIPLES]
+  ('unggahan', 'mengenai', 'program kur 2024')
+  ('unggahan', 'memilikitopik', 'program kur 2024 dengan bunga 3 % untuk umkm sebagai peluang bagi teman yang sedang membangun kafe di surabaya, serta harapan agar dana cepat cair agar usahanya tidak kehabisan modal.')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis menyambut baik program kur 2024, menganggapnya kesempatan emas bagi temannya, dan berharap dana dapat segera cair.')
+  ('program kur 2024', 'berasal dari', '@kemenkeu')
+  ('program kur 2024', 'memiliki', 'bunga 3 %')
+  ('bunga 3 %', 'berlaku untuk', 'umkm')
+  ('kesempatan emas', 'untuk', 'temen gue')
+  ('temen gue', 'membangun', 'kafe di surabaya')
+  ('dana', 'diharapkan cepat cair', '(tidak ada entitas lain)')
+  ('dana', 'untuk', 'usaha temen gue')
+  ('usaha', 'tidak kehabisan', 'modal')
+
+[GROUND TRUTH TRIPLES]
+  ('unggahan', 'memilikitopik', 'informasi tentang program kur 2024 dengan bunga rendah untuk umkm serta harapan agar teman penulis mendapatkan pendanaan untuk usaha kafe')
+  ('unggahan', 'memilikisentimen', 'positif')
+  ('positif', 'memiliki alasan', 'penulis melihat program sebagai peluang emas bagi umkm dan harapan dana cepat cair untuk mendukung usaha temannya')
+  ('aku', 'melihat', 'program kur 2024')
+  ('program kur 2024', 'dari', '@kemenkeu')
+  ('program kur 2024', 'memiliki', 'bunga 3%')
+  ('program kur 2024', 'ditujukan untuk', 'umkm')
+  ('teman gue', 'membangun', 'kafe')
+  ('kafe', 'berlokasi di', 'surabaya')
+  ('dana', 'digunakan sebagai', 'modal')
+  ('dana', 'diharapkan cepat cair untuk', 'teman gue')
+
+[RESULT]
+GED              : 6.9822
+Normalized GED   : 0.2494
+Similarity       : 0.7506
+Num Operations   : 9
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.171, {'from': 'program kur 2024 dengan bunga 3 % untuk umkm sebagai peluang bagi teman yang sedang membangun kafe di surabaya, serta harapan agar dana cepat cair agar usahanya tidak kehabisan modal.', 'to': 'informasi tentang program kur 2024 dengan bunga rendah untuk umkm serta harapan agar teman penulis mendapatkan pendanaan untuk usaha kafe'}
+  node_substitution: cost=0.253, {'from': 'penulis menyambut baik program kur 2024, menganggapnya kesempatan emas bagi temannya, dan berharap dana dapat segera cair.', 'to': 'penulis melihat program sebagai peluang emas bagi umkm dan harapan dana cepat cair untuk mendukung usaha temannya'}
+  node_substitution: cost=0.756, {'from': 'bunga 3 %', 'to': 'kafe'}
+  node_deletion: cost=1.000, {'node': 'kesempatan emas'}
+  node_substitution: cost=0.003, {'from': 'temen gue', 'to': 'teman gue'}
+  node_substitution: cost=0.421, {'from': 'kafe di surabaya', 'to': 'surabaya'}
+  node_deletion: cost=1.000, {'node': '(tidak ada entitas lain)'}
+  node_substitution: cost=0.872, {'from': 'usaha temen gue', 'to': 'bunga 3%'}
+  node_substitution: cost=0.504, {'from': 'usaha', 'to': 'aku'}
+
+

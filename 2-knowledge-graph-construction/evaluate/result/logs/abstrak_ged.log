@@ -1,0 +1,1900 @@
+================================================================================
+SAMPLE ID : 21
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak seiring meningkatnya serangan siber yang kompleks.')
+  ('penelitian', 'bertopik', 'keamanan siber – deteksi intrusi – pembelajaran mendalam')
+  ('penelitian', 'berjudul', 'deteksi intrusi berbasis pembelajaran mendalam pada dataset cicids2017')
+  ('penelitian', 'menggunakan metodologi', 'arsitektur jaringan saraf konvolusional‐rekursif (cnn‐rnn) dengan pra‐pemrosesan berupa normalisasi fitur dan reduksi dimensi menggunakan pca; model dilatih dengan teknik cross‐validation 5‐fold.')
+  ('penelitian', 'menggunakan sumber data', 'dataset cicids2017')
+  ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik akurasi, presisi, recall, dan f1‐score; perbandingan performa dengan metode tradisional random forest.')
+  ('penelitian', 'menghasilkan', 'akurasi eksperimen mencapai 98,7 %.')
+  ('penelitian', 'menghasilkan', 'f1‐score mencapai 0,987.')
+  ('penelitian', 'menghasilkan', 'performa model cnn‐rnn mengungguli random forest.')
+  ('penelitian', 'menghasilkan', 'pembelajaran mendalam terbukti meningkatkan kemampuan deteksi intrusi secara real‐time.')
+  ('kebutuhan akan sistem deteksi intrusi', 'meningkat karena', 'serangan siber yang kompleks')
+  ('penelitian', 'mengusulkan', 'arsitektur cnn‐rnn')
+  ('arsitektur cnn‐rnn', 'mengklasifikasikan', 'trafik jaringan menjadi normal atau berbahaya')
+  ('dataset cicids2017', 'digunakan sebagai', 'sumber data')
+  ('pra‐pemrosesan', 'meliputi', 'normalisasi fitur')
+  ('pra‐pemrosesan', 'meliputi', 'reduksi dimensi melalui pca')
+  ('model', 'dilatih menggunakan', 'teknik cross‐validation 5‐fold')
+  ('model', 'dievaluasi dengan', 'metrik akurasi')
+  ('model', 'dievaluasi dengan', 'metrik presisi')
+  ('model', 'dievaluasi dengan', 'metrik recall')
+  ('model', 'dievaluasi dengan', 'metrik f1‐score')
+  ('hasil eksperimen', 'menunjukkan', 'akurasi 98, 7 %')
+  ('hasil eksperimen', 'menunjukkan', 'f1‐score 0, 987')
+  ('hasil eksperimen', 'mengungguli', 'random forest')
+  ('temuan', 'menegaskan potensi', 'pembelajaran mendalam dalam meningkatkan kemampuan deteksi intrusi real‐time')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak akibat meningkatnya serangan siber yang kompleks.')
+  ('penelitian', 'bertopik', 'keamanan jaringan / keamanan siber / pembelajaran mendalam')
+  ('penelitian', 'berjudul', 'deteksi intrusi berbasis pembelajaran mendalam pada dataset cicids2017')
+  ('penelitian', 'menggunakan metodologi', 'arsitektur cnn-rnn dengan pra-pemrosesan data (normalisasi fitur dan reduksi dimensi menggunakan pca)')
+  ('penelitian', 'menggunakan sumber data', 'dataset cicids2017')
+  ('penelitian', 'dievaluasi menggunakan', 'cross-validation 5-fold dengan metrik akurasi, presisi, recall, dan f1-score serta perbandingan dengan metode random forest')
+  ('penelitian', 'menghasilkan', 'model mencapai akurasi 98,7%.')
+  ('penelitian', 'menghasilkan', 'model mencapai f1-score 0,987.')
+  ('penelitian', 'menghasilkan', 'model mengungguli metode tradisional seperti random forest.')
+  ('penelitian', 'menghasilkan', 'pembelajaran mendalam efektif meningkatkan deteksi intrusi secara real-time.')
+  ('kebutuhan akan sistem deteksi intrusi (ids) yang akurat', 'meningkat seiring dengan', 'serangan siber yang kompleks')
+  ('penelitian', 'mengusulkan', 'arsitektur cnn-rnn')
+  ('arsitektur cnn-rnn', 'merupakan', 'jaringan saraf konvolusional-rekursif')
+  ('arsitektur cnn-rnn', 'mengklasifikasikan', 'trafik jaringan')
+  ('trafik jaringan', 'diklasifikasikan menjadi', 'kelas normal')
+  ('trafik jaringan', 'diklasifikasikan menjadi', 'kelas berbahaya')
+  ('penelitian', 'menggunakan', 'dataset cicids2017')
+  ('pra-pemrosesan', 'meliputi', 'normalisasi fitur')
+  ('pra-pemrosesan', 'meliputi', 'reduksi dimensi')
+  ('reduksi dimensi', 'menggunakan', 'pca')
+  ('model', 'dilatih menggunakan', 'cross-validation 5-fold')
+  ('model', 'dievaluasi dengan', 'akurasi')
+  ('model', 'dievaluasi dengan', 'presisi')
+  ('model', 'dievaluasi dengan', 'recall')
+  ('model', 'dievaluasi dengan', 'f1-score')
+  ('hasil eksperimen', 'menunjukkan nilai', 'akurasi')
+  ('hasil eksperimen', 'menunjukkan nilai', 'f1-score')
+  ('model', 'mengungguli', 'metode machine learning tradisional')
+  ('metode machine learning tradisional', 'mencakup', 'random forest')
+  ('pembelajaran mendalam', 'meningkatkan', 'deteksi intrusi real-time')
+
+[RESULT]
+GED              : 13.0435
+Normalized GED   : 0.2104
+Similarity       : 0.7896
+Num Operations   : 26
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.001, {'from': 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak seiring meningkatnya serangan siber yang kompleks.', 'to': 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak akibat meningkatnya serangan siber yang kompleks.'}
+  node_substitution: cost=0.139, {'from': 'keamanan siber – deteksi intrusi – pembelajaran mendalam', 'to': 'keamanan jaringan / keamanan siber / pembelajaran mendalam'}
+  node_substitution: cost=0.291, {'from': 'arsitektur jaringan saraf konvolusional‐rekursif (cnn‐rnn) dengan pra‐pemrosesan berupa normalisasi fitur dan reduksi dimensi menggunakan pca; model dilatih dengan teknik cross‐validation 5‐fold.', 'to': 'jaringan saraf konvolusional-rekursif'}
+  node_substitution: cost=0.816, {'from': 'dataset cicids2017', 'to': 'metode machine learning tradisional'}
+  node_substitution: cost=0.119, {'from': 'evaluasi menggunakan metrik akurasi, presisi, recall, dan f1‐score; perbandingan performa dengan metode tradisional random forest.', 'to': 'cross-validation 5-fold dengan metrik akurasi, presisi, recall, dan f1-score serta perbandingan dengan metode random forest'}
+  node_substitution: cost=0.095, {'from': 'akurasi eksperimen mencapai 98,7 %.', 'to': 'model mencapai akurasi 98,7%.'}
+  node_substitution: cost=0.094, {'from': 'f1‐score mencapai 0,987.', 'to': 'model mencapai f1-score 0,987.'}
+  node_substitution: cost=0.197, {'from': 'performa model cnn‐rnn mengungguli random forest.', 'to': 'model mengungguli metode tradisional seperti random forest.'}
+  node_substitution: cost=0.014, {'from': 'pembelajaran mendalam terbukti meningkatkan kemampuan deteksi intrusi secara real‐time.', 'to': 'pembelajaran mendalam efektif meningkatkan deteksi intrusi secara real-time.'}
+  node_substitution: cost=0.046, {'from': 'kebutuhan akan sistem deteksi intrusi', 'to': 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat'}
+  node_substitution: cost=0.718, {'from': 'arsitektur cnn‐rnn', 'to': 'reduksi dimensi'}
+  node_substitution: cost=0.534, {'from': 'trafik jaringan menjadi normal atau berbahaya', 'to': 'kelas berbahaya'}
+  node_substitution: cost=0.374, {'from': 'sumber data', 'to': 'dataset cicids2017'}
+  node_substitution: cost=0.015, {'from': 'pra‐pemrosesan', 'to': 'pra-pemrosesan'}
+  node_substitution: cost=0.428, {'from': 'reduksi dimensi melalui pca', 'to': 'arsitektur cnn-rnn dengan pra-pemrosesan data (normalisasi fitur dan reduksi dimensi menggunakan pca)'}
+  node_substitution: cost=0.127, {'from': 'teknik cross‐validation 5‐fold', 'to': 'cross-validation 5-fold'}
+  node_substitution: cost=0.240, {'from': 'metrik akurasi', 'to': 'akurasi'}
+  node_substitution: cost=0.382, {'from': 'metrik presisi', 'to': 'presisi'}
+  node_substitution: cost=0.308, {'from': 'metrik recall', 'to': 'recall'}
+  node_substitution: cost=0.169, {'from': 'metrik f1‐score', 'to': 'f1-score'}
+  node_substitution: cost=0.699, {'from': 'akurasi 98, 7 %', 'to': 'kelas normal'}
+  node_substitution: cost=0.657, {'from': 'f1‐score 0, 987', 'to': 'pca'}
+  node_substitution: cost=0.442, {'from': 'temuan', 'to': 'pembelajaran mendalam'}
+  node_substitution: cost=0.138, {'from': 'pembelajaran mendalam dalam meningkatkan kemampuan deteksi intrusi real‐time', 'to': 'deteksi intrusi real-time'}
+  node_insertion: cost=1.000, {'node': 'arsitektur cnn-rnn'}
+  node_insertion: cost=1.000, {'node': 'trafik jaringan'}
+
+
+================================================================================
+SAMPLE ID : 58
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang menyumbang emisi karbon signifikan.')
+  ('penelitian', 'bertopik', 'energi rumah tangga / efisiensi energi / lingkungan / psikologi sosial')
+  ('penelitian', 'berjudul', 'norma sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga')
+  ('penelitian', 'menggunakan metodologi', 'percobaan lapangan (field experiment) selama tiga bulan pada 500 rumah; dua grup menerima umpan balik energi berbasis norma sosial (perbandingan dengan tetangga), satu grup kontrol menerima umpan balik standar; analisis data menggunakan metode difference‐in‐differences.')
+  ('penelitian', 'menggunakan sumber data', 'data penggunaan listrik yang diukur melalui smart meter pada 500 rumah selama tiga bulan.')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis difference‐in‐differences untuk membandingkan perubahan konsumsi energi antara grup norma sosial dan grup kontrol; pengukuran persentase penurunan rata‐rata konsumsi energi.')
+  ('penelitian', 'menghasilkan', 'grup yang menerima umpan balik berbasis norma sosial mengalami penurunan rata‐rata konsumsi energi sebesar 9,7 %.')
+  ('penelitian', 'menghasilkan', 'grup kontrol hanya mengalami penurunan rata‐rata konsumsi energi sebesar 2,1 %.')
+  ('penelitian', 'menghasilkan', 'temuan menegaskan bahwa norma sosial berperan kuat dalam memotivasi perilaku hemat energi pada rumah tangga.')
+  ('konsumsi energi rumah tangga', 'berkontribusi pada', 'emisi karbon signifikan')
+  ('konsumsi energi rumah tangga', 'tinggi di', 'perkotaan indonesia')
+  ('penelitian', 'berangkat dari', 'permasalahan tingginya konsumsi energi rumah tangga di perkotaan indonesia')
+  ('metode', 'menggunakan', 'percobaan lapangan selama tiga bulan pada 500 rumah')
+  ('percobaan lapangan', 'melibatkan', 'dua grup')
+  ('dua grup', 'menerima', 'umpan balik energi berbasis norma sosial')
+  ('umpan balik energi berbasis norma sosial', 'berupa', 'perbandingan dengan tetangga')
+  ('satu grup kontrol', 'menerima', 'umpan balik standar')
+  ('data penggunaan listrik', 'diukur melalui', 'smart meter')
+  ('data penggunaan listrik', 'dianalisis dengan', 'difference‐in‐differences')
+  ('hasil', 'menunjukkan', 'penurunan rata‐rata konsumsi energi sebesar 9, 7 % pada grup norma sosial')
+  ('hasil', 'menunjukkan', 'penurunan rata‐rata konsumsi energi sebesar 2, 1 % pada grup kontrol')
+  ('penelitian', 'menegaskan', 'peran kuat norma sosial dalam memotivasi perilaku hemat energi')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang berkontribusi terhadap emisi karbon.')
+  ('penelitian', 'bertopik', 'ekonomi energi / perilaku konsumen / lingkungan')
+  ('penelitian', 'berjudul', 'normal sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga')
+  ('penelitian', 'menggunakan metodologi', 'percobaan lapangan dengan analisis difference-in-differences')
+  ('penelitian', 'menggunakan sumber data', 'data penggunaan listrik dari 500 rumah tangga yang diukur melalui smart meter')
+  ('penelitian', 'dievaluasi menggunakan', 'perbandingan antara grup dengan umpan balik norma sosial dan grup kontrol menggunakan difference-in-differences')
+  ('penelitian', 'menghasilkan', 'grup dengan umpan balik norma sosial mengalami penurunan konsumsi energi sebesar 9,7%.')
+  ('penelitian', 'menghasilkan', 'grup kontrol hanya mengalami penurunan sebesar 2,1%.')
+  ('penelitian', 'menghasilkan', 'norma sosial efektif dalam mendorong perilaku hemat energi rumah tangga.')
+  ('studi', 'berangkat dari', 'permasalahan tingginya konsumsi energi rumah tangga')
+  ('permasalahan tingginya konsumsi energi rumah tangga', 'di', 'perkotaan indonesia')
+  ('permasalahan tingginya konsumsi energi rumah tangga', 'menyumbang', 'emisi karbon')
+  ('studi', 'menggunakan', 'percobaan lapangan')
+  ('percobaan lapangan', 'selama', 'tiga bulan')
+  ('percobaan lapangan', 'dilakukan pada', '500 rumah')
+  ('grup norma sosial', 'menerima', 'umpan balik energi berbasis norma sosial')
+  ('umpan balik energi berbasis norma sosial', 'menggunakan', 'perbandingan dengan tetangga')
+  ('grup kontrol', 'menerima', 'umpan balik standar')
+  ('data penggunaan listrik', 'diukur dengan', 'smart meter')
+  ('data penggunaan listrik', 'dianalisis dengan', 'difference-in-differences')
+  ('hasil', 'menunjukkan', 'penurunan rata-rata konsumsi energi sebesar 9.7%')
+  ('penurunan rata-rata konsumsi energi sebesar 9.7%', 'pada', 'grup norma sosial')
+  ('grup kontrol', 'mengalami', 'penurunan rata-rata konsumsi energi sebesar 2.1%')
+  ('studi', 'menegaskan', 'peran kuat norma sosial')
+  ('peran kuat norma sosial', 'dalam memotivasi', 'perilaku hemat energi')
+
+[RESULT]
+GED              : 12.9338
+Normalized GED   : 0.2352
+Similarity       : 0.7648
+Num Operations   : 22
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.014, {'from': 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang menyumbang emisi karbon signifikan.', 'to': 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang berkontribusi terhadap emisi karbon.'}
+  node_substitution: cost=0.188, {'from': 'energi rumah tangga / efisiensi energi / lingkungan / psikologi sosial', 'to': 'ekonomi energi / perilaku konsumen / lingkungan'}
+  node_substitution: cost=0.077, {'from': 'norma sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga', 'to': 'normal sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga'}
+  node_substitution: cost=0.292, {'from': 'percobaan lapangan (field experiment) selama tiga bulan pada 500 rumah; dua grup menerima umpan balik energi berbasis norma sosial (perbandingan dengan tetangga), satu grup kontrol menerima umpan balik standar; analisis data menggunakan metode difference‐in‐differences.', 'to': 'percobaan lapangan dengan analisis difference-in-differences'}
+  node_substitution: cost=0.071, {'from': 'data penggunaan listrik yang diukur melalui smart meter pada 500 rumah selama tiga bulan.', 'to': 'data penggunaan listrik dari 500 rumah tangga yang diukur melalui smart meter'}
+  node_substitution: cost=0.370, {'from': 'analisis difference‐in‐differences untuk membandingkan perubahan konsumsi energi antara grup norma sosial dan grup kontrol; pengukuran persentase penurunan rata‐rata konsumsi energi.', 'to': 'perbandingan antara grup dengan umpan balik norma sosial dan grup kontrol menggunakan difference-in-differences'}
+  node_substitution: cost=0.029, {'from': 'grup yang menerima umpan balik berbasis norma sosial mengalami penurunan rata‐rata konsumsi energi sebesar 9,7 %.', 'to': 'grup dengan umpan balik norma sosial mengalami penurunan konsumsi energi sebesar 9,7%.'}
+  node_substitution: cost=0.187, {'from': 'grup kontrol hanya mengalami penurunan rata‐rata konsumsi energi sebesar 2,1 %.', 'to': 'grup kontrol hanya mengalami penurunan sebesar 2,1%.'}
+  node_substitution: cost=0.083, {'from': 'temuan menegaskan bahwa norma sosial berperan kuat dalam memotivasi perilaku hemat energi pada rumah tangga.', 'to': 'norma sosial efektif dalam mendorong perilaku hemat energi rumah tangga.'}
+  node_substitution: cost=0.111, {'from': 'konsumsi energi rumah tangga', 'to': 'permasalahan tingginya konsumsi energi rumah tangga'}
+  node_substitution: cost=0.045, {'from': 'emisi karbon signifikan', 'to': 'emisi karbon'}
+  node_substitution: cost=0.696, {'from': 'permasalahan tingginya konsumsi energi rumah tangga di perkotaan indonesia', 'to': '500 rumah'}
+  node_substitution: cost=0.286, {'from': 'metode', 'to': 'hasil'}
+  node_substitution: cost=0.473, {'from': 'percobaan lapangan selama tiga bulan pada 500 rumah', 'to': 'tiga bulan'}
+  node_substitution: cost=0.364, {'from': 'dua grup', 'to': 'grup norma sosial'}
+  node_substitution: cost=0.596, {'from': 'satu grup kontrol', 'to': 'peran kuat norma sosial'}
+  node_substitution: cost=0.007, {'from': 'difference‐in‐differences', 'to': 'difference-in-differences'}
+  node_substitution: cost=0.659, {'from': 'hasil', 'to': 'grup kontrol'}
+  node_substitution: cost=0.105, {'from': 'penurunan rata‐rata konsumsi energi sebesar 9, 7 % pada grup norma sosial', 'to': 'penurunan rata-rata konsumsi energi sebesar 9.7%'}
+  node_substitution: cost=0.080, {'from': 'penurunan rata‐rata konsumsi energi sebesar 2, 1 % pada grup kontrol', 'to': 'penurunan rata-rata konsumsi energi sebesar 2.1%'}
+  node_substitution: cost=0.200, {'from': 'peran kuat norma sosial dalam memotivasi perilaku hemat energi', 'to': 'perilaku hemat energi'}
+  node_insertion: cost=1.000, {'node': 'studi'}
+
+
+================================================================================
+SAMPLE ID : 62
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'frekuensi gangguan pada rantai pasokan global meningkat akibat fluktuasi geopolitik, bencana alam, dan volatilitas permintaan, sehingga diperlukan metode untuk mengkuantifikasi risiko dan mengidentifikasi titik‐titik kritis dalam jaringan pasokan.')
+  ('penelitian', 'bertopik', 'manajemen rantai pasokan / supply chain management, manajemen risiko')
+  ('penelitian', 'berjudul', 'pendekatan risiko dalam manajemen rantai pasokan global: model simulasi monte carlo')
+  ('penelitian', 'menggunakan metodologi', 'model simulasi monte carlo dengan analisis sensitivitas untuk kuantifikasi risiko dan identifikasi titik kritis.')
+  ('penelitian', 'menggunakan sumber data', 'data operasional dari 50 perusahaan multinasional yang dikumpulkan selama tiga tahun terakhir.')
+  ('penelitian', 'dievaluasi menggunakan', '- simulasi 10.000 skenario gangguan.- analisis sensitivitas untuk mengukur kontribusi risiko masing‐masing pemasok.- pengukuran penurunan ekspektasi kerugian (23 %) dan peningkatan tingkat layanan (96 %) setelah penerapan strategi diversifikasi dan kontrak fleksibel.')
+  ('penelitian', 'menghasilkan', '23 % dari total risiko terpusat pada tiga pemasok utama.')
+  ('penelitian', 'menghasilkan', 'penerapan strategi diversifikasi dan kontrak fleksibel pada pemasok tersebut menurunkan ekspektasi kerugian sebesar 23 % dan meningkatkan tingkat layanan menjadi 96 %.')
+  ('penelitian', 'menghasilkan', 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.')
+  ('gangguan pada rantai pasokan global', 'disebabkan oleh', 'fluktuasi geopolitik')
+  ('gangguan pada rantai pasokan global', 'disebabkan oleh', 'bencana alam')
+  ('gangguan pada rantai pasokan global', 'disebabkan oleh', 'volatilitas permintaan')
+  ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+  ('model simulasi monte carlo', 'mengkuantifikasi', 'risiko')
+  ('model simulasi monte carlo', 'mengidentifikasi', 'titik kritis dalam jaringan pasokan')
+  ('data operasional', 'dikumpulkan dari', '50 perusahaan multinasional')
+  ('data operasional', 'dikumpulkan selama', 'tiga tahun terakhir')
+  ('data operasional', 'dimasukkan ke dalam', 'model simulasi monte carlo')
+  ('model simulasi monte carlo', 'mensimulasikan', '10.000 skenario gangguan')
+  ('analisis sensitivitas', 'menunjukkan', '23 % risiko total berpusat pada tiga pemasok utama')
+  ('implementasi strategi diversifikasi dan kontrak fleksibel', 'menurunkan', 'ekspektasi kerugian sebesar 23 %')
+  ('implementasi strategi diversifikasi dan kontrak fleksibel', 'meningkatkan', 'tingkat layanan menjadi 96 %')
+  ('model simulasi monte carlo', 'dapat dijadikan', 'alat bantu keputusan')
+  ('alat bantu keputusan', 'digunakan oleh', 'manajer rantai pasokan')
+  ('manajer rantai pasokan', 'merancang', 'kebijakan mitigasi risiko')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'transformasi digital sering gagal karena kurangnya pendekatan manajemen perubahan yang terintegrasi dalam organisasi.')
+  ('penelitian', 'bertopik', 'manajemen / transformasi digital / manajemen perubahan')
+  ('penelitian', 'berjudul', 'model manajemen perubahan pada transformasi digital: studi kasus perusahaan telekomunikasi')
+  ('penelitian', 'menggunakan metodologi', 'desain campuran dengan wawancara mendalam dan survei serta analisis tematik dan regresi berganda')
+  ('penelitian', 'menggunakan sumber data', 'wawancara dengan 15 eksekutif senior dan survei terhadap 124 karyawan')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis tematik untuk data kualitatif dan regresi berganda dengan pengujian signifikansi (β = 0,38 | p < 0,001)')
+  ('penelitian', 'menghasilkan', 'kepemimpinan visioner meningkatkan kesiapan perubahan.')
+  ('penelitian', 'menghasilkan', 'komunikasi dua arah meningkatkan kesiapan perubahan.')
+  ('penelitian', 'menghasilkan', 'pelatihan berkelanjutan meningkatkan kesiapan perubahan.')
+  ('penelitian', 'menghasilkan', 'model adkar disempurnakan untuk konteks digital.')
+  ('penelitian', 'menghasilkan', 'penelitian memberikan rekomendasi praktis bagi manajer perubahan di sektor telekomunikasi.')
+  ('transformasi digital', 'menuntut', 'organisasi')
+  ('organisasi', 'mengimplementasikan', 'perubahan struktural yang cepat')
+  ('kegagalan', 'disebabkan oleh', 'kurangnya pendekatan manajemen perubahan yang terintegrasi')
+  ('penelitian', 'menggunakan', 'desain campuran')
+  ('desain campuran', 'mencakup', 'fase kualitatif')
+  ('desain campuran', 'mencakup', 'fase kuantitatif')
+  ('fase kualitatif', 'menggunakan', 'wawancara mendalam')
+  ('wawancara mendalam', 'dilakukan pada', '15 eksekutif senior')
+  ('fase kuantitatif', 'menggunakan', 'survei')
+  ('survei', 'dilakukan pada', '124 karyawan')
+  ('penelitian', 'menguji', 'model adkar yang dimodifikasi')
+  ('analisis tematik dan regresi berganda', 'mengungkapkan bahwa', 'kepemimpinan visioner, komunikasi dua arah, dan pelatihan berkelanjutan')
+  ('kepemimpinan visioner, komunikasi dua arah, dan pelatihan berkelanjutan', 'meningkatkan', 'kesiapan perubahan (β = 0,38, p < 0,001)')
+  ('kontribusi', 'terletak pada', 'penyempurnaan kerangka adkar')
+  ('penyempurnaan kerangka adkar', 'untuk', 'konteks digital')
+  ('kontribusi', 'terletak pada', 'rekomendasi praktis')
+  ('rekomendasi praktis', 'bagi', 'manajer perubahan dalam sektor telekomunikasi')
+
+[RESULT]
+GED              : 33.0534
+Normalized GED   : 0.5419
+Similarity       : 0.4581
+Num Operations   : 32
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.634, {'from': 'frekuensi gangguan pada rantai pasokan global meningkat akibat fluktuasi geopolitik, bencana alam, dan volatilitas permintaan, sehingga diperlukan metode untuk mengkuantifikasi risiko dan mengidentifikasi titik‐titik kritis dalam jaringan pasokan.', 'to': 'perubahan struktural yang cepat'}
+  node_substitution: cost=0.499, {'from': 'manajemen rantai pasokan / supply chain management, manajemen risiko', 'to': 'manajemen / transformasi digital / manajemen perubahan'}
+  node_substitution: cost=0.798, {'from': 'pendekatan risiko dalam manajemen rantai pasokan global: model simulasi monte carlo', 'to': 'model adkar disempurnakan untuk konteks digital.'}
+  node_substitution: cost=0.504, {'from': 'model simulasi monte carlo dengan analisis sensitivitas untuk kuantifikasi risiko dan identifikasi titik kritis.', 'to': 'analisis tematik untuk data kualitatif dan regresi berganda dengan pengujian signifikansi (β = 0,38 | p < 0,001)'}
+  node_substitution: cost=0.512, {'from': 'data operasional dari 50 perusahaan multinasional yang dikumpulkan selama tiga tahun terakhir.', 'to': 'wawancara dengan 15 eksekutif senior dan survei terhadap 124 karyawan'}
+  node_substitution: cost=0.570, {'from': '- simulasi 10.000 skenario gangguan.- analisis sensitivitas untuk mengukur kontribusi risiko masing‐masing pemasok.- pengukuran penurunan ekspektasi kerugian (23 %) dan peningkatan tingkat layanan (96 %) setelah penerapan strategi diversifikasi dan kontrak fleksibel.', 'to': 'model manajemen perubahan pada transformasi digital: studi kasus perusahaan telekomunikasi'}
+  node_substitution: cost=0.715, {'from': '23 % dari total risiko terpusat pada tiga pemasok utama.', 'to': 'manajer perubahan dalam sektor telekomunikasi'}
+  node_substitution: cost=0.530, {'from': 'penerapan strategi diversifikasi dan kontrak fleksibel pada pemasok tersebut menurunkan ekspektasi kerugian sebesar 23 % dan meningkatkan tingkat layanan menjadi 96 %.', 'to': 'penelitian memberikan rekomendasi praktis bagi manajer perubahan di sektor telekomunikasi.'}
+  node_substitution: cost=0.551, {'from': 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.', 'to': 'desain campuran dengan wawancara mendalam dan survei serta analisis tematik dan regresi berganda'}
+  node_substitution: cost=0.745, {'from': 'gangguan pada rantai pasokan global', 'to': 'kegagalan'}
+  node_substitution: cost=0.659, {'from': 'fluktuasi geopolitik', 'to': 'komunikasi dua arah meningkatkan kesiapan perubahan.'}
+  node_substitution: cost=0.522, {'from': 'bencana alam', 'to': 'survei'}
+  node_substitution: cost=0.573, {'from': 'volatilitas permintaan', 'to': 'kesiapan perubahan (β = 0,38, p < 0,001)'}
+  node_substitution: cost=0.581, {'from': 'model simulasi monte carlo', 'to': 'desain campuran'}
+  node_substitution: cost=0.734, {'from': 'risiko', 'to': 'kepemimpinan visioner meningkatkan kesiapan perubahan.'}
+  node_substitution: cost=0.473, {'from': 'titik kritis dalam jaringan pasokan', 'to': 'fase kualitatif'}
+  node_substitution: cost=0.648, {'from': 'data operasional', 'to': 'transformasi digital'}
+  node_substitution: cost=0.524, {'from': '50 perusahaan multinasional', 'to': '15 eksekutif senior'}
+  node_substitution: cost=0.745, {'from': 'tiga tahun terakhir', 'to': 'konteks digital'}
+  node_substitution: cost=0.619, {'from': '10.000 skenario gangguan', 'to': 'model adkar yang dimodifikasi'}
+  node_substitution: cost=0.395, {'from': 'analisis sensitivitas', 'to': 'analisis tematik dan regresi berganda'}
+  node_substitution: cost=0.799, {'from': '23 % risiko total berpusat pada tiga pemasok utama', 'to': 'transformasi digital sering gagal karena kurangnya pendekatan manajemen perubahan yang terintegrasi dalam organisasi.'}
+  node_substitution: cost=0.690, {'from': 'implementasi strategi diversifikasi dan kontrak fleksibel', 'to': 'kontribusi'}
+  node_substitution: cost=0.743, {'from': 'ekspektasi kerugian sebesar 23 %', 'to': '124 karyawan'}
+  node_substitution: cost=0.844, {'from': 'tingkat layanan menjadi 96 %', 'to': 'pelatihan berkelanjutan meningkatkan kesiapan perubahan.'}
+  node_substitution: cost=0.374, {'from': 'alat bantu keputusan', 'to': 'rekomendasi praktis'}
+  node_substitution: cost=0.511, {'from': 'manajer rantai pasokan', 'to': 'organisasi'}
+  node_substitution: cost=0.562, {'from': 'kebijakan mitigasi risiko', 'to': 'kurangnya pendekatan manajemen perubahan yang terintegrasi'}
+  node_insertion: cost=1.000, {'node': 'fase kuantitatif'}
+  node_insertion: cost=1.000, {'node': 'wawancara mendalam'}
+  node_insertion: cost=1.000, {'node': 'kepemimpinan visioner, komunikasi dua arah, dan pelatihan berkelanjutan'}
+  node_insertion: cost=1.000, {'node': 'penyempurnaan kerangka adkar'}
+
+
+================================================================================
+SAMPLE ID : 118
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kurangnya pemahaman tentang perbedaan aktivasi otak dan mekanisme neural yang mendasari strategi regulasi emosi (reappraisal vs. suppression) pada populasi lansia.')
+  ('penelitian', 'bertopik', 'neurosains kognitif / neuroimaging / psikologi emosi pada lansia')
+  ('penelitian', 'berjudul', 'neural correlates of emotion regulation strategies pada lansia')
+  ('penelitian', 'menggunakan metodologi', 'studi neuroimaging fmri dengan analisis kontras aktivasi otak serta analisis konektivitas fungsional antara wilayah otak (vmpfc‐hippocampus).')
+  ('penelitian', 'menggunakan sumber data', 'sepuluh peserta berusia 65–80 tahun yang menjalani pemindaian fmri sambil melakukan tugas emosional yang menampilkan gambar negatif.')
+  ('penelitian', 'dievaluasi menggunakan', '- analisis kontras statistik (p < .005, fwe‐corrected) untuk mengidentifikasi perbedaan aktivasi vmpfc dan amigdala antara reappraisal dan suppression.- korelasi pearson (r = 0.62, p = .03) antara kekuatan konektivitas vmpfc‐hippocampus dan skor penurunan intensitas emosi.')
+  ('penelitian', 'menghasilkan', 'reappraisal menghasilkan peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc) dan amigdala dibandingkan dengan suppression.')
+  ('penelitian', 'menghasilkan', 'kekuatan konektivitas fungsional antara vmpfc dan hippocampus berhubungan positif dengan penurunan intensitas emosi yang dilaporkan peserta.')
+  ('penelitian', 'menghasilkan', 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.')
+  ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+  ('populasi lansia', 'memiliki', 'usia 65–80 tahun')
+  ('sepuluh peserta', 'menjalani', 'pemindaian fmri')
+  ('peserta', 'melakukan', 'tugas emosional yang melibatkan gambar negatif')
+  ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di vmpfc dan amigdala pada kondisi reappraisal dibandingkan suppression')
+  ('kekuatan konektivitas fungsi antara vmpfc dan hippocampus', 'berhubungan positif dengan', 'skor penurunan intensitas emosi')
+  ('hasil', 'menyiratkan', 'reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut')
+  ('efektivitas reappraisal', 'didukung oleh', 'jaringan saraf yang melibatkan kontrol top‐down dan memori emosional')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perbedaan efektivitas strategi regulasi emosi (reappraisal dan suppression) serta mekanisme aktivasi otak pada populasi lansia belum sepenuhnya dipahami.')
+  ('penelitian', 'bertopik', 'neurosains / psikologi / neuroimaging')
+  ('penelitian', 'berjudul', 'neural correlates of emotion regularion strategies pada lansia')
+  ('penelitian', 'menggunakan metodologi', 'studi neuroimaging menggunakan fmri dengan analisis kontras dan analisis konektivitas fungsional')
+  ('penelitian', 'menggunakan sumber data', 'data fmri dari sepuluh peserta lansia (usia 65–80 tahun) selama tugas emosional dengan gambar negatif')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis kontras aktivitas otak (p < .005 | fwe-corrected) dan analisis korelasi konektivitas fungsional (r = 0.62 | p = .03)')
+  ('penelitian', 'menghasilkan', 'strategi reappraisal menunjukkan peningkatan aktivitas pada vmpfc dan amigdala dibandingkan suppression.')
+  ('penelitian', 'menghasilkan', 'konektivitas antara vmpfc dan hippocampus berkorelasi positif dengan penurunan intensitas emosi.')
+  ('penelitian', 'menghasilkan', 'reappraisal lebih efektif sebagai strategi regulasi emosi pada lansia.')
+  ('penelitian', 'menghasilkan', 'efektivitas didukung oleh jaringan saraf yang melibatkan kontrol top-down dan memori emosional.')
+  ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak')
+  ('perbedaan aktivasi otak', 'selama', 'regulasi emosi')
+  ('regulasi emosi', 'menggunakan', 'strategi reappraisal')
+  ('regulasi emosi', 'menggunakan', 'strategi suppression')
+  ('penelitian neuroimaging', 'pada', 'populasi lansia (usia 65–80 tahun)')
+  ('sepuluh peserta', 'menjalani', 'pemindaian fmri')
+  ('pemindaian fmri', 'saat melakukan', 'tugas emosional')
+  ('tugas emosional', 'melibatkan', 'gambar negatif')
+  ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc)')
+  ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di amigdala')
+  ('peningkatan aktivitas di ventromedial prefrontal', 'lebih tinggi pada', 'strategi reappraisal')
+  ('peningkatan aktivitas di amigdala', 'lebih tinggi pada', 'strategi reappraisal')
+  ('konektivitas fungsi', 'terjadi antara', 'ventromedial prefrontal cortex (vmpfc)')
+  ('konektivitas fungsi', 'terjadi antara', 'hippocampus')
+  ('konektivitas fungsi', 'berhubungan positif dengan', 'skor penurunan emosi (r = 0.62, p = .03)')
+  ('hasil', 'menyiratkan', 'strategi reappraisal')
+  ('strategi reappraisal', 'menjadi', 'strategi regulasi emosi yang lebih efektif')
+  ('hasil', 'didukung oleh', 'jaringan saraf')
+  ('jaringan saraf', 'melibatkan', 'kontrol top-down')
+  ('jaringan saraf', 'melibatkan', 'memori emosional')
+
+[RESULT]
+GED              : 20.5489
+Normalized GED   : 0.3211
+Similarity       : 0.6789
+Num Operations   : 29
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.042, {'from': 'kurangnya pemahaman tentang perbedaan aktivasi otak dan mekanisme neural yang mendasari strategi regulasi emosi (reappraisal vs. suppression) pada populasi lansia.', 'to': 'perbedaan efektivitas strategi regulasi emosi (reappraisal dan suppression) serta mekanisme aktivasi otak pada populasi lansia belum sepenuhnya dipahami.'}
+  node_substitution: cost=0.227, {'from': 'neurosains kognitif / neuroimaging / psikologi emosi pada lansia', 'to': 'neurosains / psikologi / neuroimaging'}
+  node_substitution: cost=0.045, {'from': 'neural correlates of emotion regulation strategies pada lansia', 'to': 'neural correlates of emotion regularion strategies pada lansia'}
+  node_substitution: cost=0.299, {'from': 'studi neuroimaging fmri dengan analisis kontras aktivasi otak serta analisis konektivitas fungsional antara wilayah otak (vmpfc‐hippocampus).', 'to': 'ventromedial prefrontal cortex (vmpfc)'}
+  node_substitution: cost=0.161, {'from': 'sepuluh peserta berusia 65–80 tahun yang menjalani pemindaian fmri sambil melakukan tugas emosional yang menampilkan gambar negatif.', 'to': 'data fmri dari sepuluh peserta lansia (usia 65–80 tahun) selama tugas emosional dengan gambar negatif'}
+  node_substitution: cost=0.237, {'from': '- analisis kontras statistik (p < .005, fwe‐corrected) untuk mengidentifikasi perbedaan aktivasi vmpfc dan amigdala antara reappraisal dan suppression.- korelasi pearson (r = 0.62, p = .03) antara kekuatan konektivitas vmpfc‐hippocampus dan skor penurunan intensitas emosi.', 'to': 'analisis kontras aktivitas otak (p < .005 | fwe-corrected) dan analisis korelasi konektivitas fungsional (r = 0.62 | p = .03)'}
+  node_substitution: cost=0.138, {'from': 'reappraisal menghasilkan peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc) dan amigdala dibandingkan dengan suppression.', 'to': 'peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc)'}
+  node_substitution: cost=0.019, {'from': 'kekuatan konektivitas fungsional antara vmpfc dan hippocampus berhubungan positif dengan penurunan intensitas emosi yang dilaporkan peserta.', 'to': 'konektivitas antara vmpfc dan hippocampus berkorelasi positif dengan penurunan intensitas emosi.'}
+  node_substitution: cost=0.408, {'from': 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.', 'to': 'memori emosional'}
+  node_substitution: cost=0.256, {'from': 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia', 'to': 'strategi regulasi emosi yang lebih efektif'}
+  node_substitution: cost=0.778, {'from': 'populasi lansia', 'to': 'peningkatan aktivitas di ventromedial prefrontal'}
+  node_substitution: cost=0.105, {'from': 'usia 65–80 tahun', 'to': 'populasi lansia (usia 65–80 tahun)'}
+  node_substitution: cost=0.420, {'from': 'pemindaian fmri', 'to': 'studi neuroimaging menggunakan fmri dengan analisis kontras dan analisis konektivitas fungsional'}
+  node_substitution: cost=0.634, {'from': 'peserta', 'to': 'tugas emosional'}
+  node_substitution: cost=0.285, {'from': 'tugas emosional yang melibatkan gambar negatif', 'to': 'gambar negatif'}
+  node_substitution: cost=0.032, {'from': 'peningkatan aktivitas di vmpfc dan amigdala pada kondisi reappraisal dibandingkan suppression', 'to': 'strategi reappraisal menunjukkan peningkatan aktivitas pada vmpfc dan amigdala dibandingkan suppression.'}
+  node_substitution: cost=0.388, {'from': 'kekuatan konektivitas fungsi antara vmpfc dan hippocampus', 'to': 'perbedaan aktivasi otak'}
+  node_substitution: cost=0.142, {'from': 'skor penurunan intensitas emosi', 'to': 'skor penurunan emosi (r = 0.62, p = .03)'}
+  node_substitution: cost=0.028, {'from': 'reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut', 'to': 'reappraisal lebih efektif sebagai strategi regulasi emosi pada lansia.'}
+  node_substitution: cost=0.800, {'from': 'efektivitas reappraisal', 'to': 'pemindaian fmri'}
+  node_substitution: cost=0.104, {'from': 'jaringan saraf yang melibatkan kontrol top‐down dan memori emosional', 'to': 'efektivitas didukung oleh jaringan saraf yang melibatkan kontrol top-down dan memori emosional.'}
+  node_insertion: cost=1.000, {'node': 'regulasi emosi'}
+  node_insertion: cost=1.000, {'node': 'strategi reappraisal'}
+  node_insertion: cost=1.000, {'node': 'strategi suppression'}
+  node_insertion: cost=1.000, {'node': 'peningkatan aktivitas di amigdala'}
+  node_insertion: cost=1.000, {'node': 'konektivitas fungsi'}
+  node_insertion: cost=1.000, {'node': 'hippocampus'}
+  node_insertion: cost=1.000, {'node': 'jaringan saraf'}
+  node_insertion: cost=1.000, {'node': 'kontrol top-down'}
+
+
+================================================================================
+SAMPLE ID : 139
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kurangnya pemahaman tentang bagaimana portal berita lokal memframing isu perubahan iklim, khususnya dominasi framing ekonomi dan keterbatasan framing ilmiah yang dapat menghambat kesadaran publik serta dukungan kebijakan lingkungan berbasis bukti.')
+  ('penelitian', 'bertopik', 'komunikasi massa / media studies – lingkungan (perubahan iklim)')
+  ('penelitian', 'berjudul', 'analisis framing berita online terhadap isu perubahan iklim di media lokal')
+  ('penelitian', 'menggunakan metodologi', 'penelitian kualitatif dengan metode analisis wacana kritis (critical discourse analysis).')
+  ('penelitian', 'menggunakan sumber data', '200 artikel yang dipilih secara purposif dari lima portal berita lokal selama tahun 2022.')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis tematik terhadap kategori framing (ilmiah, ekonomi, politik) untuk mengidentifikasi dominasi dan kekurangan masing‐masing kerangka.')
+  ('penelitian', 'menghasilkan', 'framing ekonomi mendominasi laporan, menekankan biaya mitigasi perubahan iklim.')
+  ('penelitian', 'menghasilkan', 'framing ilmiah terbatas pada penyajian data statistik tanpa mengaitkan konsekuensi sosial.')
+  ('penelitian', 'menghasilkan', 'framing politik tidak disebutkan dominan dalam temuan.')
+  ('penelitian', 'menghasilkan', 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.')
+  ('penelitian', 'menghasilkan', 'keseimbangan framing dianggap penting untuk memperkuat kesadaran publik dan mendukung kebijakan lingkungan yang berbasis bukti.')
+  ('penelitian kualitatif', 'memeriksa', 'strategi framing yang diterapkan oleh lima portal berita lokal')
+  ('penelitian kualitatif', 'dilakukan pada', 'tahun 2022')
+  ('penelitian kualitatif', 'menggunakan', 'metode analisis wacana kritis')
+  ('penelitian kualitatif', 'memilih', '200 artikel secara purposif')
+  ('200 artikel', 'dikategorikan ke dalam', 'tiga kerangka utama (ilmiah, ekonomi, politik)')
+  ('framing ekonomi', 'menekankan', 'biaya mitigasi')
+  ('framing ilmiah', 'terbatas pada', 'data statistik')
+  ('data statistik', 'tidak menyertakan', 'penjelasan konsekuensi sosial')
+  ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+  ('peningkatan keseimbangan framing', 'memperkuat', 'kesadaran publik')
+  ('peningkatan keseimbangan framing', 'mendukung', 'kebijakan lingkungan berbasis bukti')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perlu dievaluasi efektivitas program literasi media berbasis permainan dalam meningkatkan kemampuan kritis siswa smp.')
+  ('penelitian', 'bertopik', 'pendidikan / literasi media / teknologi pendidikan')
+  ('penelitian', 'berjudul', 'efektivitas program literasi berbasis game pada siswa sekolah menengah pertama')
+  ('penelitian', 'menggunakan metodologi', 'penelitian tindakan kelas dengan desain eksperimen (kelompok eksperimen dan kontrol)')
+  ('penelitian', 'menggunakan sumber data', 'data dari 120 siswa kelas vii dengan hasil pre-test dan post-test menggunakan skala critical media literacy')
+  ('penelitian', 'dievaluasi menggunakan', 'perbandingan pre-test dan post-test dengan uji signifikansi (p < 0.001) serta analisis kualitatif')
+  ('penelitian', 'menghasilkan', 'kelompok eksperimen mengalami peningkatan skor rata-rata sebesar 23 poin.')
+  ('penelitian', 'menghasilkan', 'program game interaktif meningkatkan kemampuan kritis siswa.')
+  ('penelitian', 'menghasilkan', 'terjadi peningkatan motivasi belajar.')
+  ('penelitian', 'menghasilkan', 'siswa lebih mampu mengidentifikasi bias media.')
+  ('penelitian', 'menghasilkan', 'pendekatan gamifikasi efektif untuk integrasi dalam kurikulum literasi media.')
+  ('penelitian tindakan kelas', 'menguji', 'dampak program literasi media')
+  ('dampak program literasi media', 'dirancang sebagai', 'permainan edukatif')
+  ('dampak program literasi media', 'terhadap', 'kemampuan kritis siswa smp')
+  ('penelitian', 'melibatkan', '120 siswa kelas vii')
+  ('120 siswa kelas vii', 'dibagi menjadi', 'kelompok eksperimen')
+  ('120 siswa kelas vii', 'dibagi menjadi', 'kelompok kontrol')
+  ('kelompok eksperimen', 'mengikuti', 'modul game interaktif')
+  ('kelompok kontrol', 'menerima', 'pembelajaran konvensional')
+  ('modul game interaktif', 'berlangsung selama', '8 minggu')
+  ('pre-test', 'menggunakan', 'skala critical media literacy')
+  ('post-test', 'menggunakan', 'skala critical media literacy')
+  ('kelompok eksperimen', 'menunjukkan peningkatan', 'skor rata-rata sebesar 23 poin')
+  ('analisis kualitatif', 'mengungkapkan', 'peningkatan motivasi belajar')
+  ('analisis kualitatif', 'mengungkapkan', 'peningkatan kemampuan mengidentifikasi bias media')
+  ('hasil', 'mendukung', 'integrasi pendekatan gamifikasi')
+  ('integrasi pendekatan gamifikasi', 'dalam', 'kurikulum literasi media')
+
+[RESULT]
+GED              : 26.3321
+Normalized GED   : 0.4463
+Similarity       : 0.5537
+Num Operations   : 31
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.575, {'from': 'kurangnya pemahaman tentang bagaimana portal berita lokal memframing isu perubahan iklim, khususnya dominasi framing ekonomi dan keterbatasan framing ilmiah yang dapat menghambat kesadaran publik serta dukungan kebijakan lingkungan berbasis bukti.', 'to': 'peningkatan kemampuan mengidentifikasi bias media'}
+  node_substitution: cost=0.448, {'from': 'komunikasi massa / media studies – lingkungan (perubahan iklim)', 'to': 'pendidikan / literasi media / teknologi pendidikan'}
+  node_substitution: cost=0.463, {'from': 'analisis framing berita online terhadap isu perubahan iklim di media lokal', 'to': 'skala critical media literacy'}
+  node_substitution: cost=0.599, {'from': 'penelitian kualitatif dengan metode analisis wacana kritis (critical discourse analysis).', 'to': 'perlu dievaluasi efektivitas program literasi media berbasis permainan dalam meningkatkan kemampuan kritis siswa smp.'}
+  node_substitution: cost=0.639, {'from': '200 artikel yang dipilih secara purposif dari lima portal berita lokal selama tahun 2022.', 'to': 'data dari 120 siswa kelas vii dengan hasil pre-test dan post-test menggunakan skala critical media literacy'}
+  node_substitution: cost=0.574, {'from': 'analisis tematik terhadap kategori framing (ilmiah, ekonomi, politik) untuk mengidentifikasi dominasi dan kekurangan masing‐masing kerangka.', 'to': 'integrasi pendekatan gamifikasi'}
+  node_substitution: cost=0.844, {'from': 'framing ekonomi mendominasi laporan, menekankan biaya mitigasi perubahan iklim.', 'to': 'peningkatan motivasi belajar'}
+  node_substitution: cost=0.612, {'from': 'framing ilmiah terbatas pada penyajian data statistik tanpa mengaitkan konsekuensi sosial.', 'to': 'perbandingan pre-test dan post-test dengan uji signifikansi (p < 0.001) serta analisis kualitatif'}
+  node_substitution: cost=0.941, {'from': 'framing politik tidak disebutkan dominan dalam temuan.', 'to': 'kelompok eksperimen mengalami peningkatan skor rata-rata sebesar 23 poin.'}
+  node_substitution: cost=0.647, {'from': 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.', 'to': 'terjadi peningkatan motivasi belajar.'}
+  node_substitution: cost=0.768, {'from': 'keseimbangan framing dianggap penting untuk memperkuat kesadaran publik dan mendukung kebijakan lingkungan yang berbasis bukti.', 'to': 'efektivitas program literasi berbasis game pada siswa sekolah menengah pertama'}
+  node_substitution: cost=0.110, {'from': 'penelitian kualitatif', 'to': 'analisis kualitatif'}
+  node_substitution: cost=0.513, {'from': 'strategi framing yang diterapkan oleh lima portal berita lokal', 'to': 'pendekatan gamifikasi efektif untuk integrasi dalam kurikulum literasi media.'}
+  node_substitution: cost=0.708, {'from': 'tahun 2022', 'to': '8 minggu'}
+  node_substitution: cost=0.460, {'from': 'metode analisis wacana kritis', 'to': 'kemampuan kritis siswa smp'}
+  node_substitution: cost=0.606, {'from': '200 artikel secara purposif', 'to': 'kurikulum literasi media'}
+  node_substitution: cost=0.756, {'from': '200 artikel', 'to': 'post-test'}
+  node_substitution: cost=0.794, {'from': 'tiga kerangka utama (ilmiah, ekonomi, politik)', 'to': 'skor rata-rata sebesar 23 poin'}
+  node_substitution: cost=0.607, {'from': 'framing ekonomi', 'to': 'hasil'}
+  node_substitution: cost=0.698, {'from': 'biaya mitigasi', 'to': 'pembelajaran konvensional'}
+  node_substitution: cost=0.653, {'from': 'framing ilmiah', 'to': 'pre-test'}
+  node_substitution: cost=0.702, {'from': 'data statistik', 'to': 'kelompok kontrol'}
+  node_substitution: cost=0.704, {'from': 'penjelasan konsekuensi sosial', 'to': 'permainan edukatif'}
+  node_substitution: cost=0.308, {'from': 'studi', 'to': 'penelitian tindakan kelas'}
+  node_substitution: cost=0.687, {'from': 'kebutuhan peningkatan keseimbangan framing', 'to': 'program game interaktif meningkatkan kemampuan kritis siswa.'}
+  node_substitution: cost=0.709, {'from': 'peningkatan keseimbangan framing', 'to': 'dampak program literasi media'}
+  node_substitution: cost=0.559, {'from': 'kesadaran publik', 'to': 'siswa lebih mampu mengidentifikasi bias media.'}
+  node_substitution: cost=0.649, {'from': 'kebijakan lingkungan berbasis bukti', 'to': 'penelitian tindakan kelas dengan desain eksperimen (kelompok eksperimen dan kontrol)'}
+  node_insertion: cost=1.000, {'node': '120 siswa kelas vii'}
+  node_insertion: cost=1.000, {'node': 'kelompok eksperimen'}
+  node_insertion: cost=1.000, {'node': 'modul game interaktif'}
+
+
+================================================================================
+SAMPLE ID : 224
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'emisi karbon indonesia masih berada di atas target mitigasi yang ditetapkan dalam perjanjian paris, sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.')
+  ('penelitian', 'bertopik', 'energi terbarukan, kebijakan publik, perubahan iklim, sistem dinamika')
+  ('penelitian', 'berjudul', 'model dinamika sistem untuk evaluasi kebijakan energi terbarukan dalam mengurangi emisi karbon nasional indonesia')
+  ('penelitian', 'menggunakan metodologi', 'pemodelan dinamika sistem (system dynamics) menggunakan perangkat vensim, dengan integrasi variabel ekonomi, energi, dan lingkungan untuk periode 2020‐2050.')
+  ('penelitian', 'menggunakan sumber data', 'proyeksi konsumsi energi sektor industri, proyeksi konsumsi energi sektor transportasi, dan kapasitas pembangkit listrik terbarukan yang bersumber dari rencana umum energi nasional.')
+  ('penelitian', 'dievaluasi menggunakan', 'simulasi skenario yang mengukur dampak perubahan pangsa energi terbarukan terhadap emisi co2 nasional dan biaya energi pada tahun 2050.')
+  ('penelitian', 'menghasilkan', 'meningkatkan pangsa energi terbarukan menjadi 45 % dapat menurunkan emisi co2 nasional sebesar 28 % pada tahun 2050.')
+  ('penelitian', 'menghasilkan', 'peningkatan tersebut juga menghasilkan penurunan biaya energi sebesar 12 %.')
+  ('penelitian', 'menghasilkan', 'model dinamika sistem berfungsi sebagai alat keputusan bagi pembuat kebijakan untuk menyeimbangkan pertumbuhan ekonomi dengan upaya mitigasi iklim.')
+  ('emisi karbon indonesia', 'berada di atas', 'target mitigasi')
+  ('target mitigasi', 'ditetapkan dalam', 'perjanjian paris')
+  ('penelitian', 'mengembangkan', 'model dinamika sistem (system dynamics)')
+  ('model dinamika sistem', 'dibangun dengan', 'vensim')
+  ('model dinamika sistem', 'menggabungkan', 'variabel ekonomi')
+  ('model dinamika sistem', 'menggabungkan', 'variabel energi')
+  ('model dinamika sistem', 'menggabungkan', 'variabel lingkungan')
+  ('model dinamika sistem', 'berlaku selama', 'periode 2020‐2050')
+  ('data input', 'meliputi', 'proyeksi konsumsi energi sektor industri')
+  ('data input', 'meliputi', 'proyeksi konsumsi energi sektor transportasi')
+  ('data input', 'meliputi', 'kapasitas pembangkit listrik terbarukan')
+  ('kapasitas pembangkit listrik terbarukan', 'berdasarkan', 'rencana umum energi nasional (ruen)')
+  ('simulasi', 'mengindikasikan bahwa', 'pangsa energi terbarukan (45 %) dapat menurunkan emisi co2 nasional (28 %) pada tahun 2050')
+  ('pangsa energi terbarukan (45 %)', 'menurunkan', 'biaya energi (12 %)')
+  ('model dinamika sistem', 'menyediakan', 'alat keputusan bagi pembuat kebijakan')
+  ('alat keputusan', 'membantu menyeimbangkan', 'pertumbuhan ekonomi')
+  ('alat keputusan', 'membantu menyeimbangkan', 'mitigasi iklim')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'emisi karbon indonesia masih melebihi target mitigasi sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.')
+  ('penelitian', 'bertopik', 'energi / lingkungan / kebijakan publik')
+  ('penelitian', 'berjudul', 'model dinamika sistem untuk evaluasi kebijakan energi terbarukan dalam mengurangi emisi karbon nasional indonesia')
+  ('penelitian', 'menggunakan metodologi', 'model dinamika sistem (system dynamics) menggunakan vensim dengan integrasi variabel ekonomi, energi, dan lingkungan')
+  ('penelitian', 'menggunakan sumber data', 'proyeksi konsumsi energi sektor industri dan transportasi serta kapasitas pembangkit listrik terbarukan berdasarkan rencana umum energi nasional')
+  ('penelitian', 'dievaluasi menggunakan', 'simulasi skenario hingga tahun 2050 untuk menganalisis dampak peningkatan pangsa energi terbarukan terhadap emisi co2 dan biaya energi')
+  ('penelitian', 'menghasilkan', 'peningkatan pangsa energi terbarukan menjadi 45% menurunkan emisi co2 nasional sebesar 28% pada tahun 2050.')
+  ('penelitian', 'menghasilkan', 'biaya energi menurun sebesar 12%.')
+  ('penelitian', 'menghasilkan', 'model mendukung pengambilan keputusan dalam menyeimbangkan pertumbuhan ekonomi dan mitigasi iklim.')
+  ('emisi karbon indonesia', 'berada di atas', 'target mitigasi')
+  ('target mitigasi', 'ditetapkan dalam', 'perjanjian paris')
+  ('emisi karbon indonesia', 'menuntut', 'evaluasi kebijakan energi terbarukan yang komprehensif')
+  ('penelitian', 'mengembangkan', 'model dinamika sistem')
+  ('model dinamika sistem', 'dengan', 'vensim')
+  ('model dinamika sistem', 'menggabungkan', 'variabel ekonomi, energi, dan lingkungan')
+  ('variabel ekonomi, energi, dan lingkungan', 'selama', 'periode 2020-2050')
+  ('data input', 'meliputi', 'proyeksi konsumsi energi')
+  ('proyeksi konsumsi energi', 'mencakup', 'sektor industri')
+  ('proyeksi konsumsi energi', 'mencakup', 'sektor transportasi')
+  ('data input', 'meliputi', 'kapasitas pembangkit listrik terbarukan')
+  ('kapasitas pembangkit listrik terbarukan', 'berdasarkan', 'rencana umum energi nasional')
+  ('simulasi', 'mengindikasikan', 'peningkatan pangsa energi terbarukan 45%')
+  ('peningkatan pangsa energi terbarukan 45%', 'menurunkan', 'emisi co2 nasional sebesar 28%')
+  ('emisi co2 nasional sebesar 28%', 'terjadi pada', 'tahun 2050')
+  ('peningkatan pangsa energi terbarukan 45%', 'menurunkan', 'biaya energi sebesar 12%')
+  ('model dinamika sistem', 'menyediakan alat bagi', 'pembuat kebijakan')
+  ('pembuat kebijakan', 'untuk menyeimbangkan', 'pertumbuhan ekonomi')
+  ('pembuat kebijakan', 'untuk menyeimbangkan', 'mitigasi iklim')
+
+[RESULT]
+GED              : 15.5395
+Normalized GED   : 0.2547
+Similarity       : 0.7453
+Num Operations   : 23
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.084, {'from': 'emisi karbon indonesia masih berada di atas target mitigasi yang ditetapkan dalam perjanjian paris, sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.', 'to': 'emisi karbon indonesia masih melebihi target mitigasi sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.'}
+  node_substitution: cost=0.107, {'from': 'energi terbarukan, kebijakan publik, perubahan iklim, sistem dinamika', 'to': 'energi / lingkungan / kebijakan publik'}
+  node_substitution: cost=0.576, {'from': 'pemodelan dinamika sistem (system dynamics) menggunakan perangkat vensim, dengan integrasi variabel ekonomi, energi, dan lingkungan untuk periode 2020‐2050.', 'to': 'tahun 2050'}
+  node_substitution: cost=0.026, {'from': 'proyeksi konsumsi energi sektor industri, proyeksi konsumsi energi sektor transportasi, dan kapasitas pembangkit listrik terbarukan yang bersumber dari rencana umum energi nasional.', 'to': 'proyeksi konsumsi energi sektor industri dan transportasi serta kapasitas pembangkit listrik terbarukan berdasarkan rencana umum energi nasional'}
+  node_substitution: cost=0.013, {'from': 'simulasi skenario yang mengukur dampak perubahan pangsa energi terbarukan terhadap emisi co2 nasional dan biaya energi pada tahun 2050.', 'to': 'simulasi skenario hingga tahun 2050 untuk menganalisis dampak peningkatan pangsa energi terbarukan terhadap emisi co2 dan biaya energi'}
+  node_substitution: cost=0.011, {'from': 'meningkatkan pangsa energi terbarukan menjadi 45 % dapat menurunkan emisi co2 nasional sebesar 28 % pada tahun 2050.', 'to': 'peningkatan pangsa energi terbarukan menjadi 45% menurunkan emisi co2 nasional sebesar 28% pada tahun 2050.'}
+  node_substitution: cost=0.108, {'from': 'peningkatan tersebut juga menghasilkan penurunan biaya energi sebesar 12 %.', 'to': 'biaya energi menurun sebesar 12%.'}
+  node_substitution: cost=0.103, {'from': 'model dinamika sistem berfungsi sebagai alat keputusan bagi pembuat kebijakan untuk menyeimbangkan pertumbuhan ekonomi dengan upaya mitigasi iklim.', 'to': 'model mendukung pengambilan keputusan dalam menyeimbangkan pertumbuhan ekonomi dan mitigasi iklim.'}
+  node_substitution: cost=0.196, {'from': 'model dinamika sistem (system dynamics)', 'to': 'model dinamika sistem (system dynamics) menggunakan vensim dengan integrasi variabel ekonomi, energi, dan lingkungan'}
+  node_deletion: cost=1.000, {'node': 'model dinamika sistem'}
+  node_substitution: cost=0.429, {'from': 'variabel ekonomi', 'to': 'sektor industri'}
+  node_substitution: cost=0.448, {'from': 'variabel energi', 'to': 'evaluasi kebijakan energi terbarukan yang komprehensif'}
+  node_substitution: cost=0.225, {'from': 'variabel lingkungan', 'to': 'variabel ekonomi, energi, dan lingkungan'}
+  node_substitution: cost=0.009, {'from': 'periode 2020‐2050', 'to': 'periode 2020-2050'}
+  node_substitution: cost=0.727, {'from': 'data input', 'to': 'model dinamika sistem'}
+  node_substitution: cost=0.115, {'from': 'proyeksi konsumsi energi sektor industri', 'to': 'proyeksi konsumsi energi'}
+  node_substitution: cost=0.250, {'from': 'proyeksi konsumsi energi sektor transportasi', 'to': 'sektor transportasi'}
+  node_substitution: cost=0.019, {'from': 'rencana umum energi nasional (ruen)', 'to': 'rencana umum energi nasional'}
+  node_substitution: cost=0.375, {'from': 'pangsa energi terbarukan (45 %) dapat menurunkan emisi co2 nasional (28 %) pada tahun 2050', 'to': 'emisi co2 nasional sebesar 28%'}
+  node_substitution: cost=0.066, {'from': 'pangsa energi terbarukan (45 %)', 'to': 'peningkatan pangsa energi terbarukan 45%'}
+  node_substitution: cost=0.046, {'from': 'biaya energi (12 %)', 'to': 'biaya energi sebesar 12%'}
+  node_substitution: cost=0.139, {'from': 'alat keputusan bagi pembuat kebijakan', 'to': 'pembuat kebijakan'}
+  node_substitution: cost=0.468, {'from': 'alat keputusan', 'to': 'data input'}
+
+
+================================================================================
+SAMPLE ID : 291
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'pengembangan aplikasi internet of things (iot) pada lingkungan edge computing masih menghadapi tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya.')
+  ('penelitian', 'bertopik', 'computer science – software engineering, internet of things, edge computing')
+  ('penelitian', 'berjudul', 'pendekatan model-driven engineering untuk pengembangan aplikasi iot berbasis edge computing')
+  ('penelitian', 'menggunakan metodologi', 'model-driven engineering (mde) dengan meta‐model khusus iot untuk otomatisasi generasi kode konfigurasi dan adaptor komunikasi.')
+  ('penelitian', 'menggunakan sumber data', 'tiga skenario smart‐city yang melibatkan sensor suhu, kamera cctv, dan actuator lampu jalan (digunakan dalam implementasi prototipe).')
+  ('penelitian', 'dievaluasi menggunakan', 'pengukuran waktu pengembangan, konsumsi memori, dan latensi jaringan; perbandingan dengan pendekatan tradisional (metrik: pengurangan waktu pengkodean 42 % dan penurunan penggunaan memori hingga 18 %).')
+  ('penelitian', 'menghasilkan', 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional.')
+  ('penelitian', 'menghasilkan', 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional.')
+  ('penelitian', 'menghasilkan', 'peningkatan konsistensi interoperabilitas antar perangkat.')
+  ('pengembangan aplikasi iot pada edge computing', 'menghadapi', 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya')
+  ('penelitian', 'mengusulkan', 'kerangka kerja mde')
+  ('kerangka kerja mde', 'memanfaatkan', 'meta‐model khusus iot')
+  ('meta‐model khusus iot', 'secara otomatis menghasilkan', 'kode konfigurasi dan adaptor komunikasi')
+  ('evaluasi', 'dilakukan dengan mengimplementasikan', 'prototipe pada tiga skenario smart‐city')
+  ('skenario smart‐city', 'melibatkan', 'sensor suhu, kamera cctv, dan actuator lampu jalan')
+  ('evaluasi', 'mengukur', 'waktu pengembangan, konsumsi memori, dan latensi jaringan')
+  ('hasil', 'menunjukkan', 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional')
+  ('hasil', 'menunjukkan', 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional')
+  ('hasil', 'meningkatkan', 'konsistensi interoperabilitas antar perangkat')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'pengembangan aplikasi iot pada edge computing menghadapi tantangan heterogenitas perangkat dan keterbatasan sumber daya.')
+  ('penelitian', 'bertopik', 'rekayasa perangkat lunak / iot / edge computing')
+  ('penelitian', 'berjudul', 'pendekatan model-driven engineering untuk pengembangan aplikasi iot berbasis edge computing')
+  ('penelitian', 'menggunakan metodologi', 'model-driven engineering (mde) dengan meta-model khusus iot untuk otomatisasi generasi kode dan adaptor komunikasi')
+  ('penelitian', 'dievaluasi menggunakan', 'implementasi prototipe pada tiga skenario smart-city dan pengukuran waktu pengembangan | konsumsi memori | serta latensi jaringan')
+  ('penelitian', 'menghasilkan', 'waktu pengkodean berkurang sebesar 42%.')
+  ('penelitian', 'menghasilkan', 'penggunaan memori menurun hingga 18%.')
+  ('penelitian', 'menghasilkan', 'interoperabilitas antar perangkat meningkat.')
+  ('penelitian', 'menghasilkan', 'pendekatan mde lebih efisien dibandingkan pendekatan tradisional.')
+  ('pengembangan aplikasi iot', 'pada', 'edge computing')
+  ('pengembangan aplikasi iot', 'menghadapi', 'tantangan heterogenitas perangkat')
+  ('pengembangan aplikasi iot', 'menghadapi', 'tantangan kepatuhan pada batasan sumber daya')
+  ('penelitian', 'mengusulkan', 'kerangka kerja model-driven engineering (mde)')
+  ('kerangka kerja model-driven engineering (mde)', 'memanfaatkan', 'meta-model khusus iot')
+  ('meta-model khusus iot', 'untuk menghasilkan', 'kode konfigurasi')
+  ('meta-model khusus iot', 'untuk menghasilkan', 'adaptor komunikasi')
+  ('penelitian', 'menggunakan', 'metode evaluasi')
+  ('metode evaluasi', 'dengan mengimplementasi', 'prototipe')
+  ('prototipe', 'diterapkan pada', 'skenario smart-city')
+  ('skenario smart-city', 'melibatkan', 'sensor suhu')
+  ('skenario smart-city', 'melibatkan', 'kamera cctv')
+  ('skenario smart-city', 'melibatkan', 'aktuator lampu jalan')
+  ('metode evaluasi', 'mengukur', 'waktu pengembangan')
+  ('metode evaluasi', 'mengukur', 'konsumsi memori')
+  ('metode evaluasi', 'mengukur', 'latensi jaringan')
+  ('hasil', 'menunjukkan', 'pengurangan waktu pengodean sebesar 42%')
+  ('hasil', 'menunjukkan', 'penurunan penggunaan memori hingga 18%')
+  ('penurunan penggunaan memori hingga 18%', 'dibandingkan', 'pendekatan tradisional')
+  ('hasil', 'menunjukkan', 'meningkatkan konsistensi interoperabilitas antar perangkat')
+
+[RESULT]
+GED              : 18.5853
+Normalized GED   : 0.3047
+Similarity       : 0.6953
+Num Operations   : 29
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.078, {'from': 'pengembangan aplikasi internet of things (iot) pada lingkungan edge computing masih menghadapi tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya.', 'to': 'pengembangan aplikasi iot pada edge computing menghadapi tantangan heterogenitas perangkat dan keterbatasan sumber daya.'}
+  node_substitution: cost=0.231, {'from': 'computer science – software engineering, internet of things, edge computing', 'to': 'edge computing'}
+  node_substitution: cost=0.017, {'from': 'model-driven engineering (mde) dengan meta‐model khusus iot untuk otomatisasi generasi kode konfigurasi dan adaptor komunikasi.', 'to': 'model-driven engineering (mde) dengan meta-model khusus iot untuk otomatisasi generasi kode dan adaptor komunikasi'}
+  node_substitution: cost=0.394, {'from': 'tiga skenario smart‐city yang melibatkan sensor suhu, kamera cctv, dan actuator lampu jalan (digunakan dalam implementasi prototipe).', 'to': 'aktuator lampu jalan'}
+  node_substitution: cost=0.316, {'from': 'pengukuran waktu pengembangan, konsumsi memori, dan latensi jaringan; perbandingan dengan pendekatan tradisional (metrik: pengurangan waktu pengkodean 42 % dan penurunan penggunaan memori hingga 18 %).', 'to': 'konsumsi memori'}
+  node_substitution: cost=0.070, {'from': 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional.', 'to': 'waktu pengkodean berkurang sebesar 42%.'}
+  node_substitution: cost=0.595, {'from': 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional.', 'to': 'pendekatan mde lebih efisien dibandingkan pendekatan tradisional.'}
+  node_substitution: cost=0.109, {'from': 'peningkatan konsistensi interoperabilitas antar perangkat.', 'to': 'interoperabilitas antar perangkat meningkat.'}
+  node_substitution: cost=0.056, {'from': 'pengembangan aplikasi iot pada edge computing', 'to': 'rekayasa perangkat lunak / iot / edge computing'}
+  node_substitution: cost=0.141, {'from': 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya', 'to': 'tantangan heterogenitas perangkat'}
+  node_substitution: cost=0.408, {'from': 'kerangka kerja mde', 'to': 'prototipe'}
+  node_substitution: cost=0.482, {'from': 'meta‐model khusus iot', 'to': 'kerangka kerja model-driven engineering (mde)'}
+  node_substitution: cost=0.117, {'from': 'kode konfigurasi dan adaptor komunikasi', 'to': 'adaptor komunikasi'}
+  node_substitution: cost=0.696, {'from': 'evaluasi', 'to': 'meta-model khusus iot'}
+  node_substitution: cost=0.173, {'from': 'prototipe pada tiga skenario smart‐city', 'to': 'implementasi prototipe pada tiga skenario smart-city dan pengukuran waktu pengembangan | konsumsi memori | serta latensi jaringan'}
+  node_substitution: cost=0.834, {'from': 'skenario smart‐city', 'to': 'penurunan penggunaan memori hingga 18%'}
+  node_substitution: cost=0.223, {'from': 'sensor suhu, kamera cctv, dan actuator lampu jalan', 'to': 'sensor suhu'}
+  node_substitution: cost=0.398, {'from': 'waktu pengembangan, konsumsi memori, dan latensi jaringan', 'to': 'waktu pengembangan'}
+  node_substitution: cost=0.158, {'from': 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional', 'to': 'pengurangan waktu pengodean sebesar 42%'}
+  node_substitution: cost=0.063, {'from': 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional', 'to': 'penggunaan memori menurun hingga 18%.'}
+  node_substitution: cost=0.026, {'from': 'konsistensi interoperabilitas antar perangkat', 'to': 'meningkatkan konsistensi interoperabilitas antar perangkat'}
+  node_insertion: cost=1.000, {'node': 'pengembangan aplikasi iot'}
+  node_insertion: cost=1.000, {'node': 'tantangan kepatuhan pada batasan sumber daya'}
+  node_insertion: cost=1.000, {'node': 'kode konfigurasi'}
+  node_insertion: cost=1.000, {'node': 'metode evaluasi'}
+  node_insertion: cost=1.000, {'node': 'skenario smart-city'}
+  node_insertion: cost=1.000, {'node': 'kamera cctv'}
+  node_insertion: cost=1.000, {'node': 'latensi jaringan'}
+  node_insertion: cost=1.000, {'node': 'pendekatan tradisional'}
+
+
+================================================================================
+SAMPLE ID : 308
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketidakpastian ekonomi yang dipicu oleh pandemi covid‐19 dan kebutuhan untuk menilai sejauh mana kebijakan fiskal dapat menstabilkan ekonomi negara‐negara berkembang.')
+  ('penelitian', 'bertopik', 'ekonomi makro / kebijakan fiskal / ekonomi pembangunan')
+  ('penelitian', 'berjudul', 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid‐19 di negara berkembang')
+  ('penelitian', 'menggunakan metodologi', 'model var struktural yang diaplikasikan pada data kuartalan tahun 2018‐2022.')
+  ('penelitian', 'menggunakan sumber data', 'data kuartalan 2018‐2022 dari 15 negara berkembang, meliputi variabel pengeluaran pemerintah, defisit fiskal, dan pdb riil.')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis dampak stimulus fiskal sebesar 5 % pdb terhadap pertumbuhan ekonomi dan tingkat pengangguran; pengukuran perubahan dalam poin persentase pada jangka pendek.')
+  ('penelitian', 'menghasilkan', 'stimulus fiskal sebesar 5 % pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.')
+  ('penelitian', 'menghasilkan', 'stimulus fiskal yang sama menurunkan tingkat pengangguran sebesar 0,8 poin persentase dalam jangka pendek.')
+  ('penelitian', 'menghasilkan', 'respons fiskal yang cepat dan terarah terbukti penting untuk menstabilkan ekonomi selama krisis.')
+  ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi pembuat kebijakan dalam merancang paket stimulus yang efektif pada krisis kesehatan serupa.')
+  ('pandemi covid‐19', 'memicu', 'ketidakpastian ekonomi')
+  ('kebijakan fiskal', 'berperan sebagai', 'instrumen stabilisasi')
+  ('penelitian', 'menggabungkan', 'model var struktural')
+  ('model var struktural', 'menggunakan', 'data kuartalan 2018‐2022')
+  ('data kuartalan 2018‐2022', 'mencakup', '15 negara berkembang')
+  ('data kuartalan 2018‐2022', 'mencakup', 'pengeluaran pemerintah')
+  ('data kuartalan 2018‐2022', 'mencakup', 'defisit fiskal')
+  ('data kuartalan 2018‐2022', 'mencakup', 'pdb riil')
+  ('stimulus fiskal 5 % pdb', 'meningkatkan', 'pertumbuhan ekonomi (1,2 poin persentase, jangka pendek)')
+  ('stimulus fiskal 5 % pdb', 'menurunkan', 'tingkat pengangguran (0,8 poin persentase, jangka pendek)')
+  ('temuan', 'menegaskan pentingnya', 'respons fiskal cepat dan terarah')
+  ('respons fiskal cepat dan terarah', 'memberikan dasar bagi', 'pembuat kebijakan')
+  ('pembuat kebijakan', 'merancang', 'paket stimulus')
+  ('paket stimulus', 'efektif pada', 'krisis kesehatan serupa')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketidakpastian ekonomi akibat covid-19 memerlukan evaluasi efektivitas kebijakan fiskal sebagai instrumen stabilisasi ekonomi di negara berkembang.')
+  ('penelitian', 'bertopik', 'ekonomi makro / kebijakan fiskal')
+  ('penelitian', 'berjudul', 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid-19 di negara berkembang')
+  ('penelitian', 'menggunakan metodologi', 'model var struktural dengan analisis data kuartalan')
+  ('penelitian', 'menggunakan sumber data', 'data kuartalan tahun 2018-2022 dari 15 negara berkembang')
+  ('penelitian', 'menghasilkan', 'stimulus fiskal sebesar 5% pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.')
+  ('penelitian', 'menghasilkan', 'stimulus fiskal menurunkan tingkat pengangguran sebesar 0,8 poin persentase.')
+  ('penelitian', 'menghasilkan', 'respons fiskal yang cepat dan terarah penting dalam stabilisasi ekonomi.')
+  ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi perancangan paket stimulus pada krisis kesehatan serupa.')
+  ('ketidakpastian ekonomi', 'dipicu oleh', 'covid-19')
+  ('kebijakan fiskal', 'sebagai', 'instrumen stabilisasi')
+  ('penelitian', 'menggunakan', 'model var struktural')
+  ('model var struktural', 'dengan', 'data kuartalan 2018-2022')
+  ('data kuartalan 2018-2022', 'berasal dari', '15 negara berkembang')
+  ('data kuartalan 2018-2022', 'mencakup', 'pengeluaran pemerintah')
+  ('data kuartalan 2018-2022', 'mencakup', 'defisit fiskal')
+  ('data kuartalan 2018-2022', 'mencakup', 'pdb riil')
+  ('stimulus fiskal 5% pdb', 'meningkatkan', 'pertumbuhan ekonomi 1.2 poin persentase dalam jangka pendek')
+  ('stimulus fiskal 5% pdb', 'menurunkan', 'tingkat pengangguran 0.8 poin persentase')
+  ('temuan penelitian', 'menegaskan', 'pentingnya respons fiskal yang cepat dan terarah')
+  ('temuan penelitian', 'memberi dasar dalam', 'merancang paket stimulus yang efektif')
+  ('merancang paket stimulus yang efektif', 'pada', 'krisis kesehatan serupa')
+
+[RESULT]
+GED              : 7.2415
+Normalized GED   : 0.1366
+Similarity       : 0.8634
+Num Operations   : 20
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.637, {'from': 'ketidakpastian ekonomi yang dipicu oleh pandemi covid‐19 dan kebutuhan untuk menilai sejauh mana kebijakan fiskal dapat menstabilkan ekonomi negara‐negara berkembang.', 'to': 'covid-19'}
+  node_substitution: cost=0.087, {'from': 'ekonomi makro / kebijakan fiskal / ekonomi pembangunan', 'to': 'ekonomi makro / kebijakan fiskal'}
+  node_substitution: cost=0.007, {'from': 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid‐19 di negara berkembang', 'to': 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid-19 di negara berkembang'}
+  node_substitution: cost=0.145, {'from': 'model var struktural yang diaplikasikan pada data kuartalan tahun 2018‐2022.', 'to': 'model var struktural dengan analisis data kuartalan'}
+  node_substitution: cost=0.162, {'from': 'data kuartalan 2018‐2022 dari 15 negara berkembang, meliputi variabel pengeluaran pemerintah, defisit fiskal, dan pdb riil.', 'to': 'data kuartalan tahun 2018-2022 dari 15 negara berkembang'}
+  node_substitution: cost=0.580, {'from': 'analisis dampak stimulus fiskal sebesar 5 % pdb terhadap pertumbuhan ekonomi dan tingkat pengangguran; pengukuran perubahan dalam poin persentase pada jangka pendek.', 'to': 'pentingnya respons fiskal yang cepat dan terarah'}
+  node_substitution: cost=0.001, {'from': 'stimulus fiskal sebesar 5 % pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.', 'to': 'stimulus fiskal sebesar 5% pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.'}
+  node_substitution: cost=0.032, {'from': 'stimulus fiskal yang sama menurunkan tingkat pengangguran sebesar 0,8 poin persentase dalam jangka pendek.', 'to': 'stimulus fiskal menurunkan tingkat pengangguran sebesar 0,8 poin persentase.'}
+  node_substitution: cost=0.048, {'from': 'respons fiskal yang cepat dan terarah terbukti penting untuk menstabilkan ekonomi selama krisis.', 'to': 'respons fiskal yang cepat dan terarah penting dalam stabilisasi ekonomi.'}
+  node_substitution: cost=0.034, {'from': 'temuan memberikan dasar bagi pembuat kebijakan dalam merancang paket stimulus yang efektif pada krisis kesehatan serupa.', 'to': 'temuan memberikan dasar bagi perancangan paket stimulus pada krisis kesehatan serupa.'}
+  node_substitution: cost=0.882, {'from': 'pandemi covid‐19', 'to': 'ketidakpastian ekonomi'}
+  node_substitution: cost=0.292, {'from': 'ketidakpastian ekonomi', 'to': 'ketidakpastian ekonomi akibat covid-19 memerlukan evaluasi efektivitas kebijakan fiskal sebagai instrumen stabilisasi ekonomi di negara berkembang.'}
+  node_substitution: cost=0.014, {'from': 'data kuartalan 2018‐2022', 'to': 'data kuartalan 2018-2022'}
+  node_substitution: cost=0.002, {'from': 'stimulus fiskal 5 % pdb', 'to': 'stimulus fiskal 5% pdb'}
+  node_substitution: cost=0.035, {'from': 'pertumbuhan ekonomi (1,2 poin persentase, jangka pendek)', 'to': 'pertumbuhan ekonomi 1.2 poin persentase dalam jangka pendek'}
+  node_substitution: cost=0.059, {'from': 'tingkat pengangguran (0,8 poin persentase, jangka pendek)', 'to': 'tingkat pengangguran 0.8 poin persentase'}
+  node_substitution: cost=0.114, {'from': 'temuan', 'to': 'temuan penelitian'}
+  node_deletion: cost=1.000, {'node': 'respons fiskal cepat dan terarah'}
+  node_deletion: cost=1.000, {'node': 'pembuat kebijakan'}
+  node_substitution: cost=0.110, {'from': 'paket stimulus', 'to': 'merancang paket stimulus yang efektif'}
+
+
+================================================================================
+SAMPLE ID : 353
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat menghadapi tantangan infrastruktur dan kompetensi guru, serta perlu dievaluasi dampaknya terhadap pencapaian akademik siswa berkebutuhan khusus.')
+  ('penelitian', 'bertopik', 'pendidikan / kebijakan pendidikan inklusif')
+  ('penelitian', 'berjudul', 'implementasi kebijakan pendidikan inklusif: analisis kasus di jawa barat')
+  ('penelitian', 'menggunakan metodologi', 'pendekatan mixed‐methods yang mencakup analisis dokumen kebijakan, survei terhadap 1.200 guru, dan wawancara mendalam dengan 45 orang tua serta kepala sekolah.')
+  ('penelitian', 'menggunakan sumber data', '- dokumen kebijakan pendidikan inklusif- data survei dari 1.200 guru- transkrip wawancara mendalam dengan 45 orang tua dan kepala sekolah')
+  ('penelitian', 'dievaluasi menggunakan', '- pengukuran peningkatan rata‐rata nilai ujian nasional siswa inklusif (7,5 %)- pengukuran peningkatan persepsi kesiapan guru setelah pelatihan diferensiasi kurikulum (15 %)')
+  ('penelitian', 'menghasilkan', 'nilai ujian nasional siswa inklusif meningkat rata‐rata sebesar 7,5 %.')
+  ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15 % setelah mengikuti pelatihan diferensiasi kurikulum.')
+  ('penelitian', 'menghasilkan', 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.')
+  ('penelitian', 'mengeksplorasi', 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat')
+  ('penelitian', 'meneliti dampak', 'implementasi kebijakan pendidikan inklusif terhadap pencapaian akademik siswa berkebutuhan khusus')
+  ('kebijakan nasional', 'menuntut', 'integrasi penuh')
+  ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'infrastruktur')
+  ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'kompetensi guru')
+  ('metode', 'merupakan', 'mixed‐methods')
+  ('mixed‐methods', 'meliputi', 'analisis dokumen kebijakan')
+  ('mixed‐methods', 'meliputi', 'survei terhadap 1.200 guru')
+  ('mixed‐methods', 'meliputi', 'wawancara mendalam dengan 45 orang tua dan kepala sekolah')
+  ('temuan utama', 'menunjukkan peningkatan', 'nilai ujian nasional siswa inklusif sebesar 7, 5 %')
+  ('temuan utama', 'menunjukkan peningkatan', 'persepsi kesiapan guru sebesar 15 % setelah pelatihan diferensiasi kurikulum')
+  ('penelitian', 'memberikan rekomendasi kebijakan untuk memperkuat', 'program pelatihan guru')
+  ('penelitian', 'memberikan rekomendasi kebijakan untuk penyediaan', 'sumber belajar adaptif')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'implementasi kebijakan pendidikan inklusif menghadapi tantangan infrastruktur dan kompetensi guru dalam mencapai integrasi penuh serta meningkatkan pencapaian akademik siswa berkebutuhan khusus.')
+  ('penelitian', 'bertopik', 'pendidikan / pendidikan inklusif / kebijakan pendidikan')
+  ('penelitian', 'berjudul', 'implementasi kebijakan pendidikan inklusif: analisis kasus di jawa barat')
+  ('penelitian', 'menggunakan metodologi', 'pendekatan mixed-methods dengan analisis dokumen, survei, dan wawancara mendalam')
+  ('penelitian', 'menggunakan sumber data', 'survei terhadap 1.200 guru serta wawancara dengan 45 orang tua dan kepala sekolah')
+  ('penelitian', 'menghasilkan', 'nilai ujian nasional siswa inklusif meningkat sebesar 7,5%.')
+  ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15% setelah pelatihan diferensiasi kurikulum.')
+  ('penelitian', 'menghasilkan', 'pelatihan diferensiasi kurikulum berkontribusi pada peningkatan kesiapan guru dan hasil akademik.')
+  ('penelitian', 'menghasilkan', 'rekomendasi mencakup penguatan program pelatihan guru dan penyediaan sumber belajar adaptif.')
+  ('penelitian', 'mengeksplorasi', 'implementasi kebijakan pendidikan inklusif')
+  ('implementasi kebijakan pendidikan inklusif', 'di', 'provinsi jawa barat')
+  ('implementasi kebijakan pendidikan inklusif', 'memiliki dampak terhadap', 'pencapaian akademik siswa berkebutuhan khusus')
+  ('latar belakangnya', 'adalah', 'kebijakan nasional')
+  ('kebijakan nasional', 'menuntut', 'integrasi penuh')
+  ('kebijakan nasional', 'masih menghadapi', 'tantangan infrastruktur')
+  ('kebijakan nasional', 'masih menghadapi', 'tantangan kompetensi guru')
+  ('penelitian', 'menggunakan', 'pendekatan mixed-methods')
+  ('pendekatan mixed-methods', 'meliputi', 'analisis dokumen kebijakan')
+  ('pendekatan mixed-methods', 'meliputi', 'survei')
+  ('survei', 'dilakukan pada', '1.200 guru')
+  ('pendekatan mixed-methods', 'meliputi', 'wawancara mendalam')
+  ('wawancara mendalam', 'dilakukan dengan', '45 orang tua dan kepala sekolah')
+  ('temuan utama', 'menunjukkan', 'peningkatan rata-rata nilai ujian nasional siswa inklusi')
+  ('peningkatan rata-rata nilai ujian nasional siswa inklusi', 'sebesar', '75%')
+  ('temuan utama', 'menunjukkan', 'peningkatan persepsi kesiapan guru')
+  ('peningkatan persepsi kesiapan guru', 'sebesar', '15%')
+  ('peningkatan persepsi kesiapan guru', 'setelah', 'pelatihan diferensiasi kurikulum')
+  ('penelitian', 'memberikan', 'rekomendasi kebijakan')
+  ('rekomendasi kebijakan', 'untuk memperkuat', 'program pelatihan guru')
+  ('rekomendasi kebijakan', 'untuk memperkuat', 'penyediaan sumber belajar adaptif')
+
+[RESULT]
+GED              : 13.1750
+Normalized GED   : 0.2091
+Similarity       : 0.7909
+Num Operations   : 26
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.073, {'from': 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat menghadapi tantangan infrastruktur dan kompetensi guru, serta perlu dievaluasi dampaknya terhadap pencapaian akademik siswa berkebutuhan khusus.', 'to': 'implementasi kebijakan pendidikan inklusif menghadapi tantangan infrastruktur dan kompetensi guru dalam mencapai integrasi penuh serta meningkatkan pencapaian akademik siswa berkebutuhan khusus.'}
+  node_substitution: cost=0.020, {'from': 'pendidikan / kebijakan pendidikan inklusif', 'to': 'pendidikan / pendidikan inklusif / kebijakan pendidikan'}
+  node_substitution: cost=0.289, {'from': 'pendekatan mixed‐methods yang mencakup analisis dokumen kebijakan, survei terhadap 1.200 guru, dan wawancara mendalam dengan 45 orang tua serta kepala sekolah.', 'to': 'pendekatan mixed-methods dengan analisis dokumen, survei, dan wawancara mendalam'}
+  node_substitution: cost=0.193, {'from': '- dokumen kebijakan pendidikan inklusif- data survei dari 1.200 guru- transkrip wawancara mendalam dengan 45 orang tua dan kepala sekolah', 'to': 'survei terhadap 1.200 guru serta wawancara dengan 45 orang tua dan kepala sekolah'}
+  node_substitution: cost=0.260, {'from': '- pengukuran peningkatan rata‐rata nilai ujian nasional siswa inklusif (7,5 %)- pengukuran peningkatan persepsi kesiapan guru setelah pelatihan diferensiasi kurikulum (15 %)', 'to': 'pelatihan diferensiasi kurikulum berkontribusi pada peningkatan kesiapan guru dan hasil akademik.'}
+  node_substitution: cost=0.009, {'from': 'nilai ujian nasional siswa inklusif meningkat rata‐rata sebesar 7,5 %.', 'to': 'nilai ujian nasional siswa inklusif meningkat sebesar 7,5%.'}
+  node_substitution: cost=0.003, {'from': 'persepsi kesiapan guru meningkat sebesar 15 % setelah mengikuti pelatihan diferensiasi kurikulum.', 'to': 'persepsi kesiapan guru meningkat sebesar 15% setelah pelatihan diferensiasi kurikulum.'}
+  node_substitution: cost=0.064, {'from': 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.', 'to': 'rekomendasi mencakup penguatan program pelatihan guru dan penyediaan sumber belajar adaptif.'}
+  node_substitution: cost=0.496, {'from': 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat', 'to': 'provinsi jawa barat'}
+  node_substitution: cost=0.215, {'from': 'implementasi kebijakan pendidikan inklusif terhadap pencapaian akademik siswa berkebutuhan khusus', 'to': 'pencapaian akademik siswa berkebutuhan khusus'}
+  node_substitution: cost=0.666, {'from': 'kebijakan nasional', 'to': 'latar belakangnya'}
+  node_substitution: cost=0.125, {'from': 'infrastruktur', 'to': 'tantangan infrastruktur'}
+  node_substitution: cost=0.236, {'from': 'kompetensi guru', 'to': 'tantangan kompetensi guru'}
+  node_substitution: cost=0.267, {'from': 'metode', 'to': 'survei'}
+  node_substitution: cost=0.073, {'from': 'mixed‐methods', 'to': 'pendekatan mixed-methods'}
+  node_substitution: cost=0.177, {'from': 'survei terhadap 1.200 guru', 'to': '1.200 guru'}
+  node_substitution: cost=0.106, {'from': 'wawancara mendalam dengan 45 orang tua dan kepala sekolah', 'to': '45 orang tua dan kepala sekolah'}
+  node_substitution: cost=0.587, {'from': 'nilai ujian nasional siswa inklusif sebesar 7, 5 %', 'to': '75%'}
+  node_substitution: cost=0.287, {'from': 'persepsi kesiapan guru sebesar 15 % setelah pelatihan diferensiasi kurikulum', 'to': 'pelatihan diferensiasi kurikulum'}
+  node_substitution: cost=0.029, {'from': 'sumber belajar adaptif', 'to': 'penyediaan sumber belajar adaptif'}
+  node_insertion: cost=1.000, {'node': 'kebijakan nasional'}
+  node_insertion: cost=1.000, {'node': 'wawancara mendalam'}
+  node_insertion: cost=1.000, {'node': 'peningkatan rata-rata nilai ujian nasional siswa inklusi'}
+  node_insertion: cost=1.000, {'node': 'peningkatan persepsi kesiapan guru'}
+  node_insertion: cost=1.000, {'node': '15%'}
+  node_insertion: cost=1.000, {'node': 'rekomendasi kebijakan'}
+
+
+================================================================================
+SAMPLE ID : 532
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kurangnya transparansi dalam rantai pasokan menimbulkan risiko keamanan dan efisiensi, sehingga diperlukan solusi teknologi yang dapat meningkatkan visibilitas dan keandalan pencatatan transaksi.')
+  ('penelitian', 'bertopik', 'blockchain / teknologi ledger terdistribusi, manajemen rantai pasokan, keamanan informasi')
+  ('penelitian', 'berjudul', 'implementasi konsensus proof-of-stake pada blockchain untuk transparansi rantai pasokan')
+  ('penelitian', 'menggunakan metodologi', 'perancangan protokol blockchain berbasis proof-of-stake (pos) yang diintegrasikan dengan smart contract untuk pencatatan transaksi logistik, diikuti dengan eksperimen simulasi pada jaringan 200 node.')
+  ('penelitian', 'menggunakan sumber data', 'dataset transaksi barang konsumen dari perusahaan logistik nasional selama enam bulan.')
+  ('penelitian', 'dievaluasi menggunakan', 'pengukuran throughput, finalitas, dan konsumsi energi pada simulasi jaringan; perbandingan hasil dengan protokol proof-of-work tradisional.')
+  ('penelitian', 'menghasilkan', 'throughput meningkat hingga 1,8 kali lipat dibandingkan protokol proof-of-work.')
+  ('penelitian', 'menghasilkan', 'konsumsi energi berkurang sebesar 68% dibandingkan protokol proof-of-work.')
+  ('penelitian', 'menghasilkan', 'tingkat keamanan tetap setara dengan protokol proof-of-work.')
+  ('penelitian', 'menghasilkan', 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.')
+  ('penelitian', 'merancang', 'protokol blockchain berbasis proof-of-stake (pos)')
+  ('protokol blockchain', 'diintegrasikan dengan', 'smart contract')
+  ('smart contract', 'digunakan untuk', 'pencatatan transaksi logistik')
+  ('sistem', 'diuji pada', 'simulasi jaringan 200 node')
+  ('simulasi jaringan 200 node', 'menggunakan', 'dataset transaksi barang konsumen')
+  ('dataset transaksi barang konsumen', 'berasal dari', 'perusahaan logistik nasional')
+  ('dataset transaksi barang konsumen', 'mencakup periode', 'enam bulan')
+  ('evaluasi', 'mencakup', 'throughput')
+  ('evaluasi', 'mencakup', 'finalitas')
+  ('evaluasi', 'mencakup', 'konsumsi energi')
+  ('hasil', 'menunjukkan peningkatan', 'throughput hingga 1, 8 kali lipat dibandingkan proof-of-work tradisional')
+  ('hasil', 'menunjukkan penurunan', 'konsumsi energi sebesar 68% dibandingkan proof-of-work tradisional')
+  ('hasil', 'mempertahankan', 'tingkat keamanan yang setara dengan proof-of-work tradisional')
+  ('temuan', 'mendukung', 'adopsi pos sebagai solusi skalabel untuk transparansi rantai pasokan')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'penjadwalan produksi merupakan masalah kombinatorial np-hard yang sulit diselesaikan secara optimal dalam konteks industri manufaktur.')
+  ('penelitian', 'bertopik', 'komputasi kuantum / optimasi / manufaktur')
+  ('penelitian', 'berjudul', 'algoritma kuantum variasional untuk penyelesaian masalah penjadwalan produksi')
+  ('penelitian', 'menggunakan metodologi', 'pendekatan quantum approximate optimization algorithm (qaoa) dengan pemetaan fungsi biaya ke hamiltonian kuantum')
+  ('penelitian', 'dievaluasi menggunakan', 'eksperimen pada simulator ibm qiskit dan perangkat d-wave advantage, perbandingan dengan algoritma genetika konvensional, serta analisis sensitivitas parameter gamma dan beta')
+  ('penelitian', 'menghasilkan', 'qaoa menghasilkan nilai gap optimal rata-rata 2,8% lebih baik dibandingkan algoritma genetika konvensional.')
+  ('penelitian', 'menghasilkan', 'evaluasi dilakukan pada ukuran masalah 20 tugas.')
+  ('penelitian', 'menghasilkan', 'parameter gamma dan beta menunjukkan stabilitas konvergensi.')
+  ('penelitian', 'menghasilkan', 'stabilitas konvergensi dicapai pada kedalaman ansatz ≤ 3.')
+  ('penelitian', 'menghasilkan', 'algoritma kuantum berpotensi untuk optimasi produksi skala menengah.')
+  ('penjadwalan produksi', 'merupakan', 'masalah kombinatorial np-hard')
+  ('masalah kombinatorial np-hard', 'sering dihadapi oleh', 'industri manufaktur')
+  ('studi', 'memperkenalkan', 'quantum approximate optimization algorithm (qaoa)')
+  ('quantum approximate optimization algorithm (qaoa)', 'memetakan', 'fungsi biaya penjadwalan')
+  ('fungsi biaya penjadwalan', 'ke dalam', 'hamiltonian kuantum')
+  ('studi', 'menggunakan', 'simulator ibm qiskit')
+  ('simulator ibm qiskit', 'menggunakan', '12 qubit')
+  ('studi', 'menggunakan', 'perangkat keras quantum annealer d-wave advantage')
+  ('hasil eksperimen', 'menunjukkan', 'solusi')
+  ('solusi', 'memiliki', 'nilai gap optimal 2.8%')
+  ('nilai gap optimal 2.8%', 'lebih baik dibandingkan', 'algoritma genetika konvensional')
+  ('perbandingan', 'dilakukan pada', 'ukuran masalah 20 tugas')
+  ('analisis sensitivitas', 'dengan', 'parameter gamma')
+  ('analisis sensitivitas', 'dengan', 'parameter beta')
+  ('stabilitas konvergensi', 'pada', 'kedalaman ansatz ≤ 3')
+  ('stabilitas konvergensi', 'membuka', 'peluang penggunaan algoritma kuantum')
+  ('peluang penggunaan algoritma kuantum', 'dalam', 'optimasi produksi skala menengah')
+
+[RESULT]
+GED              : 26.6626
+Normalized GED   : 0.4371
+Similarity       : 0.5629
+Num Operations   : 33
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.625, {'from': 'kurangnya transparansi dalam rantai pasokan menimbulkan risiko keamanan dan efisiensi, sehingga diperlukan solusi teknologi yang dapat meningkatkan visibilitas dan keandalan pencatatan transaksi.', 'to': 'algoritma kuantum berpotensi untuk optimasi produksi skala menengah.'}
+  node_substitution: cost=0.730, {'from': 'blockchain / teknologi ledger terdistribusi, manajemen rantai pasokan, keamanan informasi', 'to': 'algoritma kuantum variasional untuk penyelesaian masalah penjadwalan produksi'}
+  node_substitution: cost=0.835, {'from': 'implementasi konsensus proof-of-stake pada blockchain untuk transparansi rantai pasokan', 'to': 'parameter gamma'}
+  node_substitution: cost=0.804, {'from': 'perancangan protokol blockchain berbasis proof-of-stake (pos) yang diintegrasikan dengan smart contract untuk pencatatan transaksi logistik, diikuti dengan eksperimen simulasi pada jaringan 200 node.', 'to': 'algoritma genetika konvensional'}
+  node_substitution: cost=0.647, {'from': 'dataset transaksi barang konsumen dari perusahaan logistik nasional selama enam bulan.', 'to': 'optimasi produksi skala menengah'}
+  node_substitution: cost=0.659, {'from': 'pengukuran throughput, finalitas, dan konsumsi energi pada simulasi jaringan; perbandingan hasil dengan protokol proof-of-work tradisional.', 'to': 'eksperimen pada simulator ibm qiskit dan perangkat d-wave advantage, perbandingan dengan algoritma genetika konvensional, serta analisis sensitivitas parameter gamma dan beta'}
+  node_substitution: cost=0.659, {'from': 'throughput meningkat hingga 1,8 kali lipat dibandingkan protokol proof-of-work.', 'to': 'qaoa menghasilkan nilai gap optimal rata-rata 2,8% lebih baik dibandingkan algoritma genetika konvensional.'}
+  node_substitution: cost=0.848, {'from': 'konsumsi energi berkurang sebesar 68% dibandingkan protokol proof-of-work.', 'to': 'perangkat keras quantum annealer d-wave advantage'}
+  node_substitution: cost=0.741, {'from': 'tingkat keamanan tetap setara dengan protokol proof-of-work.', 'to': 'stabilitas konvergensi dicapai pada kedalaman ansatz ≤ 3.'}
+  node_substitution: cost=0.650, {'from': 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.', 'to': 'parameter gamma dan beta menunjukkan stabilitas konvergensi.'}
+  node_substitution: cost=0.824, {'from': 'protokol blockchain berbasis proof-of-stake (pos)', 'to': 'hamiltonian kuantum'}
+  node_substitution: cost=0.835, {'from': 'protokol blockchain', 'to': 'penjadwalan produksi'}
+  node_substitution: cost=0.821, {'from': 'smart contract', 'to': 'nilai gap optimal 2.8%'}
+  node_substitution: cost=0.572, {'from': 'pencatatan transaksi logistik', 'to': 'penjadwalan produksi merupakan masalah kombinatorial np-hard yang sulit diselesaikan secara optimal dalam konteks industri manufaktur.'}
+  node_substitution: cost=0.604, {'from': 'sistem', 'to': 'perbandingan'}
+  node_substitution: cost=0.570, {'from': 'simulasi jaringan 200 node', 'to': 'simulator ibm qiskit'}
+  node_substitution: cost=0.541, {'from': 'dataset transaksi barang konsumen', 'to': 'fungsi biaya penjadwalan'}
+  node_substitution: cost=0.403, {'from': 'perusahaan logistik nasional', 'to': 'industri manufaktur'}
+  node_substitution: cost=0.787, {'from': 'enam bulan', 'to': 'kedalaman ansatz ≤ 3'}
+  node_substitution: cost=0.396, {'from': 'evaluasi', 'to': 'analisis sensitivitas'}
+  node_substitution: cost=0.661, {'from': 'throughput', 'to': '12 qubit'}
+  node_substitution: cost=0.254, {'from': 'finalitas', 'to': 'solusi'}
+  node_substitution: cost=0.679, {'from': 'konsumsi energi', 'to': 'ukuran masalah 20 tugas'}
+  node_substitution: cost=0.399, {'from': 'hasil', 'to': 'studi'}
+  node_substitution: cost=0.612, {'from': 'throughput hingga 1, 8 kali lipat dibandingkan proof-of-work tradisional', 'to': 'komputasi kuantum / optimasi / manufaktur'}
+  node_substitution: cost=0.824, {'from': 'konsumsi energi sebesar 68% dibandingkan proof-of-work tradisional', 'to': 'pendekatan quantum approximate optimization algorithm (qaoa) dengan pemetaan fungsi biaya ke hamiltonian kuantum'}
+  node_substitution: cost=0.708, {'from': 'tingkat keamanan yang setara dengan proof-of-work tradisional', 'to': 'evaluasi dilakukan pada ukuran masalah 20 tugas.'}
+  node_substitution: cost=0.271, {'from': 'temuan', 'to': 'hasil eksperimen'}
+  node_substitution: cost=0.704, {'from': 'adopsi pos sebagai solusi skalabel untuk transparansi rantai pasokan', 'to': 'parameter beta'}
+  node_insertion: cost=1.000, {'node': 'masalah kombinatorial np-hard'}
+  node_insertion: cost=1.000, {'node': 'quantum approximate optimization algorithm (qaoa)'}
+  node_insertion: cost=1.000, {'node': 'stabilitas konvergensi'}
+  node_insertion: cost=1.000, {'node': 'peluang penggunaan algoritma kuantum'}
+
+
+================================================================================
+SAMPLE ID : 576
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kurangnya pemahaman yang kuantitatif tentang bagaimana investasi infrastruktur memengaruhi pertumbuhan ekonomi regional di indonesia, khususnya variasi dampaknya antar provinsi dengan tingkat urbanisasi yang berbeda.')
+  ('penelitian', 'bertopik', 'ekonomi regional / kebijakan publik / ekonomi pembangunan')
+  ('penelitian', 'berjudul', 'pengaruh investasi infrastruktur terhadap pertumbuhan ekonomi regional di indonesia')
+  ('penelitian', 'menggunakan metodologi', 'regresi panel data dengan teknik estimasi fixed effects dan generalized method of moments (gmm), mengontrol variabel‐variabel seperti tingkat pendidikan, sumber daya alam, dan kebijakan fiskal.')
+  ('penelitian', 'menggunakan sumber data', 'data panel provinsi indonesia (34 provinsi) selama periode 2005‐2020, mencakup variabel belanja infrastruktur publik, pdb regional, tingkat pendidikan, sumber daya alam, kebijakan fiskal, dan tingkat urbanisasi.')
+  ('penelitian', 'dievaluasi menggunakan', 'estimasi koefisien regresi (dampak persentase) dan uji signifikansi statistik untuk menilai pengaruh investasi infrastruktur terhadap pertumbuhan pdb regional; analisis heterogenitas efek berdasarkan tingkat urbanisasi provinsi.')
+  ('penelitian', 'menghasilkan', 'setiap peningkatan 1 % dalam belanja infrastruktur publik meningkatkan rata‐rata pdb regional sebesar 0,45 %.')
+  ('penelitian', 'menghasilkan', 'efek positif investasi infrastruktur lebih kuat di provinsi dengan tingkat urbanisasi rendah.')
+  ('penelitian', 'menghasilkan', 'alokasi anggaran infrastruktur yang terarah diidentifikasi sebagai katalisator utama bagi pembangunan ekonomi terdesentralisasi.')
+  ('penelitian', 'mengkaji hubungan antara', 'investasi infrastruktur dan pertumbuhan ekonomi regional')
+  ('penelitian', 'mencakup', '34 provinsi indonesia')
+  ('penelitian', 'mencakup periode', '2005‐2020')
+  ('analisis', 'menggunakan', 'model regresi panel data')
+  ('model regresi panel data', 'menggunakan teknik estimasi', 'fixed effects')
+  ('model regresi panel data', 'menggunakan teknik estimasi', 'generalized method of moments (gmm)')
+  ('analisis', 'mengontrol', 'variabel kontrol')
+  ('variabel kontrol', 'meliputi', 'tingkat pendidikan')
+  ('variabel kontrol', 'meliputi', 'sumber daya alam')
+  ('variabel kontrol', 'meliputi', 'kebijakan fiskal')
+  ('setiap peningkatan 1 % dalam, belanja infrastruktur publik', 'berkontribusi pada kenaikan rata-rata 0', '45 % pdb regional')
+  ('efek', 'lebih signifikan pada', 'provinsi dengan tingkat urbanisasi rendah')
+  ('temuan', 'menegaskan pentingnya', 'alokasi anggaran infrastruktur terarah')
+  ('alokasi anggaran infrastruktur terarah', 'menjadi', 'katalisator pembangunan ekonomi terdesentralisasi')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perlu dianalisis hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional di indonesia serta faktor-faktor yang memengaruhinya.')
+  ('penelitian', 'bertopik', 'ekonomi regional / pembangunan ekonomi / kebijakan publik')
+  ('penelitian', 'berjudul', 'pengaruh investasi infrastruktur terhadap pertumbuhan ekonomi regional di indonesia')
+  ('penelitian', 'menggunakan metodologi', 'regresi panel data dengan teknik fixed effects dan generalized method of moments')
+  ('penelitian', 'menggunakan sumber data', 'data panel dari 34 provinsi indonesia selama periode 2005-2020')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis regresi dengan kontrol variabel pendidikan, sumber daya alam, dan kebijakan fiskal')
+  ('penelitian', 'menghasilkan', 'peningkatan 1% belanja infrastruktur publik meningkatkan pdb regional sebesar 0,45%.')
+  ('penelitian', 'menghasilkan', 'dampak lebih signifikan pada provinsi dengan tingkat urbanisasi rendah.')
+  ('penelitian', 'menghasilkan', 'investasi infrastruktur berperan sebagai katalisator pembangunan ekonomi terdesentralisasi.')
+  ('penelitian', 'mengkaji', 'hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional')
+  ('hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional', 'pada', '34 provinsi indonesia')
+  ('hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional', 'selama', 'periode 2005-2020')
+  ('penelitian', 'menggunakan', 'model regresi panel data')
+  ('model regresi panel data', 'dengan', 'teknik estimasi fixed effects')
+  ('model regresi panel data', 'dengan', 'generalized method of moments')
+  ('analisis', 'mengontrol', 'variabel kontrol')
+  ('variabel kontrol', 'mencakup', 'tingkat pendidikan')
+  ('variabel kontrol', 'mencakup', 'sumber daya alam')
+  ('variabel kontrol', 'mencakup', 'kebijakan fiskal')
+  ('setiap peningkatan 1% dalam belanja infrastruktur publik', 'berkontribusi pada', 'kenaikan rata-rata 0,45% pdb regional')
+  ('kenaikan rata-rata 0,45% pdb regional', 'lebih signifikan pada', 'provinsi dengan tingkat urbanisasi rendah')
+  ('temuan penelitian', 'menegaskan', 'pentingnya alokasi anggaran infrastruktur yang terarah')
+  ('pentingnya alokasi anggaran infrastruktur yang terarah', 'sebagai', 'katalisator pembangunan ekonomi terdesentralisasi')
+
+[RESULT]
+GED              : 7.1377
+Normalized GED   : 0.1400
+Similarity       : 0.8600
+Num Operations   : 18
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.148, {'from': 'kurangnya pemahaman yang kuantitatif tentang bagaimana investasi infrastruktur memengaruhi pertumbuhan ekonomi regional di indonesia, khususnya variasi dampaknya antar provinsi dengan tingkat urbanisasi yang berbeda.', 'to': 'perlu dianalisis hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional di indonesia serta faktor-faktor yang memengaruhinya.'}
+  node_substitution: cost=0.004, {'from': 'ekonomi regional / kebijakan publik / ekonomi pembangunan', 'to': 'ekonomi regional / pembangunan ekonomi / kebijakan publik'}
+  node_substitution: cost=0.226, {'from': 'regresi panel data dengan teknik estimasi fixed effects dan generalized method of moments (gmm), mengontrol variabel‐variabel seperti tingkat pendidikan, sumber daya alam, dan kebijakan fiskal.', 'to': 'regresi panel data dengan teknik fixed effects dan generalized method of moments'}
+  node_substitution: cost=0.200, {'from': 'data panel provinsi indonesia (34 provinsi) selama periode 2005‐2020, mencakup variabel belanja infrastruktur publik, pdb regional, tingkat pendidikan, sumber daya alam, kebijakan fiskal, dan tingkat urbanisasi.', 'to': 'data panel dari 34 provinsi indonesia selama periode 2005-2020'}
+  node_substitution: cost=0.431, {'from': 'estimasi koefisien regresi (dampak persentase) dan uji signifikansi statistik untuk menilai pengaruh investasi infrastruktur terhadap pertumbuhan pdb regional; analisis heterogenitas efek berdasarkan tingkat urbanisasi provinsi.', 'to': 'analisis regresi dengan kontrol variabel pendidikan, sumber daya alam, dan kebijakan fiskal'}
+  node_substitution: cost=0.028, {'from': 'setiap peningkatan 1 % dalam belanja infrastruktur publik meningkatkan rata‐rata pdb regional sebesar 0,45 %.', 'to': 'peningkatan 1% belanja infrastruktur publik meningkatkan pdb regional sebesar 0,45%.'}
+  node_substitution: cost=0.212, {'from': 'efek positif investasi infrastruktur lebih kuat di provinsi dengan tingkat urbanisasi rendah.', 'to': 'dampak lebih signifikan pada provinsi dengan tingkat urbanisasi rendah.'}
+  node_substitution: cost=0.086, {'from': 'alokasi anggaran infrastruktur yang terarah diidentifikasi sebagai katalisator utama bagi pembangunan ekonomi terdesentralisasi.', 'to': 'investasi infrastruktur berperan sebagai katalisator pembangunan ekonomi terdesentralisasi.'}
+  node_deletion: cost=1.000, {'node': 'investasi infrastruktur dan pertumbuhan ekonomi regional'}
+  node_substitution: cost=0.027, {'from': '2005‐2020', 'to': 'periode 2005-2020'}
+  node_substitution: cost=0.753, {'from': 'analisis', 'to': 'hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional'}
+  node_substitution: cost=0.187, {'from': 'fixed effects', 'to': 'teknik estimasi fixed effects'}
+  node_substitution: cost=0.066, {'from': 'generalized method of moments (gmm)', 'to': 'generalized method of moments'}
+  node_substitution: cost=0.017, {'from': 'setiap peningkatan 1 % dalam, belanja infrastruktur publik', 'to': 'setiap peningkatan 1% dalam belanja infrastruktur publik'}
+  node_substitution: cost=0.155, {'from': '45 % pdb regional', 'to': 'kenaikan rata-rata 0,45% pdb regional'}
+  node_substitution: cost=0.411, {'from': 'efek', 'to': 'analisis'}
+  node_substitution: cost=0.114, {'from': 'temuan', 'to': 'temuan penelitian'}
+  node_substitution: cost=0.070, {'from': 'alokasi anggaran infrastruktur terarah', 'to': 'pentingnya alokasi anggaran infrastruktur yang terarah'}
+
+
+================================================================================
+SAMPLE ID : 661
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'menilai tingkat literasi media digital pada remaja usia 13‐18 tahun di jakarta setelah pandemi covid‐19 serta mengidentifikasi faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten media, khususnya rendahnya kemampuan evaluasi sumber.')
+  ('penelitian', 'bertopik', 'pendidikan / media studies / digital literacy')
+  ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post‐pandemi')
+  ('penelitian', 'menggunakan metodologi', 'survei kuantitatif dengan kuesioner terstandardisasi (adaptasi media literacy scale), analisis statistik deskriptif dan regresi berganda.')
+  ('penelitian', 'menggunakan sumber data', '842 responden remaja berusia 13‐18 tahun yang mengisi kuesioner daring di wilayah jakarta.')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan regresi berganda; signifikansi faktor‐faktor diuji dengan nilai p < 0,01.')
+  ('penelitian', 'menghasilkan', '62 % responden memiliki literasi media yang memadai, namun hanya 38 % yang memiliki kemampuan evaluasi sumber yang baik.')
+  ('penelitian', 'menghasilkan', 'pendidikan orang tua, frekuensi penggunaan media sosial, dan partisipasi dalam program literasi sekolah terbukti menjadi faktor signifikan yang memengaruhi literasi media digital.')
+  ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.')
+  ('penelitian', 'menginvestigasi', 'tingkat literasi media digital pada remaja di wilayah jakarta pasca pandemi covid‐19')
+  ('penelitian', 'menggunakan', 'metode survei kuantitatif')
+  ('metode survei kuantitatif', 'menggunakan', 'kuesioner terstandardisasi yang diadaptasi dari media literacy scale (mls)')
+  ('kuesioner terstandardisasi', 'disebarkan secara daring kepada', '842 responden')
+  ('analisis statistik deskriptif dan regresi berganda', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, kemampuan etika, dan kemampuan produksi konten')
+  ('hasil', 'menunjukkan', '62 % responden memiliki literasi media yang memadai')
+  ('hasil', 'menunjukkan', 'kemampuan evaluasi sumber masih rendah (38 %)')
+  ('pendidikan orang tua', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+  ('frekuensi penggunaan media sosial', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+  ('partisipasi dalam program literasi sekolah', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+  ('temuan', 'memberikan dasar bagi', 'kebijakan pendidikan yang menekankan integrasi literasi media dalam kurikulum menengah')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perlu diketahui tingkat literasi media digital remaja serta faktor-faktor yang memengaruhi kemampuan kritis | etika | dan produksi konten di era pasca pandemi.')
+  ('penelitian', 'bertopik', 'pendidikan / literasi digital / ilmu komunikasi')
+  ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post-pandemi')
+  ('penelitian', 'menggunakan metodologi', 'survei kuantitatif dengan kuesioner terstandardisasi dan analisis statistik deskriptif serta regresi berganda')
+  ('penelitian', 'menggunakan sumber data', 'data dari 842 responden remaja usia 13-18 tahun melalui kuesioner daring berbasis media literacy scale (mls)')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan regresi berganda dengan uji signifikansi (p < 0,01)')
+  ('penelitian', 'menghasilkan', '62% responden memiliki literasi media yang memadai.')
+  ('penelitian', 'menghasilkan', 'kemampuan evaluasi sumber masih rendah (38%).')
+  ('penelitian', 'menghasilkan', 'pendidikan orang tua, frekuensi penggunaan media sosial, dan program literasi sekolah berpengaruh signifikan terhadap literasi media digital.')
+  ('penelitian', 'menghasilkan', 'temuan mendukung pengembangan kebijakan pendidikan untuk integrasi literasi media dalam kurikulum menengah.')
+  ('penelitian', 'menginvestigasi', 'literasi media digital')
+  ('literasi media digital', 'di kalangan', 'remaja')
+  ('remaja', 'dengan', 'usia 13-18 tahun')
+  ('penelitian', 'dilakukan di', 'wilayah jakarta')
+  ('penelitian', 'dilakukan pasca', 'pandemi covid-19')
+  ('penelitian', 'menggunakan', 'metode survei kuantitatif')
+  ('metode survei kuantitatif', 'menggunakan', 'kuesioner terstandardisasi')
+  ('kuesioner terstandardisasi', 'diadaptasi dari', 'media literacy scale (mls)')
+  ('kuesioner terstandardisasi', 'disebarkan kepada', '842 responden')
+  ('analisis statistik deskriptif', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten')
+  ('regresi berganda', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten')
+  ('62% responden', 'memiliki', 'literasi media yang memadai')
+  ('38% responden', 'memiliki', 'kemampuan evaluasi sumber masih rendah')
+  ('pendidikan orang tua', 'memengaruhi', 'literasi media digital')
+  ('frekuensi penggunaan media sosial', 'memengaruhi', 'literasi media digital')
+  ('program literasi sekolah', 'memengaruhi', 'literasi media digital')
+  ('temuan penelitian', 'memberikan dasar bagi', 'kebijakan pendidikan')
+  ('kebijakan pendidikan', 'menekankan', 'integrasi literasi media dalam kurikulum menengah.')
+
+[RESULT]
+GED              : 16.5038
+Normalized GED   : 0.2706
+Similarity       : 0.7294
+Num Operations   : 28
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.260, {'from': 'menilai tingkat literasi media digital pada remaja usia 13‐18 tahun di jakarta setelah pandemi covid‐19 serta mengidentifikasi faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten media, khususnya rendahnya kemampuan evaluasi sumber.', 'to': 'literasi media yang memadai'}
+  node_substitution: cost=0.124, {'from': 'pendidikan / media studies / digital literacy', 'to': 'pendidikan / literasi digital / ilmu komunikasi'}
+  node_substitution: cost=0.001, {'from': 'literasi media digital pada remaja di era post‐pandemi', 'to': 'literasi media digital pada remaja di era post-pandemi'}
+  node_substitution: cost=0.208, {'from': 'survei kuantitatif dengan kuesioner terstandardisasi (adaptasi media literacy scale), analisis statistik deskriptif dan regresi berganda.', 'to': 'survei kuantitatif dengan kuesioner terstandardisasi dan analisis statistik deskriptif serta regresi berganda'}
+  node_substitution: cost=0.509, {'from': '842 responden remaja berusia 13‐18 tahun yang mengisi kuesioner daring di wilayah jakarta.', 'to': 'usia 13-18 tahun'}
+  node_substitution: cost=0.060, {'from': 'analisis statistik deskriptif dan regresi berganda; signifikansi faktor‐faktor diuji dengan nilai p < 0,01.', 'to': 'analisis statistik deskriptif dan regresi berganda dengan uji signifikansi (p < 0,01)'}
+  node_substitution: cost=0.437, {'from': '62 % responden memiliki literasi media yang memadai, namun hanya 38 % yang memiliki kemampuan evaluasi sumber yang baik.', 'to': 'kemampuan evaluasi sumber masih rendah (38%).'}
+  node_substitution: cost=0.011, {'from': 'pendidikan orang tua, frekuensi penggunaan media sosial, dan partisipasi dalam program literasi sekolah terbukti menjadi faktor signifikan yang memengaruhi literasi media digital.', 'to': 'pendidikan orang tua, frekuensi penggunaan media sosial, dan program literasi sekolah berpengaruh signifikan terhadap literasi media digital.'}
+  node_substitution: cost=0.027, {'from': 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.', 'to': 'temuan mendukung pengembangan kebijakan pendidikan untuk integrasi literasi media dalam kurikulum menengah.'}
+  node_substitution: cost=0.259, {'from': 'tingkat literasi media digital pada remaja di wilayah jakarta pasca pandemi covid‐19', 'to': 'data dari 842 responden remaja usia 13-18 tahun melalui kuesioner daring berbasis media literacy scale (mls)'}
+  node_substitution: cost=0.078, {'from': 'kuesioner terstandardisasi yang diadaptasi dari media literacy scale (mls)', 'to': 'media literacy scale (mls)'}
+  node_substitution: cost=0.766, {'from': 'kuesioner terstandardisasi', 'to': '62% responden'}
+  node_substitution: cost=0.104, {'from': 'analisis statistik deskriptif dan regresi berganda', 'to': 'analisis statistik deskriptif'}
+  node_substitution: cost=0.357, {'from': 'faktor‐faktor yang memengaruhi kemampuan kritis, kemampuan etika, dan kemampuan produksi konten', 'to': 'perlu diketahui tingkat literasi media digital remaja serta faktor-faktor yang memengaruhi kemampuan kritis | etika | dan produksi konten di era pasca pandemi.'}
+  node_substitution: cost=0.392, {'from': 'hasil', 'to': 'regresi berganda'}
+  node_substitution: cost=0.007, {'from': '62 % responden memiliki literasi media yang memadai', 'to': '62% responden memiliki literasi media yang memadai.'}
+  node_substitution: cost=0.077, {'from': 'kemampuan evaluasi sumber masih rendah (38 %)', 'to': 'kemampuan evaluasi sumber masih rendah'}
+  node_substitution: cost=0.612, {'from': 'literasi media digital (p < 0, 01)', 'to': 'faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten'}
+  node_substitution: cost=0.063, {'from': 'partisipasi dalam program literasi sekolah', 'to': 'program literasi sekolah'}
+  node_substitution: cost=0.114, {'from': 'temuan', 'to': 'temuan penelitian'}
+  node_substitution: cost=0.038, {'from': 'kebijakan pendidikan yang menekankan integrasi literasi media dalam kurikulum menengah', 'to': 'integrasi literasi media dalam kurikulum menengah.'}
+  node_insertion: cost=1.000, {'node': 'literasi media digital'}
+  node_insertion: cost=1.000, {'node': 'remaja'}
+  node_insertion: cost=1.000, {'node': 'wilayah jakarta'}
+  node_insertion: cost=1.000, {'node': 'pandemi covid-19'}
+  node_insertion: cost=1.000, {'node': 'kuesioner terstandardisasi'}
+  node_insertion: cost=1.000, {'node': '38% responden'}
+  node_insertion: cost=1.000, {'node': 'kebijakan pendidikan'}
+
+
+================================================================================
+SAMPLE ID : 698
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kebutuhan akan deteksi covid‐19 yang cepat dan akurat melalui citra rontgen dada untuk mempercepat respons klinis.')
+  ('penelitian', 'bertopik', 'kesehatan / radiologi medis / deep learning')
+  ('penelitian', 'berjudul', 'penerapan deep learning untuk deteksi covid‐19 pada citra rontgen dada')
+  ('penelitian', 'menggunakan metodologi', 'pengembangan model konvolusional neural network (cnn) dengan arsitektur resnet‐50, dilatih pada dataset nih chestx‐ray14 yang diperkaya 2.000 gambar covid‐19 terkonfirmasi; validasi menggunakan cross‐validation 5‐fold dan evaluasi dengan metrik auc, sensitivitas, serta spesifisitas.')
+  ('penelitian', 'menggunakan sumber data', 'nih chestx‐ray14 yang diperkaya dengan 2.000 gambar covid‐19 terkonfirmasi.')
+  ('penelitian', 'dievaluasi menggunakan', 'cross‐validation 5‐fold; metrik evaluasi auc, sensitivitas, spesifisitas; perbandingan performa dengan radiologis manusia pada set uji independen.')
+  ('penelitian', 'menghasilkan', 'model mencapai auc = 0,96, sensitivitas = 92,3 %, dan spesifisitas = 94,1 %.')
+  ('penelitian', 'menghasilkan', 'performa model mengungguli radiologis manusia pada set uji independen.')
+  ('penelitian', 'menghasilkan', 'demonstrasi bahwa ai dapat meningkatkan akurasi diagnosis awal covid‐19 dari citra rontgen dada.')
+  ('penelitian', 'menghasilkan', 'rekomendasi integrasi sistem ai ke dalam alur kerja radiologi rumah sakit untuk mendukung keputusan klinis.')
+  ('deteksi cepat covid‐19', 'mempercepat', 'respons klinis')
+  ('penelitian', 'mengembangkan', 'model konvolusional neural network (cnn)')
+  ('model cnn', 'berbasis', 'arsitektur resnet‐50')
+  ('model cnn', 'dilatih pada', 'dataset nih chestx‐ray14')
+  ('dataset nih chestx‐ray14', 'diperkaya dengan', '2.000 gambar covid‐19 terkonfirmasi')
+  ('metode validasi', 'menggunakan', 'cross‐validation 5‐fold')
+  ('metode validasi', 'menggunakan', 'metrik auc')
+  ('metode validasi', 'menggunakan', 'metrik sensitivitas')
+  ('metode validasi', 'menggunakan', 'metrik spesifisitas')
+  ('model', 'mencapai', 'auc = 0, 96')
+  ('model', 'mencapai', 'sensitivitas = 92, 3 %')
+  ('model', 'mencapai', 'spesifisitas = 94, 1 %')
+  ('model', 'mengungguli', 'radiologis manusia pada set uji independen')
+  ('ai', 'meningkatkan', 'akurasi diagnosis awal')
+  ('penelitian', 'merekomendasikan', 'integrasi sistem ke dalam alur kerja radiologi rumah sakit')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'deteksi cepat covid-19 diperlukan untuk mempercepat respons klinis dan meningkatkan akurasi diagnosis awal.')
+  ('penelitian', 'bertopik', 'kesehatan / computer vision / deep learning')
+  ('penelitian', 'berjudul', 'penerapan deep learning untuk deteksi covid-19 pada citra rontgen dada')
+  ('penelitian', 'menggunakan metodologi', 'model cnn berbasis resnet-50 untuk klasifikasi citra rontgen dada')
+  ('penelitian', 'menggunakan sumber data', 'dataset nih chestx-ray14 yang diperkaya dengan 2.000 gambar covid-19 terkonfirmasi')
+  ('penelitian', 'dievaluasi menggunakan', 'cross-validation 5-fold dengan metrik auc, sensitivitas, dan spesifisitas serta pengujian pada set uji independen')
+  ('penelitian', 'menghasilkan', 'model mencapai auc sebesar 0,96.')
+  ('penelitian', 'menghasilkan', 'sensitivitas mencapai 92,3%.')
+  ('penelitian', 'menghasilkan', 'spesifisitas mencapai 94,1%.')
+  ('penelitian', 'menghasilkan', 'model mengungguli radiologis manusia pada set uji independen.')
+  ('penelitian', 'menghasilkan', 'ai berpotensi meningkatkan akurasi diagnosis awal dan integrasi dalam sistem radiologi rumah sakit.')
+  ('deteksi covid-19', 'melalui', 'citra rontgen dada')
+  ('citra rontgen dada', 'dapat mempercepat', 'respons klinis')
+  ('penelitian', 'mengembangkan', 'model cnn')
+  ('model cnn', 'berbasis', 'arsitektur resnet-50')
+  ('model cnn', 'dilatih pada', 'dataset nih chestx-ray14')
+  ('dataset nih chestx-ray14', 'diperkaya dengan', '2.000 gambar covid-19 terkonfirmasi')
+  ('metode validasi', 'menggunakan', 'cross-validation 5-fold')
+  ('metode validasi', 'menggunakan', 'metrik auc, sensitivitas, serta spesifisitas')
+  ('model cnn', 'mencapai', 'auc = 0,96, sensitivitas = 92,3%, dan spesifisitas = 94,1%')
+  ('model cnn', 'mengungguli', 'radiologis manusia')
+  ('radiologis manusia', 'pada', 'set uji independen')
+  ('kontribusi utama', 'adalah', 'demonstrasi kemampuan ai')
+  ('demonstrasi kemampuan ai', 'untuk meningkatkan', 'akurasi diagnosis awal')
+  ('kontribusi utama', 'adalah', 'rekomendasi integrasi sistem')
+  ('rekomendasi integrasi sistem', 'ke dalam', 'alur kerja radiologi rumah sakit')
+
+[RESULT]
+GED              : 13.3642
+Normalized GED   : 0.2345
+Similarity       : 0.7655
+Num Operations   : 28
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.117, {'from': 'kebutuhan akan deteksi covid‐19 yang cepat dan akurat melalui citra rontgen dada untuk mempercepat respons klinis.', 'to': 'deteksi cepat covid-19 diperlukan untuk mempercepat respons klinis dan meningkatkan akurasi diagnosis awal.'}
+  node_substitution: cost=0.365, {'from': 'kesehatan / radiologi medis / deep learning', 'to': 'kesehatan / computer vision / deep learning'}
+  node_substitution: cost=0.003, {'from': 'penerapan deep learning untuk deteksi covid‐19 pada citra rontgen dada', 'to': 'penerapan deep learning untuk deteksi covid-19 pada citra rontgen dada'}
+  node_substitution: cost=0.310, {'from': 'pengembangan model konvolusional neural network (cnn) dengan arsitektur resnet‐50, dilatih pada dataset nih chestx‐ray14 yang diperkaya 2.000 gambar covid‐19 terkonfirmasi; validasi menggunakan cross‐validation 5‐fold dan evaluasi dengan metrik auc, sensitivitas, serta spesifisitas.', 'to': 'model cnn berbasis resnet-50 untuk klasifikasi citra rontgen dada'}
+  node_substitution: cost=0.055, {'from': 'nih chestx‐ray14 yang diperkaya dengan 2.000 gambar covid‐19 terkonfirmasi.', 'to': 'dataset nih chestx-ray14 yang diperkaya dengan 2.000 gambar covid-19 terkonfirmasi'}
+  node_substitution: cost=0.134, {'from': 'cross‐validation 5‐fold; metrik evaluasi auc, sensitivitas, spesifisitas; perbandingan performa dengan radiologis manusia pada set uji independen.', 'to': 'cross-validation 5-fold dengan metrik auc, sensitivitas, dan spesifisitas serta pengujian pada set uji independen'}
+  node_substitution: cost=0.058, {'from': 'model mencapai auc = 0,96, sensitivitas = 92,3 %, dan spesifisitas = 94,1 %.', 'to': 'auc = 0,96, sensitivitas = 92,3%, dan spesifisitas = 94,1%'}
+  node_substitution: cost=0.044, {'from': 'performa model mengungguli radiologis manusia pada set uji independen.', 'to': 'model mengungguli radiologis manusia pada set uji independen.'}
+  node_substitution: cost=0.613, {'from': 'demonstrasi bahwa ai dapat meningkatkan akurasi diagnosis awal covid‐19 dari citra rontgen dada.', 'to': 'citra rontgen dada'}
+  node_substitution: cost=0.232, {'from': 'rekomendasi integrasi sistem ai ke dalam alur kerja radiologi rumah sakit untuk mendukung keputusan klinis.', 'to': 'ai berpotensi meningkatkan akurasi diagnosis awal dan integrasi dalam sistem radiologi rumah sakit.'}
+  node_substitution: cost=0.033, {'from': 'deteksi cepat covid‐19', 'to': 'deteksi covid-19'}
+  node_substitution: cost=0.706, {'from': 'model konvolusional neural network (cnn)', 'to': 'rekomendasi integrasi sistem'}
+  node_substitution: cost=0.747, {'from': 'model cnn', 'to': 'metode validasi'}
+  node_substitution: cost=0.031, {'from': 'arsitektur resnet‐50', 'to': 'arsitektur resnet-50'}
+  node_substitution: cost=0.004, {'from': 'dataset nih chestx‐ray14', 'to': 'dataset nih chestx-ray14'}
+  node_substitution: cost=0.008, {'from': '2.000 gambar covid‐19 terkonfirmasi', 'to': '2.000 gambar covid-19 terkonfirmasi'}
+  node_deletion: cost=1.000, {'node': 'metode validasi'}
+  node_substitution: cost=0.008, {'from': 'cross‐validation 5‐fold', 'to': 'cross-validation 5-fold'}
+  node_substitution: cost=0.662, {'from': 'metrik auc', 'to': 'demonstrasi kemampuan ai'}
+  node_substitution: cost=0.104, {'from': 'metrik sensitivitas', 'to': 'metrik auc, sensitivitas, serta spesifisitas'}
+  node_substitution: cost=0.687, {'from': 'metrik spesifisitas', 'to': 'set uji independen'}
+  node_substitution: cost=0.282, {'from': 'model', 'to': 'model cnn'}
+  node_substitution: cost=0.264, {'from': 'auc = 0, 96', 'to': 'model mencapai auc sebesar 0,96.'}
+  node_substitution: cost=0.059, {'from': 'sensitivitas = 92, 3 %', 'to': 'sensitivitas mencapai 92,3%.'}
+  node_substitution: cost=0.067, {'from': 'spesifisitas = 94, 1 %', 'to': 'spesifisitas mencapai 94,1%.'}
+  node_substitution: cost=0.113, {'from': 'radiologis manusia pada set uji independen', 'to': 'radiologis manusia'}
+  node_substitution: cost=0.482, {'from': 'ai', 'to': 'kontribusi utama'}
+  node_substitution: cost=0.177, {'from': 'integrasi sistem ke dalam alur kerja radiologi rumah sakit', 'to': 'alur kerja radiologi rumah sakit'}
+
+
+================================================================================
+SAMPLE ID : 716
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'tingginya beban defisiensi mikronutrien (zat besi, vitamin a, yodium) pada anak usia 6‐24 bulan di daerah pedesaan indonesia yang memerlukan data prevalensi dan identifikasi faktor risiko untuk merancang intervensi gizi yang tepat.')
+  ('penelitian', 'bertopik', 'kesehatan masyarakat / gizi anak')
+  ('penelitian', 'berjudul', 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan indonesia')
+  ('penelitian', 'menggunakan metodologi', 'survei cross‐sectional dengan multistage random sampling; pengukuran status gizi melalui biomarker serum dan diet recall 24 jam; analisis regresi logistik berganda untuk mengidentifikasi faktor risiko.')
+  ('penelitian', 'menggunakan sumber data', '- 1.200 anak usia 6‐24 bulan yang dipilih secara multistage random sampling- biomarker serum (untuk status gizi)- wawancara diet recall 24 jam')
+  ('penelitian', 'dievaluasi menggunakan', 'regresi logistik berganda digunakan untuk mengidentifikasi faktor risiko dan menguji signifikansi hubungan antara variabel (tingkat pendidikan ibu, kepemilikan ternak, asupan makanan hewani) dengan defisiensi mikronutrien.')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi: 38,5 %')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a: 27,2 %')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium: 31,8 %')
+  ('penelitian', 'menghasilkan', 'faktor risiko signifikan: tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani')
+  ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi intervensi gizi terfokus pada peningkatan diversifikasi makanan dan program suplementasi di wilayah pedesaan.')
+  ('latar belakang', 'menyoroti beban', 'defisiensi mikronutrien pada anak usia 6‐24 bulan di wilayah pedesaan indonesia')
+  ('metode', 'menggunakan', 'survei cross‐sectional')
+  ('survei cross‐sectional', 'melibatkan', '1.200 anak')
+  ('1.200 anak', 'dipilih dengan', 'multistage random sampling')
+  ('pengukuran status gizi', 'dilakukan melalui', 'biomarker serum')
+  ('pengukuran status gizi', 'dilakukan melalui', 'wawancara diet recall 24 jam')
+  ('analisis', 'menggunakan', 'regresi logistik berganda')
+  ('regresi logistik berganda', 'mengidentifikasi', 'faktor risiko')
+  ('hasil', 'menunjukkan prevalensi', 'defisiensi zat besi (38, 5 %)')
+  ('hasil', 'menunjukkan prevalensi', 'defisiensi vitamin a (27, 2 %)')
+  ('hasil', 'menunjukkan prevalensi', 'defisiensi yodium (31, 8 %)')
+  ('faktor risiko', 'meliputi', 'tingkat pendidikan ibu')
+  ('faktor risiko', 'meliputi', 'kepemilikan ternak')
+  ('faktor risiko', 'meliputi', 'asupan makanan hewani')
+  ('temuan', 'memberikan dasar bagi', 'intervensi gizi')
+  ('intervensi gizi', 'berfokus pada', 'diversifikasi makanan')
+  ('intervensi gizi', 'meliputi', 'program suplementasi')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'tingginya prevalensi defisiensi mikronutrien (zat besi, vitamin a, dan yodium) pada anak usia dini di wilayah pedesaan.')
+  ('penelitian', 'bertopik', 'kesehatan masyarakat / gizi / epidemiologi')
+  ('penelitian', 'berjudul', 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan')
+  ('penelitian', 'menggunakan metodologi', 'survei cross-sectional dengan analisis regresi logistik berganda')
+  ('penelitian', 'menggunakan sumber data', 'data dari 1.200 anak usia 6-24 bulan melalui biomarker serum dan wawancara diet recall 24 jam')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis regresi logistik berganda untuk mengidentifikasi faktor risiko')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi sebesar 38,5%.')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a sebesar 27,2%.')
+  ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium sebesar 31,8%.')
+  ('penelitian', 'menghasilkan', 'faktor signifikan meliputi tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani.')
+  ('penelitian', 'menghasilkan', 'temuan mendukung intervensi gizi melalui diversifikasi makanan dan program suplementasi.')
+  ('penelitian', 'menyoroti', 'tingginya beban defisiensi mikronutrien')
+  ('tingginya beban defisiensi mikronutrien', 'mencakup', 'zat besi')
+  ('tingginya beban defisiensi mikronutrien', 'mencakup', 'vitamin a')
+  ('tingginya beban defisiensi mikronutrien', 'mencakup', 'yodium')
+  ('tingginya beban defisiensi mikronutrien', 'terjadi pada', 'anak usia 6-24 bulan')
+  ('tingginya beban defisiensi mikronutrien', 'di', 'daerah pedesaan')
+  ('penelitian', 'menggunakan', 'survei cross-sectional')
+  ('survei cross-sectional', 'melibatkan', '1.200 anak')
+  ('1.200 anak', 'dipilih dengan', 'multistage random sampling')
+  ('status gizi', 'diukur dengan', 'biomarker serum')
+  ('status gizi', 'diukur dengan', 'wawancara diet recall 24 jam')
+  ('penelitian', 'menggunakan', 'analisis regresi logistik berganda')
+  ('analisis regresi logistik berganda', 'mengidentifikasi', 'faktor risiko')
+  ('prevalensi defisiensi zat besi', 'sebesar', '38.5%')
+  ('prevalensi defisiensi vitamin a', 'sebesar', '27.2%')
+  ('prevalensi defisiensi yodium', 'sebesar', '31.8%')
+  ('faktor signifikan', 'meliputi', 'tingkat pendidikan ibu')
+  ('faktor signifikan', 'meliputi', 'kepemilikan ternak')
+  ('faktor signifikan', 'meliputi', 'asupan makanan hewani')
+  ('temuan', 'memberikan dasar bagi', 'intervensi gizi')
+  ('intervensi gizi', 'terfokus pada', 'peningkatan diversifikasi makanan')
+  ('intervensi gizi', 'terfokus pada', 'program suplementasi di wilayah tersebut')
+
+[RESULT]
+GED              : 16.8144
+Normalized GED   : 0.2303
+Similarity       : 0.7697
+Num Operations   : 30
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.149, {'from': 'tingginya beban defisiensi mikronutrien (zat besi, vitamin a, yodium) pada anak usia 6‐24 bulan di daerah pedesaan indonesia yang memerlukan data prevalensi dan identifikasi faktor risiko untuk merancang intervensi gizi yang tepat.', 'to': 'tingginya prevalensi defisiensi mikronutrien (zat besi, vitamin a, dan yodium) pada anak usia dini di wilayah pedesaan.'}
+  node_substitution: cost=0.184, {'from': 'kesehatan masyarakat / gizi anak', 'to': 'kesehatan masyarakat / gizi / epidemiologi'}
+  node_substitution: cost=0.102, {'from': 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan indonesia', 'to': 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan'}
+  node_substitution: cost=0.490, {'from': 'survei cross‐sectional dengan multistage random sampling; pengukuran status gizi melalui biomarker serum dan diet recall 24 jam; analisis regresi logistik berganda untuk mengidentifikasi faktor risiko.', 'to': 'faktor risiko'}
+  node_substitution: cost=0.040, {'from': '- 1.200 anak usia 6‐24 bulan yang dipilih secara multistage random sampling- biomarker serum (untuk status gizi)- wawancara diet recall 24 jam', 'to': 'data dari 1.200 anak usia 6-24 bulan melalui biomarker serum dan wawancara diet recall 24 jam'}
+  node_substitution: cost=0.328, {'from': 'regresi logistik berganda digunakan untuk mengidentifikasi faktor risiko dan menguji signifikansi hubungan antara variabel (tingkat pendidikan ibu, kepemilikan ternak, asupan makanan hewani) dengan defisiensi mikronutrien.', 'to': 'analisis regresi logistik berganda untuk mengidentifikasi faktor risiko'}
+  node_substitution: cost=0.064, {'from': 'prevalensi defisiensi zat besi: 38,5 %', 'to': 'prevalensi defisiensi zat besi sebesar 38,5%.'}
+  node_substitution: cost=0.042, {'from': 'prevalensi defisiensi vitamin a: 27,2 %', 'to': 'prevalensi defisiensi vitamin a sebesar 27,2%.'}
+  node_substitution: cost=0.037, {'from': 'prevalensi defisiensi yodium: 31,8 %', 'to': 'prevalensi defisiensi yodium sebesar 31,8%.'}
+  node_substitution: cost=0.108, {'from': 'faktor risiko signifikan: tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani', 'to': 'faktor signifikan meliputi tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani.'}
+  node_substitution: cost=0.107, {'from': 'temuan memberikan dasar bagi intervensi gizi terfokus pada peningkatan diversifikasi makanan dan program suplementasi di wilayah pedesaan.', 'to': 'temuan mendukung intervensi gizi melalui diversifikasi makanan dan program suplementasi.'}
+  node_substitution: cost=0.838, {'from': 'latar belakang', 'to': 'prevalensi defisiensi yodium'}
+  node_substitution: cost=0.515, {'from': 'defisiensi mikronutrien pada anak usia 6‐24 bulan di wilayah pedesaan indonesia', 'to': 'anak usia 6-24 bulan'}
+  node_substitution: cost=0.810, {'from': 'metode', 'to': 'prevalensi defisiensi vitamin a'}
+  node_substitution: cost=0.005, {'from': 'survei cross‐sectional', 'to': 'survei cross-sectional'}
+  node_substitution: cost=0.251, {'from': 'pengukuran status gizi', 'to': 'status gizi'}
+  node_substitution: cost=0.717, {'from': 'analisis', 'to': 'prevalensi defisiensi zat besi'}
+  node_substitution: cost=0.050, {'from': 'regresi logistik berganda', 'to': 'analisis regresi logistik berganda'}
+  node_substitution: cost=0.655, {'from': 'faktor risiko', 'to': 'tingginya beban defisiensi mikronutrien'}
+  node_substitution: cost=0.405, {'from': 'hasil', 'to': 'faktor signifikan'}
+  node_substitution: cost=0.264, {'from': 'defisiensi zat besi (38, 5 %)', 'to': 'zat besi'}
+  node_substitution: cost=0.215, {'from': 'defisiensi vitamin a (27, 2 %)', 'to': 'vitamin a'}
+  node_substitution: cost=0.206, {'from': 'defisiensi yodium (31, 8 %)', 'to': 'yodium'}
+  node_substitution: cost=0.058, {'from': 'diversifikasi makanan', 'to': 'peningkatan diversifikasi makanan'}
+  node_substitution: cost=0.174, {'from': 'program suplementasi', 'to': 'program suplementasi di wilayah tersebut'}
+  node_insertion: cost=1.000, {'node': 'survei cross-sectional dengan analisis regresi logistik berganda'}
+  node_insertion: cost=1.000, {'node': 'daerah pedesaan'}
+  node_insertion: cost=1.000, {'node': '38.5%'}
+  node_insertion: cost=1.000, {'node': '27.2%'}
+  node_insertion: cost=1.000, {'node': '31.8%'}
+
+
+================================================================================
+SAMPLE ID : 747
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kualitas udara di kota‐kota besar indonesia mengalami degradasi yang mengancam kesehatan masyarakat, sehingga diperlukan model prediksi konsentrasi pm2,5 yang akurat untuk mendukung kebijakan mitigasi polusi udara.')
+  ('penelitian', 'bertopik', 'lingkungan / kualitas udara – pembelajaran mesin (machine learning) – data science')
+  ('penelitian', 'berjudul', 'model prediksi kualitas udara kota surabaya berbasis pembelajaran mesin ensembel')
+  ('penelitian', 'menggunakan metodologi', 'ensembel pembelajaran mesin yang mengintegrasikan algoritma random forest, gradient boosting, dan xgboost; model dilatih dengan teknik cross‐validation 10‐fold.')
+  ('penelitian', 'menggunakan sumber data', 'data historis tahun 2018‐2023 yang mencakup 24‐jam konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas, diperoleh dari jaringan stasiun pemantauan dan sensor iot.')
+  ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik rmse, mae, dan r2; hasil ensembel dibandingkan dengan model tunggal.')
+  ('penelitian', 'menghasilkan', 'ensembel menghasilkan rmse 5,2 μg/m3 dan r2 0,87, mengungguli model tunggal.')
+  ('penelitian', 'menghasilkan', 'analisis fitur menunjukkan suhu udara dan volume kendaraan sebagai kontributor utama konsentrasi pm2,5.')
+  ('penelitian', 'menghasilkan', 'model dapat berfungsi sebagai alat bantu kebijakan mitigasi polusi udara secara real‐time.')
+  ('kualitas udara', 'mengalami degradasi di', 'kota‐kota besar indonesia')
+  ('degradasi kualitas udara', 'mengancam', 'kesehatan masyarakat')
+  ('penelitian', 'mengembangkan', 'model prediksi kualitas udara kota surabaya')
+  ('model prediksi kualitas udara kota surabaya', 'memprediksi', 'konsentrasi pm2,5 di surabaya')
+  ('model prediksi kualitas udara kota surabaya', 'mengintegrasikan', 'random forest')
+  ('model prediksi kualitas udara kota surabaya', 'mengintegrasikan', 'gradient boosting')
+  ('model prediksi kualitas udara kota surabaya', 'mengintegrasikan', 'xgboost')
+  ('random forest', 'gradient boosting', 'xgboost, berada dalam, kerangka ensembel')
+  ('data historis (2018‐2023)', 'meliputi', '24‐jam konsentrasi pm2,5')
+  ('data historis (2018‐2023)', 'meliputi', 'parameter meteorologi')
+  ('data historis (2018‐2023)', 'meliputi', 'intensitas lalu lintas')
+  ('data historis (2018‐2023)', 'diambil dari', 'jaringan stasiun pemantauan')
+  ('data historis (2018‐2023)', 'diambil dari', 'sensor iot')
+  ('model prediksi kualitas udara kota surabaya', 'dilatih dengan', 'teknik cross‐validation 10‐fold')
+  ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'rmse')
+  ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'mae')
+  ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'r2')
+  ('ensembel', 'menghasilkan', 'rmse 5, 2 μg/m3')
+  ('ensembel', 'menghasilkan', 'r2 0, 87')
+  ('ensembel', 'mengungguli', 'model tunggal')
+  ('analisis pentingnya fitur', 'mengidentifikasi', 'suhu udara sebagai kontributor utama')
+  ('analisis pentingnya fitur', 'mengidentifikasi', 'volume kendaraan sebagai kontributor utama')
+  ('model prediksi kualitas udara kota surabaya', 'dapat menjadi', 'alat bantu kebijakan mitigasi polusi udara secara real‐time')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'degradasi kualitas udara di kota besar mengancam kesehatan masyarakat sehingga diperlukan model prediksi yang akurat untuk konsentrasi pm2,5.')
+  ('penelitian', 'bertopik', 'lingkungan / data science / machine learning')
+  ('penelitian', 'berjudul', 'model prediksi kualitas udara kota surabaya berbasis pembelajaran mesin ensembel')
+  ('penelitian', 'menggunakan metodologi', 'pembelajaran mesin ensembel dengan integrasi random forest, gradient boosting, dan xgboost')
+  ('penelitian', 'menggunakan sumber data', 'data historis 2018-2023 yang mencakup konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas dari stasiun pemantauan dan sensor iot')
+  ('penelitian', 'dievaluasi menggunakan', 'cross-validation 10-fold dengan metrik rmse, mae, dan r2')
+  ('penelitian', 'menghasilkan', 'model ensembel mencapai rmse sebesar 5,2 μg/m3.')
+  ('penelitian', 'menghasilkan', 'model ensembel mencapai r2 sebesar 0,87.')
+  ('penelitian', 'menghasilkan', 'model ensembel mengungguli model tunggal.')
+  ('penelitian', 'menghasilkan', 'suhu udara dan volume kendaraan merupakan fitur paling berpengaruh.')
+  ('penelitian', 'menghasilkan', 'model dapat digunakan untuk mendukung kebijakan mitigasi polusi udara secara real-time.')
+  ('kualitas udara di kota-kota besar indonesia', 'mengalami', 'degradasi')
+  ('degradasi', 'mengancam', 'kesehatan masyarakat')
+  ('penelitian', 'mengembangkan', 'model prediksi konsentrasi pm2,5')
+  ('model prediksi konsentrasi pm2,5', 'di', 'kota surabaya')
+  ('model prediksi konsentrasi pm2,5', 'mengintegrasikan', 'algoritma random forest, gradient boosting, dan xgboost')
+  ('algoritma random forest, gradient boosting, dan xgboost', 'dalam', 'kerangka ensembel')
+  ('penelitian', 'menggunakan', 'data historis 2018-2023')
+  ('data historis 2018-2023', 'mencakup', '24 jam konsentrasi pm2,5')
+  ('data historis 2018-2023', 'mencakup', 'parameter meteorologi')
+  ('data historis 2018-2023', 'mencakup', 'intensitas lalu lintas')
+  ('data historis 2018-2023', 'diambil dari', 'stasiun pemantauan')
+  ('data historis 2018-2023', 'diambil dari', 'sensor iot')
+  ('model prediksi konsentrasi pm2,5', 'dilatih dengan', 'teknik cross-validation 10-fold')
+  ('model prediksi konsentrasi pm2,5', 'dievaluasi dengan', 'rmse, mae, serta r2')
+  ('hasil ensembel', 'menunjukkan', 'rmse 5,2 μg/m3 dan r2 0,87')
+  ('hasil ensembel', 'mengungguli', 'model tunggal')
+  ('analisis fitur', 'mengidentifikasi', 'suhu udara dan volume kendaraan')
+  ('suhu udara dan volume kendaraan', 'sebagai', 'kontributor utama')
+  ('model prediksi konsentrasi pm2,5', 'dapat menjadi alat bantu untuk', 'kebijakan mitigasi polusi udara secara real-time')
+
+[RESULT]
+GED              : 19.9765
+Normalized GED   : 0.2854
+Similarity       : 0.7146
+Num Operations   : 31
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.078, {'from': 'kualitas udara di kota‐kota besar indonesia mengalami degradasi yang mengancam kesehatan masyarakat, sehingga diperlukan model prediksi konsentrasi pm2,5 yang akurat untuk mendukung kebijakan mitigasi polusi udara.', 'to': 'degradasi kualitas udara di kota besar mengancam kesehatan masyarakat sehingga diperlukan model prediksi yang akurat untuk konsentrasi pm2,5.'}
+  node_substitution: cost=0.150, {'from': 'lingkungan / kualitas udara – pembelajaran mesin (machine learning) – data science', 'to': 'lingkungan / data science / machine learning'}
+  node_substitution: cost=0.063, {'from': 'ensembel pembelajaran mesin yang mengintegrasikan algoritma random forest, gradient boosting, dan xgboost; model dilatih dengan teknik cross‐validation 10‐fold.', 'to': 'pembelajaran mesin ensembel dengan integrasi random forest, gradient boosting, dan xgboost'}
+  node_substitution: cost=0.055, {'from': 'data historis tahun 2018‐2023 yang mencakup 24‐jam konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas, diperoleh dari jaringan stasiun pemantauan dan sensor iot.', 'to': 'data historis 2018-2023 yang mencakup konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas dari stasiun pemantauan dan sensor iot'}
+  node_substitution: cost=0.228, {'from': 'evaluasi menggunakan metrik rmse, mae, dan r2; hasil ensembel dibandingkan dengan model tunggal.', 'to': 'cross-validation 10-fold dengan metrik rmse, mae, dan r2'}
+  node_substitution: cost=0.111, {'from': 'ensembel menghasilkan rmse 5,2 μg/m3 dan r2 0,87, mengungguli model tunggal.', 'to': 'rmse 5,2 μg/m3 dan r2 0,87'}
+  node_substitution: cost=0.249, {'from': 'analisis fitur menunjukkan suhu udara dan volume kendaraan sebagai kontributor utama konsentrasi pm2,5.', 'to': 'suhu udara dan volume kendaraan merupakan fitur paling berpengaruh.'}
+  node_substitution: cost=0.005, {'from': 'model dapat berfungsi sebagai alat bantu kebijakan mitigasi polusi udara secara real‐time.', 'to': 'model dapat digunakan untuk mendukung kebijakan mitigasi polusi udara secara real-time.'}
+  node_substitution: cost=0.248, {'from': 'kualitas udara', 'to': 'kualitas udara di kota-kota besar indonesia'}
+  node_substitution: cost=0.347, {'from': 'kota‐kota besar indonesia', 'to': 'kota surabaya'}
+  node_substitution: cost=0.693, {'from': 'degradasi kualitas udara', 'to': 'analisis fitur'}
+  node_deletion: cost=1.000, {'node': 'model prediksi kualitas udara kota surabaya'}
+  node_deletion: cost=1.000, {'node': 'konsentrasi pm2,5 di surabaya'}
+  node_substitution: cost=0.372, {'from': 'random forest', 'to': 'algoritma random forest, gradient boosting, dan xgboost'}
+  node_deletion: cost=1.000, {'node': 'gradient boosting'}
+  node_deletion: cost=1.000, {'node': 'xgboost'}
+  node_substitution: cost=0.235, {'from': 'xgboost, berada dalam, kerangka ensembel', 'to': 'kerangka ensembel'}
+  node_substitution: cost=0.054, {'from': 'data historis (2018‐2023)', 'to': 'data historis 2018-2023'}
+  node_substitution: cost=0.021, {'from': '24‐jam konsentrasi pm2,5', 'to': '24 jam konsentrasi pm2,5'}
+  node_substitution: cost=0.077, {'from': 'jaringan stasiun pemantauan', 'to': 'stasiun pemantauan'}
+  node_substitution: cost=0.007, {'from': 'teknik cross‐validation 10‐fold', 'to': 'teknik cross-validation 10-fold'}
+  node_substitution: cost=0.599, {'from': 'rmse', 'to': 'degradasi'}
+  node_substitution: cost=0.582, {'from': 'mae', 'to': 'kontributor utama'}
+  node_substitution: cost=0.206, {'from': 'r2', 'to': 'rmse, mae, serta r2'}
+  node_substitution: cost=0.849, {'from': 'ensembel', 'to': 'model prediksi konsentrasi pm2,5'}
+  node_substitution: cost=0.082, {'from': 'rmse 5, 2 μg/m3', 'to': 'model ensembel mencapai rmse sebesar 5,2 μg/m3.'}
+  node_substitution: cost=0.178, {'from': 'r2 0, 87', 'to': 'model ensembel mencapai r2 sebesar 0,87.'}
+  node_substitution: cost=0.595, {'from': 'analisis pentingnya fitur', 'to': 'hasil ensembel'}
+  node_substitution: cost=0.262, {'from': 'suhu udara sebagai kontributor utama', 'to': 'suhu udara dan volume kendaraan'}
+  node_substitution: cost=0.610, {'from': 'volume kendaraan sebagai kontributor utama', 'to': 'model ensembel mengungguli model tunggal.'}
+  node_substitution: cost=0.020, {'from': 'alat bantu kebijakan mitigasi polusi udara secara real‐time', 'to': 'kebijakan mitigasi polusi udara secara real-time'}
+
+
+================================================================================
+SAMPLE ID : 847
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kurangnya inklusi keuangan di wilayah pedesaan indonesia dan kebutuhan untuk memahami bagaimana adopsi pembayaran digital dapat memperluas akses ke layanan keuangan serta mengurangi proporsi penduduk yang tidak memiliki rekening bank.')
+  ('penelitian', 'bertopik', 'keuangan digital / inklusi keuangan')
+  ('penelitian', 'berjudul', 'dampak adopsi pembayaran digital terhadap inklusi keuangan di kawasan pedesaan')
+  ('penelitian', 'menggunakan metodologi', 'pendekatan campuran (mixed‐methods) yang menggabungkan analisis data transaksi mobile money (2022‐2023) dengan wawancara mendalam pada 150 responden; penggunaan statistik deskriptif dan model logit untuk mengidentifikasi faktor‐faktor pendorong adopsi.')
+  ('penelitian', 'menggunakan sumber data', '- data transaksi mobile money selama dua tahun (2022‐2023)- wawancara mendalam dengan 150 responden pengguna layanan pembayaran digital')
+  ('penelitian', 'dievaluasi menggunakan', '- statistik deskriptif untuk menggambarkan pola adopsi- model logit untuk menguji pengaruh variabel‐variabel terhadap adopsi pembayaran digital')
+  ('penelitian', 'menghasilkan', 'tingkat adopsi pembayaran digital meningkat 35 % dalam periode studi.')
+  ('penelitian', 'menghasilkan', 'rasio penduduk yang tidak memiliki rekening bank menurun dari 58 % menjadi 41 %.')
+  ('penelitian', 'menghasilkan', 'akses ke kredit mikro meningkat 18 % berkat penggunaan data transaksi sebagai alternatif penilaian kelayakan.')
+  ('penelitian', 'menghasilkan', 'infrastruktur digital terbukti menjadi faktor kunci dalam mempercepat inklusi keuangan di daerah marginal.')
+  ('penelitian', 'mengkaji peran', 'pembayaran digital')
+  ('pembayaran digital', 'memperluas', 'inklusi keuangan')
+  ('inklusi keuangan', 'di', 'wilayah pedesaan indonesia')
+  ('penelitian', 'menerapkan', 'pendekatan campuran')
+  ('pendekatan campuran', 'mencakup', 'analisis data transaksi mobile money')
+  ('analisis data transaksi mobile money', 'berlangsung selama', 'tahun 2022‐2023')
+  ('pendekatan campuran', 'mencakup', 'wawancara mendalam')
+  ('wawancara mendalam', 'dilakukan pada', '150 responden')
+  ('penelitian', 'menggunakan', 'metode statistik deskriptif')
+  ('penelitian', 'menggunakan', 'model logit')
+  ('metode statistik deskriptif & model logit', 'mengidentifikasi', 'faktor pendorong adopsi')
+  ('tingkat adopsi', 'meningkat sebesar', '35 %')
+  ('tingkat adopsi', 'menurunkan', 'rasio tidak memiliki rekening bank')
+  ('rasio tidak memiliki rekening bank', 'berkurang dari', '58 % menjadi 41 %')
+  ('akses ke kredit mikro', 'meningkat sebesar', '18 %')
+  ('akses ke kredit mikro', 'dipengaruhi oleh', 'data transaksi (sebagai alternatif penilaian kelayakan)')
+  ('infrastruktur digital', 'penting dalam', 'mempercepat inklusi keuangan')
+  ('inklusi keuangan', 'terjadi di', 'daerah marginal')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perlu dipahami bagaimana peran pembayaran digital dalam memperluas inklusi keuangan di wilayah pedesaan serta faktor-faktor yang mendorong adopsinya.')
+  ('penelitian', 'bertopik', 'ekonomi / keuangan digital / inklusi keuangan')
+  ('penelitian', 'berjudul', 'dampak adopsi pembayaran digital terhadap inklusi keuangan di kawasan pedesaan')
+  ('penelitian', 'menggunakan metodologi', 'pendekatan campuran dengan analisis statistik deskriptif dan model logit serta wawancara mendalam')
+  ('penelitian', 'menggunakan sumber data', 'data transaksi mobile money selama tahun 2022-2023 dan wawancara terhadap 150 responden pengguna layanan')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan model logit untuk mengidentifikasi faktor pendorong adopsi')
+  ('penelitian', 'menghasilkan', 'tingkat adopsi pembayaran digital meningkat sebesar 35 persen.')
+  ('penelitian', 'menghasilkan', 'rasio masyarakat yang tidak memiliki rekening bank menurun dari 58 persen menjadi 41 persen.')
+  ('penelitian', 'menghasilkan', 'akses ke kredit mikro meningkat sebesar 18 persen.')
+  ('penelitian', 'menghasilkan', 'data transaksi dimanfaatkan sebagai alternatif penilaian kelayakan kredit.')
+  ('penelitian', 'menghasilkan', 'infrastruktur digital berperan penting dalam mempercepat inklusi keuangan di daerah marginal.')
+  ('penelitian', 'mengkaji', 'pembayaran digital dalam memperluas inklusi keuangan')
+  ('pembayaran digital dalam memperluas inklusi keuangan', 'di', 'wilayah pedesaan indonesia')
+  ('penelitian', 'menggunakan', 'pendekatan campuran')
+  ('pendekatan campuran', 'menggunakan', 'data transaksi mobile money')
+  ('data transaksi mobile money', 'berasal dari', 'tahun 2022-2023')
+  ('pendekatan campuran', 'menggunakan', 'wawancara mendalam')
+  ('wawancara mendalam', 'dilakukan pada', '150 responden pengguna layanan')
+  ('penelitian', 'menggunakan', 'metode statistik deskriptif')
+  ('penelitian', 'menggunakan', 'model logit')
+  ('metode statistik deskriptif', 'mengidentifikasi', 'faktor pendorong adopsi')
+  ('model logit', 'mengidentifikasi', 'faktor pendorong adopsi')
+  ('tingkat adopsi', 'meningkat', '35 persen')
+  ('rasio tidak memiliki rekening bank', 'menurun', 'menjadi 41 persen')
+  ('akses ke kredit mikro', 'meningkat', '18 persen')
+  ('data transaksi', 'digunakan untuk', 'penilaian kelayakan')
+  ('penelitian', 'mengaskan pentingnya', 'infrastruktur digital')
+  ('infrastruktur digital', 'mempercepat', 'inklusi keuangan di daerah marginal')
+
+[RESULT]
+GED              : 13.0298
+Normalized GED   : 0.2136
+Similarity       : 0.7864
+Num Operations   : 23
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.180, {'from': 'kurangnya inklusi keuangan di wilayah pedesaan indonesia dan kebutuhan untuk memahami bagaimana adopsi pembayaran digital dapat memperluas akses ke layanan keuangan serta mengurangi proporsi penduduk yang tidak memiliki rekening bank.', 'to': 'perlu dipahami bagaimana peran pembayaran digital dalam memperluas inklusi keuangan di wilayah pedesaan serta faktor-faktor yang mendorong adopsinya.'}
+  node_substitution: cost=0.041, {'from': 'keuangan digital / inklusi keuangan', 'to': 'ekonomi / keuangan digital / inklusi keuangan'}
+  node_substitution: cost=0.436, {'from': 'pendekatan campuran (mixed‐methods) yang menggabungkan analisis data transaksi mobile money (2022‐2023) dengan wawancara mendalam pada 150 responden; penggunaan statistik deskriptif dan model logit untuk mengidentifikasi faktor‐faktor pendorong adopsi.', 'to': 'pendekatan campuran dengan analisis statistik deskriptif dan model logit serta wawancara mendalam'}
+  node_substitution: cost=0.048, {'from': '- data transaksi mobile money selama dua tahun (2022‐2023)- wawancara mendalam dengan 150 responden pengguna layanan pembayaran digital', 'to': 'data transaksi mobile money selama tahun 2022-2023 dan wawancara terhadap 150 responden pengguna layanan'}
+  node_substitution: cost=0.347, {'from': '- statistik deskriptif untuk menggambarkan pola adopsi- model logit untuk menguji pengaruh variabel‐variabel terhadap adopsi pembayaran digital', 'to': 'analisis statistik deskriptif dan model logit untuk mengidentifikasi faktor pendorong adopsi'}
+  node_substitution: cost=0.025, {'from': 'tingkat adopsi pembayaran digital meningkat 35 % dalam periode studi.', 'to': 'tingkat adopsi pembayaran digital meningkat sebesar 35 persen.'}
+  node_substitution: cost=0.006, {'from': 'rasio penduduk yang tidak memiliki rekening bank menurun dari 58 % menjadi 41 %.', 'to': 'rasio masyarakat yang tidak memiliki rekening bank menurun dari 58 persen menjadi 41 persen.'}
+  node_substitution: cost=0.071, {'from': 'akses ke kredit mikro meningkat 18 % berkat penggunaan data transaksi sebagai alternatif penilaian kelayakan.', 'to': 'akses ke kredit mikro meningkat sebesar 18 persen.'}
+  node_substitution: cost=0.013, {'from': 'infrastruktur digital terbukti menjadi faktor kunci dalam mempercepat inklusi keuangan di daerah marginal.', 'to': 'infrastruktur digital berperan penting dalam mempercepat inklusi keuangan di daerah marginal.'}
+  node_substitution: cost=0.194, {'from': 'pembayaran digital', 'to': 'pembayaran digital dalam memperluas inklusi keuangan'}
+  node_deletion: cost=1.000, {'node': 'inklusi keuangan'}
+  node_substitution: cost=0.047, {'from': 'analisis data transaksi mobile money', 'to': 'data transaksi mobile money'}
+  node_substitution: cost=0.011, {'from': 'tahun 2022‐2023', 'to': 'tahun 2022-2023'}
+  node_substitution: cost=0.206, {'from': '150 responden', 'to': '150 responden pengguna layanan'}
+  node_substitution: cost=0.582, {'from': 'metode statistik deskriptif & model logit', 'to': 'data transaksi'}
+  node_substitution: cost=0.006, {'from': '35 %', 'to': '35 persen'}
+  node_substitution: cost=0.876, {'from': 'rasio tidak memiliki rekening bank', 'to': 'infrastruktur digital'}
+  node_substitution: cost=0.105, {'from': '58 % menjadi 41 %', 'to': 'menjadi 41 persen'}
+  node_substitution: cost=0.008, {'from': '18 %', 'to': '18 persen'}
+  node_substitution: cost=0.195, {'from': 'data transaksi (sebagai alternatif penilaian kelayakan)', 'to': 'data transaksi dimanfaatkan sebagai alternatif penilaian kelayakan kredit.'}
+  node_substitution: cost=0.876, {'from': 'infrastruktur digital', 'to': 'rasio tidak memiliki rekening bank'}
+  node_substitution: cost=0.125, {'from': 'mempercepat inklusi keuangan', 'to': 'inklusi keuangan di daerah marginal'}
+  node_substitution: cost=0.633, {'from': 'daerah marginal', 'to': 'penilaian kelayakan'}
+
+
+================================================================================
+SAMPLE ID : 873
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'menilai dampak persaingan dari perusahaan fintech terhadap profitabilitas bank konvensional di wilayah asia tenggara selama periode 2010–2022.')
+  ('penelitian', 'bertopik', 'keuangan / perbankan / fintech')
+  ('penelitian', 'berjudul', 'pengaruh persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara')
+  ('penelitian', 'menggunakan metodologi', 'analisis panel data tahunan dengan model regresi fixed‐effect, termasuk variabel kontrol makroekonomi dan ukuran bank.')
+  ('penelitian', 'menggunakan sumber data', 'data panel tahunan (2010–2022) yang mencakup 45 bank komersial di asia tenggara.')
+  ('penelitian', 'dievaluasi menggunakan', 'pengukuran efek koefisien regresi: peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin dan margin bunga bersih sebesar 4,2 basis poin.')
+  ('penelitian', 'menghasilkan', 'setiap kenaikan satu poin pada indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.')
+  ('penelitian', 'menghasilkan', 'margin bunga bersih bank turun sebesar 4,2 basis poin per poin kenaikan indeks kompetisi fintech.')
+  ('penelitian', 'menghasilkan', 'temuan menekankan pentingnya strategi inovasi produk dan kolaborasi antara bank konvensional dan fintech untuk mempertahankan profitabilitas.')
+  ('penelitian', 'meneliti dampak', 'persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara')
+  ('penelitian', 'menggunakan', 'data panel tahunan (2010–2022)')
+  ('data panel tahunan', 'mencakup', '45 bank komersial')
+  ('penelitian', 'mengestimasi', 'model regresi fixed‐effect')
+  ('model regresi fixed‐effect', 'mengontrol', 'variabel kontrol makroekonomi dan ukuran bank')
+  ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+  ('analisis', 'mengungkapkan bahwa peningkatan satu poin indeks kompetisi fintech', 'menurunkan, rasio roa bank sebesar 0, 15 poin')
+  ('analisis', 'mengungkapkan bahwa peningkatan satu poin indeks kompetisi fintech', 'menurunkan, margin bunga bersih sebesar 4, 2 basis poin')
+  ('temuan', 'menegaskan perlunya', 'strategi inovasi produk dan kolaborasi dengan fintech')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'perlu dianalisis bagaimana persaingan fintech memengaruhi profitabilitas bank konvensional di asia tenggara.')
+  ('penelitian', 'bertopik', 'keuangan / perbankan / fintech')
+  ('penelitian', 'berjudul', 'pengaruh persaiangan fintech terhadap profibilitas bank konvensional di asia tenggara')
+  ('penelitian', 'menggunakan metodologi', 'regresi fixed-effect dengan data panel dan variabel kontrol makroekonomi serta ukuran bank')
+  ('penelitian', 'menggunakan sumber data', 'data panel tahunan dari 45 bank komersial selama periode 2010-2022')
+  ('penelitian', 'dievaluasi menggunakan', 'analisis regresi fixed-effect terhadap pengaruh indeks kompetisi fintech pada rasio roa dan margin bunga bersih')
+  ('penelitian', 'menghasilkan', 'peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.')
+  ('penelitian', 'menghasilkan', 'margin bunga bersih menurun sebesar 4,2 basis poin.')
+  ('penelitian', 'menghasilkan', 'persaingan fintech berdampak negatif terhadap profitabilitas bank konvensional.')
+  ('penelitian', 'menghasilkan', 'diperlukan strategi inovasi produk dan kolaborasi dengan fintech untuk mempertahankan profitabilitas.')
+  ('penelitian', 'meneliti', 'dampak persaingan fintech')
+  ('dampak persaingan fintech', 'terhadap', 'profitabilitas bank konvensional')
+  ('profitabilitas bank konvensional', 'di', 'asia tenggara')
+  ('profitabilitas bank konvensional', 'selama', '2010-2022')
+  ('penelitian', 'menggunakan', 'data panel tahunan')
+  ('data panel tahunan', 'dari', '45 bank komersial')
+  ('penelitian', 'menggunakan', 'model regresi fixed-effect')
+  ('model regresi fixed-effect', 'menggunakan', 'variabel kontrol makroekonomi')
+  ('model regresi fixed-effect', 'mengestimasi', 'ukuran bank')
+  ('indeks kompetisi fintech', 'dibangun dari', 'jumlah penyedia layanan pembayaran digital')
+  ('indeks kompetisi fintech', 'dibangun dari', 'pinjaman peer-to-peer')
+  ('indeks kompetisi fintech', 'dibangun dari', 'platform investasi online')
+  ('indeks kompetisi fintech', 'memengaruhi', 'rasio roa bank')
+  ('indeks kompetisi fintech', 'memengaruhi', 'margin bunga bersih')
+  ('peningkatan 1 poin indeks kompetisi', 'menurunkan', 'rasio roa bank sebesar 0.15 poin')
+  ('peningkatan 1 poin indeks kompetisi', 'menurunkan', 'margin bunga bersih 4.2 poin')
+  ('persaingan fintech', 'menurunkan', 'margin bunga bersih')
+  ('temuan penelitian', 'menegaskan perlunya', 'strategi inovasi produk dan kolaborasi dengan fintech')
+  ('strategi inovasi produk dan kolaborasi dengan fintech', 'untuk mempertahankan', 'profibilitas')
+
+[RESULT]
+GED              : 16.2663
+Normalized GED   : 0.2624
+Similarity       : 0.7376
+Num Operations   : 29
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.329, {'from': 'menilai dampak persaingan dari perusahaan fintech terhadap profitabilitas bank konvensional di wilayah asia tenggara selama periode 2010–2022.', 'to': 'persaingan fintech berdampak negatif terhadap profitabilitas bank konvensional.'}
+  node_substitution: cost=0.073, {'from': 'pengaruh persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara', 'to': 'perlu dianalisis bagaimana persaingan fintech memengaruhi profitabilitas bank konvensional di asia tenggara.'}
+  node_substitution: cost=0.048, {'from': 'analisis panel data tahunan dengan model regresi fixed‐effect, termasuk variabel kontrol makroekonomi dan ukuran bank.', 'to': 'regresi fixed-effect dengan data panel dan variabel kontrol makroekonomi serta ukuran bank'}
+  node_substitution: cost=0.185, {'from': 'data panel tahunan (2010–2022) yang mencakup 45 bank komersial di asia tenggara.', 'to': 'data panel tahunan dari 45 bank komersial selama periode 2010-2022'}
+  node_substitution: cost=0.144, {'from': 'pengukuran efek koefisien regresi: peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin dan margin bunga bersih sebesar 4,2 basis poin.', 'to': 'analisis regresi fixed-effect terhadap pengaruh indeks kompetisi fintech pada rasio roa dan margin bunga bersih'}
+  node_substitution: cost=0.021, {'from': 'setiap kenaikan satu poin pada indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.', 'to': 'peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.'}
+  node_substitution: cost=0.147, {'from': 'margin bunga bersih bank turun sebesar 4,2 basis poin per poin kenaikan indeks kompetisi fintech.', 'to': 'margin bunga bersih menurun sebesar 4,2 basis poin.'}
+  node_substitution: cost=0.097, {'from': 'temuan menekankan pentingnya strategi inovasi produk dan kolaborasi antara bank konvensional dan fintech untuk mempertahankan profitabilitas.', 'to': 'diperlukan strategi inovasi produk dan kolaborasi dengan fintech untuk mempertahankan profitabilitas.'}
+  node_substitution: cost=0.091, {'from': 'persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara', 'to': 'pengaruh persaiangan fintech terhadap profibilitas bank konvensional di asia tenggara'}
+  node_substitution: cost=0.385, {'from': 'data panel tahunan (2010–2022)', 'to': '2010-2022'}
+  node_substitution: cost=0.732, {'from': 'model regresi fixed‐effect', 'to': 'dampak persaingan fintech'}
+  node_substitution: cost=0.183, {'from': 'variabel kontrol makroekonomi dan ukuran bank', 'to': 'variabel kontrol makroekonomi'}
+  node_substitution: cost=0.076, {'from': 'indeks kompetisi fintech', 'to': 'persaingan fintech'}
+  node_substitution: cost=0.251, {'from': 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online', 'to': 'jumlah penyedia layanan pembayaran digital'}
+  node_substitution: cost=0.599, {'from': 'analisis', 'to': 'peningkatan 1 poin indeks kompetisi'}
+  node_substitution: cost=0.091, {'from': 'menurunkan, rasio roa bank sebesar 0, 15 poin', 'to': 'rasio roa bank sebesar 0.15 poin'}
+  node_substitution: cost=0.090, {'from': 'menurunkan, margin bunga bersih sebesar 4, 2 basis poin', 'to': 'margin bunga bersih 4.2 poin'}
+  node_substitution: cost=0.114, {'from': 'temuan', 'to': 'temuan penelitian'}
+  node_substitution: cost=0.611, {'from': 'strategi inovasi produk dan kolaborasi dengan fintech', 'to': 'platform investasi online'}
+  node_insertion: cost=1.000, {'node': 'profitabilitas bank konvensional'}
+  node_insertion: cost=1.000, {'node': 'asia tenggara'}
+  node_insertion: cost=1.000, {'node': 'model regresi fixed-effect'}
+  node_insertion: cost=1.000, {'node': 'ukuran bank'}
+  node_insertion: cost=1.000, {'node': 'indeks kompetisi fintech'}
+  node_insertion: cost=1.000, {'node': 'pinjaman peer-to-peer'}
+  node_insertion: cost=1.000, {'node': 'rasio roa bank'}
+  node_insertion: cost=1.000, {'node': 'margin bunga bersih'}
+  node_insertion: cost=1.000, {'node': 'strategi inovasi produk dan kolaborasi dengan fintech'}
+  node_insertion: cost=1.000, {'node': 'profibilitas'}
+
+
+================================================================================
+SAMPLE ID : 992
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang dapat mengintegrasikan pembangkit tenaga surya dan angin serta mengatur aliran daya secara efektif untuk meningkatkan keandalan sistem dan mengurangi emisi co2.')
+  ('penelitian', 'bertopik', 'energi terbarukan; sistem kelistrikan; kontrol fuzzy')
+  ('penelitian', 'berjudul', 'pengendalian fuzzy logic pada mikrogrid berbasis energi terbarukan')
+  ('penelitian', 'menggunakan metodologi', 'perancangan pengendali fuzzy logic dengan aturan adaptif; pemodelan mikrogrid di matlab/simulink; penyesuaian aturan fuzzy berdasarkan kondisi lingkungan.')
+  ('penelitian', 'menggunakan sumber data', 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis.')
+  ('penelitian', 'dievaluasi menggunakan', 'pengujian skenario beban puncak dan fluktuasi produksi; pengukuran koefisien keandalan (saidi) dan emisi co2; perbandingan hasil dengan kontrol pid konvensional.')
+  ('penelitian', 'menghasilkan', 'penerapan pengendali fuzzy logic meningkatkan koefisien keandalan (saidi) sebesar 18 % dibandingkan kontrol pid konvensional.')
+  ('penelitian', 'menghasilkan', 'emisi co2 berkurang sebesar 12 % dibandingkan kontrol pid konvensional.')
+  ('penelitian', 'menghasilkan', 'aturan fuzzy yang adaptif terhadap kondisi lingkungan meningkatkan stabilitas mikrogrid.')
+  ('penelitian', 'menghasilkan', 'aturan fuzzy yang adaptif meningkatkan efisiensi operasional mikrogrid.')
+  ('penelitian', 'menghasilkan', 'model mikrogrid berhasil dibangun menggunakan data curah hujan dan irradiance historis tiga tahun di wilayah tropis.')
+  ('ketergantungan pada', 'mendorong', 'pengembangan mikrogrid')
+  ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga surya')
+  ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga angin')
+  ('penelitian', 'merancang', 'pengendali fuzzy logic')
+  ('pengendali fuzzy logic', 'mengatur', 'aliran daya')
+  ('aliran daya', 'berada antara', 'sumber terbarukan')
+  ('aliran daya', 'berada antara', 'penyimpanan baterai')
+  ('aliran daya', 'berada antara', 'beban kritis')
+  ('model mikrogrid', 'dibangun di', 'matlab/simulink')
+  ('model mikrogrid', 'menggunakan', 'data curah hujan')
+  ('model mikrogrid', 'menggunakan', 'data irradiance historis')
+  ('data curah hujan', 'bersifat', 'historis selama tiga tahun')
+  ('data irradiance historis', 'bersifat', 'historis selama tiga tahun')
+  ('data historis', 'dikumpulkan di', 'wilayah tropis')
+  ('pengujian', 'melibatkan', 'skenario beban puncak')
+  ('pengujian', 'melibatkan', 'fluktuasi produksi')
+  ('pengujian', 'menunjukkan peningkatan', 'koefisien keandalan (saidi) sebesar 18 %')
+  ('pengujian', 'menunjukkan penurunan', 'emisi co2 sebesar 12 %')
+  ('peningkatan saidi', 'dibandingkan dengan', 'kontrol pid konvensional')
+  ('penurunan emisi co2', 'dibandingkan dengan', 'kontrol pid konvensional')
+  ('penelitian', 'menyesuaikan', 'aturan fuzzy adaptif')
+  ('aturan fuzzy adaptif', 'menyesuaikan terhadap', 'kondisi lingkungan')
+  ('aturan fuzzy adaptif', 'meningkatkan', 'stabilitas mikrogrid')
+  ('aturan fuzzy adaptif', 'meningkatkan', 'efisiensi operasional mikrogrid')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang mampu mengintegrasikan sumber energi terbarukan secara efisien dan stabil.')
+  ('penelitian', 'bertopik', 'sistem tenaga listrik / energi terbarukan / kontrol sistem')
+  ('penelitian', 'berjudul', 'pengendalian fuzzy logic pada mikrogrid berbasis energi terbarukan')
+  ('penelitian', 'menggunakan metodologi', 'perancangan pengendali fuzzy logic dengan pemodelan mikrogrid menggunakan matlab/simulink')
+  ('penelitian', 'menggunakan sumber data', 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis')
+  ('penelitian', 'dievaluasi menggunakan', 'pengujian skenario beban puncak dan fluktuasi produksi serta perbandingan dengan kontrol pid konvensional menggunakan metrik koefisien keandalan (saidi) dan emisi co2')
+  ('penelitian', 'menghasilkan', 'peningkatan koefisien keandalan (saidi) sebesar 18%.')
+  ('penelitian', 'menghasilkan', 'penurunan emisi co2 sebesar 12%.')
+  ('penelitian', 'menghasilkan', 'pengendali fuzzy adaptif meningkatkan stabilitas mikrogrid.')
+  ('penelitian', 'menghasilkan', 'pengendali fuzzy adaptif meningkatkan efisiensi operasional mikrogrid.')
+  ('ketergantungan pada sumber energi fosil', 'mendorong pengembangan', 'mikrogrid')
+  ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga surya')
+  ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga angin')
+  ('penelitian', 'merancang', 'pengendali fuzzy logic')
+  ('pengendali fuzzy logic', 'mengatur', 'aliran daya')
+  ('aliran daya', 'terjadi antara', 'sumber terbarukan')
+  ('aliran daya', 'terjadi antara', 'penyimpanan baterai')
+  ('aliran daya', 'terjadi antara', 'beban kritis')
+  ('model mikrogrid', 'dibangun di', 'matlab/simulink')
+  ('model mikrogrid', 'menggunakan', 'data curah hujan')
+  ('model mikrogrid', 'menggunakan', 'data irradiance historis')
+  ('data curah hujan', 'berasal dari', 'wilayah tropis')
+  ('data irradiance historis', 'berasal dari', 'wilayah tropis')
+  ('pengujian skenario beban puncak', 'menunjukkan peningkatan', 'koefisien keandalan (saidi)')
+  ('fluktuasi produksi', 'menunjukkan peningkatan', 'koefisien keandalan (saidi)')
+  ('pengujian skenario beban puncak', 'menunjukkan penurunan', 'emisi co2')
+  ('fluktuasi produksi', 'menunjukkan penurunan', 'emisi co2')
+  ('koefisien keandalan (saidi)', 'dibandingkan dengan', 'kontrol pid konvensional')
+  ('emisi co2', 'dibandingkan dengan', 'kontrol pid konvensional')
+  ('penelitian', 'menggunakan', 'aturan fuzzy adaptif')
+  ('aturan fuzzy adaptif', 'menyesuaikan dengan', 'kondisi lingkungan')
+  ('aturan fuzzy adaptif', 'meningkatkan', 'stabilitas mikrogrid')
+  ('aturan fuzzy adaptif', 'meningkatkan', 'efisiensi operasional mikrogrid')
+
+[RESULT]
+GED              : 17.9750
+Normalized GED   : 0.2365
+Similarity       : 0.7635
+Num Operations   : 21
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.069, {'from': 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang dapat mengintegrasikan pembangkit tenaga surya dan angin serta mengatur aliran daya secara efektif untuk meningkatkan keandalan sistem dan mengurangi emisi co2.', 'to': 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang mampu mengintegrasikan sumber energi terbarukan secara efisien dan stabil.'}
+  node_substitution: cost=0.181, {'from': 'energi terbarukan; sistem kelistrikan; kontrol fuzzy', 'to': 'sistem tenaga listrik / energi terbarukan / kontrol sistem'}
+  node_substitution: cost=0.080, {'from': 'perancangan pengendali fuzzy logic dengan aturan adaptif; pemodelan mikrogrid di matlab/simulink; penyesuaian aturan fuzzy berdasarkan kondisi lingkungan.', 'to': 'perancangan pengendali fuzzy logic dengan pemodelan mikrogrid menggunakan matlab/simulink'}
+  node_substitution: cost=0.007, {'from': 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis.', 'to': 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis'}
+  node_substitution: cost=0.031, {'from': 'pengujian skenario beban puncak dan fluktuasi produksi; pengukuran koefisien keandalan (saidi) dan emisi co2; perbandingan hasil dengan kontrol pid konvensional.', 'to': 'pengujian skenario beban puncak dan fluktuasi produksi serta perbandingan dengan kontrol pid konvensional menggunakan metrik koefisien keandalan (saidi) dan emisi co2'}
+  node_deletion: cost=1.000, {'node': 'penerapan pengendali fuzzy logic meningkatkan koefisien keandalan (saidi) sebesar 18 % dibandingkan kontrol pid konvensional.'}
+  node_substitution: cost=0.113, {'from': 'emisi co2 berkurang sebesar 12 % dibandingkan kontrol pid konvensional.', 'to': 'penurunan emisi co2 sebesar 12%.'}
+  node_substitution: cost=0.080, {'from': 'aturan fuzzy yang adaptif terhadap kondisi lingkungan meningkatkan stabilitas mikrogrid.', 'to': 'pengendali fuzzy adaptif meningkatkan stabilitas mikrogrid.'}
+  node_substitution: cost=0.036, {'from': 'aturan fuzzy yang adaptif meningkatkan efisiensi operasional mikrogrid.', 'to': 'pengendali fuzzy adaptif meningkatkan efisiensi operasional mikrogrid.'}
+  node_deletion: cost=1.000, {'node': 'model mikrogrid berhasil dibangun menggunakan data curah hujan dan irradiance historis tiga tahun di wilayah tropis.'}
+  node_substitution: cost=0.613, {'from': 'ketergantungan pada', 'to': 'pengujian skenario beban puncak'}
+  node_deletion: cost=1.000, {'node': 'pengembangan mikrogrid'}
+  node_substitution: cost=0.541, {'from': 'historis selama tiga tahun', 'to': 'koefisien keandalan (saidi)'}
+  node_deletion: cost=1.000, {'node': 'data historis'}
+  node_deletion: cost=1.000, {'node': 'pengujian'}
+  node_deletion: cost=1.000, {'node': 'skenario beban puncak'}
+  node_deletion: cost=1.000, {'node': 'fluktuasi produksi'}
+  node_substitution: cost=0.136, {'from': 'koefisien keandalan (saidi) sebesar 18 %', 'to': 'peningkatan koefisien keandalan (saidi) sebesar 18%.'}
+  node_substitution: cost=0.228, {'from': 'emisi co2 sebesar 12 %', 'to': 'emisi co2'}
+  node_substitution: cost=0.432, {'from': 'peningkatan saidi', 'to': 'fluktuasi produksi'}
+  node_substitution: cost=0.429, {'from': 'penurunan emisi co2', 'to': 'ketergantungan pada sumber energi fosil'}
+
+
+================================================================================
+SAMPLE ID : 1003
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'kebutuhan akan identifikasi kerusakan jalan yang cepat dan akurat untuk mendukung pemeliharaan jaringan jalan.')
+  ('penelitian', 'bertopik', 'transportasi / teknik sipil – pengolahan citra – deep learning')
+  ('penelitian', 'berjudul', 'deteksi kerusakan permukaan jalan menggunakan citra uav dan algoritma deep learning')
+  ('penelitian', 'menggunakan metodologi', 'pengolahan citra yang diambil oleh uav, pra‐pembersihan (koreksi geometrik dan normalisasi radiometrik), dan klasifikasi menggunakan jaringan saraf konvolusional resnet‐50.')
+  ('penelitian', 'menggunakan sumber data', 'dataset berisi 12.000 patch gambar berlabel (retak, lubang, aus).')
+  ('penelitian', 'dievaluasi menggunakan', '- pengukuran akurasi klasifikasi (93,2 %) dan f1‐score (0,91) pada data uji independen.- validasi lapangan pada jalan provinsi dengan membandingkan hasil otomatis terhadap inspeksi manual, menghasilkan korespondensi 87 %.')
+  ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+  ('penelitian', 'menghasilkan', 'pada kondisi lapangan, hasil deteksi otomatis menunjukkan 87 % kesesuaian dengan inspeksi manual.')
+  ('penelitian', 'menghasilkan', 'implementasi sistem real‐time memungkinkan penentuan prioritas perbaikan berdasarkan indeks kerusakan, sehingga mempercepat alokasi anggaran pemeliharaan jalan.')
+  ('penelitian', 'mengusulkan', 'metodologi pengolahan citra uav')
+  ('citra uav', 'diambil oleh', 'uav')
+  ('metodologi', 'menggunakan', 'cnn resnet‐50')
+  ('cnn resnet‐50', 'dilatih pada', 'dataset 12.000 patch gambar berlabel (retak, lubang, aus)')
+  ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+  ('proses pra‐pembersihan', 'meliputi', 'normalisasi radiometrik')
+  ('model', 'mencapai', 'akurasi klasifikasi 93, 2 %')
+  ('model', 'mencapai', 'f1‐score 0, 91 pada data uji independen')
+  ('validasi lapangan', 'dilakukan pada', 'jalan provinsi')
+  ('validasi lapangan', 'menunjukkan korespondensi 87 % dengan', 'inspeksi manual')
+  ('sistem real‐time', 'memungkinkan', 'prioritas perbaikan berbasis indeks kerusakan')
+  ('prioritas perbaikan', 'mempercepat', 'alokasi anggaran pemeliharaan')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'dampak penggunaan agregat daur ulang dalam beton terhadap respons seismik masih belum jelas.')
+  ('penelitian', 'bertopik', 'teknik sipil / material konstruksi / rekayasa gempa')
+  ('penelitian', 'berjudul', 'perilaku beton agregat daur ulang pada beban seismik')
+  ('penelitian', 'menggunakan metodologi', 'eksperimen dengan pengujian tabel geser dinamis dan analisis numerik menggunakan model non-linear opensees')
+  ('penelitian', 'dievaluasi menggunakan', 'pengujian spesimen pada tabel geser dinamis sesuai standar astm e2126 dan simulasi numerik pada spektrum frekuensi 1-5 hz')
+  ('penelitian', 'menghasilkan', 'beton dengan 30% ra menurunkan defleksi puncak sebesar 15%.')
+  ('penelitian', 'menghasilkan', 'beton dengan 30% ra meningkatkan disipasi energi sebesar 10%.')
+  ('penelitian', 'menghasilkan', 'beton dengan 50% ra menurunkan kapasitas beban maksimum sebesar 12%.')
+  ('penelitian', 'menghasilkan', 'campuran 50% ra tetap memenuhi persyaratan kode.')
+  ('penelitian', 'menghasilkan', 'penggunaan ra hingga 30% direkomendasikan untuk struktur tahan gempa.')
+  ('kebutuhan material konstruksi berkelanjutan', 'mendorong', 'penggunaan agregat daur ulang (ra)')
+  ('penggunaan agregat daur ulang (ra)', 'dalam', 'beton')
+  ('penggunaan agregat daur ulang (ra)', 'memiliki dampak terhadap', 'respons seismik yang belum jelas')
+  ('penelitian eksperimental', 'membandingkan', 'campuran beton kontrol')
+  ('penelitian eksperimental', 'membandingkan', 'campuran beton 30% ra')
+  ('penelitian eksperimental', 'membandingkan', 'campuran beton 50% ra')
+  ('campuran beton kontrol', 'menggunakan', '100% agregat alami')
+  ('campuran beton', 'memiliki', 'rasio air-semen 0,45')
+  ('spesimen', 'diuji pada', 'tabel geser dinamis')
+  ('tabel geser dinamis', 'sesuai dengan', 'standar astm e2126')
+  ('analisis numerik', 'menggunakan', 'model non-linear opensees')
+  ('pengujian', 'dilakukan pada', 'spektrum frekuensi 1-5 hz')
+  ('campuran beton 30% ra', 'menunjukkan', 'penurunan defleksi puncak sebesar 15%')
+  ('campuran beton 30% ra', 'menunjukkan', 'peningkatan disipasi energi 10%')
+  ('peningkatan disipasi energi 10%', 'dibandingkan dengan', 'campuran beton kontrol')
+  ('campuran beton 50% ra', 'menurunkan', 'kapasitas beban maksimum 12%')
+  ('campuran beton 50% ra', 'memenuhi', 'persyaratan kode')
+  ('hasil', 'mendukung', 'penggunaan agregat daur ulang (ra)')
+  ('penggunaan agregat daur ulang (ra)', 'hingga', '30%')
+  ('agregat daur ulang (ra)', 'dalam', 'struktur tahan gempa')
+
+[RESULT]
+GED              : 27.8892
+Normalized GED   : 0.4163
+Similarity       : 0.5837
+Num Operations   : 36
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.634, {'from': 'kebutuhan akan identifikasi kerusakan jalan yang cepat dan akurat untuk mendukung pemeliharaan jaringan jalan.', 'to': 'struktur tahan gempa'}
+  node_substitution: cost=0.645, {'from': 'transportasi / teknik sipil – pengolahan citra – deep learning', 'to': 'teknik sipil / material konstruksi / rekayasa gempa'}
+  node_substitution: cost=0.708, {'from': 'deteksi kerusakan permukaan jalan menggunakan citra uav dan algoritma deep learning', 'to': 'beton dengan 30% ra menurunkan defleksi puncak sebesar 15%.'}
+  node_substitution: cost=0.712, {'from': 'pengolahan citra yang diambil oleh uav, pra‐pembersihan (koreksi geometrik dan normalisasi radiometrik), dan klasifikasi menggunakan jaringan saraf konvolusional resnet‐50.', 'to': 'penurunan defleksi puncak sebesar 15%'}
+  node_substitution: cost=0.670, {'from': 'dataset berisi 12.000 patch gambar berlabel (retak, lubang, aus).', 'to': 'kapasitas beban maksimum 12%'}
+  node_substitution: cost=0.620, {'from': '- pengukuran akurasi klasifikasi (93,2 %) dan f1‐score (0,91) pada data uji independen.- validasi lapangan pada jalan provinsi dengan membandingkan hasil otomatis terhadap inspeksi manual, menghasilkan korespondensi 87 %.', 'to': 'pengujian spesimen pada tabel geser dinamis sesuai standar astm e2126 dan simulasi numerik pada spektrum frekuensi 1-5 hz'}
+  node_substitution: cost=0.680, {'from': 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.', 'to': 'beton dengan 50% ra menurunkan kapasitas beban maksimum sebesar 12%.'}
+  node_substitution: cost=0.596, {'from': 'pada kondisi lapangan, hasil deteksi otomatis menunjukkan 87 % kesesuaian dengan inspeksi manual.', 'to': 'campuran 50% ra tetap memenuhi persyaratan kode.'}
+  node_substitution: cost=0.750, {'from': 'implementasi sistem real‐time memungkinkan penentuan prioritas perbaikan berdasarkan indeks kerusakan, sehingga mempercepat alokasi anggaran pemeliharaan jalan.', 'to': 'beton dengan 30% ra meningkatkan disipasi energi sebesar 10%.'}
+  node_substitution: cost=0.644, {'from': 'metodologi pengolahan citra uav', 'to': '100% agregat alami'}
+  node_substitution: cost=0.246, {'from': 'citra uav', 'to': 'spesimen'}
+  node_substitution: cost=0.637, {'from': 'uav', 'to': '30%'}
+  node_substitution: cost=0.342, {'from': 'metodologi', 'to': 'analisis numerik'}
+  node_substitution: cost=0.842, {'from': 'cnn resnet‐50', 'to': 'peningkatan disipasi energi 10%'}
+  node_substitution: cost=0.733, {'from': 'dataset 12.000 patch gambar berlabel (retak, lubang, aus)', 'to': 'eksperimen dengan pengujian tabel geser dinamis dan analisis numerik menggunakan model non-linear opensees'}
+  node_substitution: cost=0.612, {'from': 'proses pra‐pembersihan', 'to': 'agregat daur ulang (ra)'}
+  node_substitution: cost=0.619, {'from': 'koreksi geometrik', 'to': 'model non-linear opensees'}
+  node_substitution: cost=0.567, {'from': 'normalisasi radiometrik', 'to': 'spektrum frekuensi 1-5 hz'}
+  node_substitution: cost=0.545, {'from': 'model', 'to': 'penelitian eksperimental'}
+  node_substitution: cost=0.592, {'from': 'akurasi klasifikasi 93, 2 %', 'to': 'rasio air-semen 0,45'}
+  node_substitution: cost=0.514, {'from': 'f1‐score 0, 91 pada data uji independen', 'to': 'standar astm e2126'}
+  node_substitution: cost=0.241, {'from': 'validasi lapangan', 'to': 'pengujian'}
+  node_substitution: cost=0.591, {'from': 'jalan provinsi', 'to': 'beton'}
+  node_substitution: cost=0.464, {'from': 'inspeksi manual', 'to': 'persyaratan kode'}
+  node_substitution: cost=0.704, {'from': 'sistem real‐time', 'to': 'hasil'}
+  node_substitution: cost=0.679, {'from': 'prioritas perbaikan berbasis indeks kerusakan', 'to': 'penggunaan ra hingga 30% direkomendasikan untuk struktur tahan gempa.'}
+  node_substitution: cost=0.549, {'from': 'prioritas perbaikan', 'to': 'kebutuhan material konstruksi berkelanjutan'}
+  node_substitution: cost=0.754, {'from': 'alokasi anggaran pemeliharaan', 'to': 'perilaku beton agregat daur ulang pada beban seismik'}
+  node_insertion: cost=1.000, {'node': 'dampak penggunaan agregat daur ulang dalam beton terhadap respons seismik masih belum jelas.'}
+  node_insertion: cost=1.000, {'node': 'penggunaan agregat daur ulang (ra)'}
+  node_insertion: cost=1.000, {'node': 'respons seismik yang belum jelas'}
+  node_insertion: cost=1.000, {'node': 'campuran beton kontrol'}
+  node_insertion: cost=1.000, {'node': 'campuran beton 30% ra'}
+  node_insertion: cost=1.000, {'node': 'campuran beton 50% ra'}
+  node_insertion: cost=1.000, {'node': 'campuran beton'}
+  node_insertion: cost=1.000, {'node': 'tabel geser dinamis'}
+
+
+================================================================================
+SAMPLE ID : 1073
+
+[PREDICTION TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketidakpastian produksi energi terbarukan memerlukan peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.')
+  ('penelitian', 'bertopik', 'energi terbarukan • peramalan time series • machine learning • automl')
+  ('penelitian', 'berjudul', 'automl untuk peramalan time series energi terbarukan')
+  ('penelitian', 'menggunakan metodologi', 'kerangka automl yang secara otomatis mengekplorasi kombinasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima); pencarian hyperparameter menggunakan bayesian optimization.')
+  ('penelitian', 'menggunakan sumber data', 'data time series panel dari 12 sumber energi di indonesia selama lima tahun.')
+  ('penelitian', 'dievaluasi menggunakan', 'evaluasi performa model dengan metrik mae dan rmse; perbandingan dengan model baseline arima; pengukuran peningkatan 18 % dan pengurangan waktu eksperimen sebesar 35 % melalui bayesian optimization.')
+  ('penelitian', 'menghasilkan', 'model hybrid lstm‐prophet terpilih mencapai mae 0.032 mw.')
+  ('penelitian', 'menghasilkan', 'model terpilih memperbaiki akurasi sebesar 18 % dibandingkan baseline arima.')
+  ('penelitian', 'menghasilkan', 'pencarian hyperparameter dengan bayesian optimization mengurangi waktu eksperimen hingga 35 %.')
+  ('penelitian', 'menghasilkan', 'automl terbukti dapat mempercepat deployment model peramalan energi yang handal.')
+  ('produksi energi terbarukan', 'memerlukan', 'peramalan yang akurat')
+  ('peramalan yang akurat', 'diperlukan untuk', 'mengoptimalkan operasi jaringan listrik')
+  ('kerangka automl', 'mengembangkan', 'kombinasi preprocessing, feature engineering, dan algoritma')
+  ('algoritma', 'meliputi', 'prophet')
+  ('algoritma', 'meliputi', 'lstm')
+  ('algoritma', 'meliputi', 'arima')
+  ('data time series panel', 'terdiri dari', '12 sumber energi di indonesia selama lima tahun')
+  ('evaluasi', 'menggunakan', 'mae')
+  ('evaluasi', 'menggunakan', 'rmse')
+  ('model terpilih (hybrid lstm‐prophet)', 'mencapai', 'mae 0.032 mw')
+  ('model terpilih', 'memperbaiki', '18 % dibandingkan model baseline arima')
+  ('proses pencarian hyperparameter', 'menggunakan', 'bayesian optimization')
+  ('bayesian optimization', 'mengurangi', 'waktu eksperimen hingga 35 %')
+  ('hasil', 'menegaskan potensi', 'automl dalam mempercepat deployment model peramalan energi yang handal')
+
+[GROUND TRUTH TRIPLES]
+  ('penelitian', 'memiliki masalah', 'ketidakpastian produksi energi terbarukan memerlukan metode peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.')
+  ('penelitian', 'bertopik', 'machine learning / energi terbarukan / time series forecasting')
+  ('penelitian', 'berjudul', 'automl untuk peramalan time series energi terbarukan')
+  ('penelitian', 'menggunakan metodologi', 'kerangka automl dengan eksplorasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima) serta optimasi hyperparameter menggunakan bayesian optimization')
+  ('penelitian', 'menggunakan sumber data', 'data time series panel dari 12 sumber energi di indonesia selama lima tahun')
+  ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik mae dan rmse serta perbandingan dengan model baseline arima')
+  ('penelitian', 'menghasilkan', 'model hybrid lstm-prophet mencapai mae sebesar 0.032 mw.')
+  ('penelitian', 'menghasilkan', 'performa meningkat 18% dibandingkan model baseline arima.')
+  ('penelitian', 'menghasilkan', 'bayesian optimization mengurangi waktu eksperimen hingga 35%.')
+  ('penelitian', 'menghasilkan', 'automl efektif mempercepat deployment model peramalan energi yang handal.')
+  ('ketidakpastian produksi energi terbarukan', 'memerlukan', 'peramalan yang akurat')
+  ('peramalan yang akurat', 'untuk mengoptimalkan', 'operasi jaringan listrik')
+  ('studi', 'mengembangkan', 'kerangka automl')
+  ('kerangka automl', 'mengeksplorasi', 'preprocessing')
+  ('kerangka automl', 'mengeksplorasi', 'feature engineering')
+  ('kerangka automl', 'mengeksplorasi', 'algoritma (prophet, ltsm, arima)')
+  ('data time series panel', 'mencakup', '12 sumber energi di indonesia')
+  ('data time series panel', 'mencakup periode', 'lima tahun')
+  ('evaluasi', 'menggunakan', 'mae')
+  ('evaluasi', 'menggunakan', 'rmse')
+  ('model hybrid lstm-prophet', 'adalah', 'model terpilih')
+  ('model hybrid lstm-prophet', 'mencapai', 'mae 0.032 mw')
+  ('model hybrid lstm-prophet', 'memperbaiki', '18% dari model baseline arima')
+  ('proses pencarian hyperparameter', 'menggunakan', 'bayesian optimization')
+  ('bayesian optimization', 'mengurangi', 'waktu eksperimen hingga 35 persen')
+  ('automl', 'memiliki potensi dalam mempercepat', 'deployment model peramal energi yang handal')
+
+[RESULT]
+GED              : 10.7677
+Normalized GED   : 0.1795
+Similarity       : 0.8205
+Num Operations   : 23
+
+[EDIT OPERATIONS]
+  node_substitution: cost=0.005, {'from': 'ketidakpastian produksi energi terbarukan memerlukan peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.', 'to': 'ketidakpastian produksi energi terbarukan memerlukan metode peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.'}
+  node_substitution: cost=0.148, {'from': 'energi terbarukan • peramalan time series • machine learning • automl', 'to': 'machine learning / energi terbarukan / time series forecasting'}
+  node_substitution: cost=0.077, {'from': 'kerangka automl yang secara otomatis mengekplorasi kombinasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima); pencarian hyperparameter menggunakan bayesian optimization.', 'to': 'kerangka automl dengan eksplorasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima) serta optimasi hyperparameter menggunakan bayesian optimization'}
+  node_substitution: cost=0.008, {'from': 'data time series panel dari 12 sumber energi di indonesia selama lima tahun.', 'to': 'data time series panel dari 12 sumber energi di indonesia selama lima tahun'}
+  node_substitution: cost=0.244, {'from': 'evaluasi performa model dengan metrik mae dan rmse; perbandingan dengan model baseline arima; pengukuran peningkatan 18 % dan pengurangan waktu eksperimen sebesar 35 % melalui bayesian optimization.', 'to': 'evaluasi menggunakan metrik mae dan rmse serta perbandingan dengan model baseline arima'}
+  node_substitution: cost=0.022, {'from': 'model hybrid lstm‐prophet terpilih mencapai mae 0.032 mw.', 'to': 'model hybrid lstm-prophet mencapai mae sebesar 0.032 mw.'}
+  node_substitution: cost=0.213, {'from': 'model terpilih memperbaiki akurasi sebesar 18 % dibandingkan baseline arima.', 'to': 'performa meningkat 18% dibandingkan model baseline arima.'}
+  node_substitution: cost=0.119, {'from': 'pencarian hyperparameter dengan bayesian optimization mengurangi waktu eksperimen hingga 35 %.', 'to': 'bayesian optimization mengurangi waktu eksperimen hingga 35%.'}
+  node_substitution: cost=0.017, {'from': 'automl terbukti dapat mempercepat deployment model peramalan energi yang handal.', 'to': 'automl efektif mempercepat deployment model peramalan energi yang handal.'}
+  node_substitution: cost=0.222, {'from': 'produksi energi terbarukan', 'to': 'ketidakpastian produksi energi terbarukan'}
+  node_substitution: cost=0.131, {'from': 'mengoptimalkan operasi jaringan listrik', 'to': 'operasi jaringan listrik'}
+  node_substitution: cost=0.083, {'from': 'kerangka automl', 'to': 'automl'}
+  node_substitution: cost=0.259, {'from': 'kombinasi preprocessing, feature engineering, dan algoritma', 'to': 'feature engineering'}
+  node_substitution: cost=0.614, {'from': 'algoritma', 'to': 'kerangka automl'}
+  node_substitution: cost=0.551, {'from': 'prophet', 'to': 'algoritma (prophet, ltsm, arima)'}
+  node_substitution: cost=0.633, {'from': 'lstm', 'to': 'preprocessing'}
+  node_substitution: cost=0.676, {'from': 'arima', 'to': 'lima tahun'}
+  node_substitution: cost=0.019, {'from': '12 sumber energi di indonesia selama lima tahun', 'to': '12 sumber energi di indonesia'}
+  node_substitution: cost=0.060, {'from': 'model terpilih (hybrid lstm‐prophet)', 'to': 'model hybrid lstm-prophet'}
+  node_substitution: cost=0.059, {'from': '18 % dibandingkan model baseline arima', 'to': '18% dari model baseline arima'}
+  node_substitution: cost=0.004, {'from': 'waktu eksperimen hingga 35 %', 'to': 'waktu eksperimen hingga 35 persen'}
+  node_substitution: cost=0.399, {'from': 'hasil', 'to': 'studi'}
+  node_substitution: cost=0.203, {'from': 'automl dalam mempercepat deployment model peramalan energi yang handal', 'to': 'deployment model peramal energi yang handal'}
+
+

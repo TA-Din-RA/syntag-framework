@@ -1,0 +1,35 @@
+============================================================
+STATISTICAL ANALYSIS — SYNTHETIC DATA
+============================================================
+
+────────────────────────────────────────
+  News
+────────────────────────────────────────
+  Word Count     : mean=163.89, median=163.0, min=137, max=204
+  Exact Duplicate  : 0 (0.0%)
+  Near Duplicate   : 0 (0.0%)
+  Unique Data      : 1070 (100.0%)
+  Self-BLEU       : mean=0.1416, median=0.1372 → very diverse (n=1070)
+  TTR      : mean=0.8034, std=0.0318
+
+────────────────────────────────────────
+  Paper Abstract
+────────────────────────────────────────
+  Word Count     : mean=99.5, median=99.0, min=73, max=130
+  Exact Duplicate  : 0 (0.0%)
+  Near Duplicate   : 0 (0.0%)
+  Unique Data      : 1070 (100.0%)
+  Self-BLEU       : mean=0.1156, median=0.1101 → very diverse (n=1070)
+  TTR      : mean=0.8343, std=0.042
+
+────────────────────────────────────────
+  Social Media
+────────────────────────────────────────
+  Word Count     : mean=31.17, median=31.0, min=17, max=47
+  Exact Duplicate  : 0 (0.0%)
+  Near Duplicate   : 0 (0.0%)
+  Unique Data      : 1070 (100.0%)
+  Self-BLEU       : mean=0.0389, median=0.0274 → very diverse (n=1070)
+  TTR      : mean=0.948, std=0.0387
+
+============================================================

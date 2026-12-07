@@ -1,0 +1,973 @@
+================================================================================
+ID: 44
+GT               : ('unggahan', 'memilikitopik', 'pengalaman mengunjungi perpustakaan smp dengan suasana nyaman dan koleksi buku baru yang menarik')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'kunjungan penulis ke perpustakaan smpn12, suasana yang nyaman, kedatangan buku baru termasuk novel sci‐fi, serta ajakan membaca bersama teman.')
+SCORE            : 0.9284
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis menikmati suasana perpustakaan dan tertarik dengan buku-buku yang tersedia')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis mengekspresikan rasa senang karena suasana “cozy banget”, buku‐buku baru yang masuk, dan novel sci‐fi yang “seru”, serta antusiasme mengajak teman membaca bersama.')
+SCORE            : 0.9121
+--------------------------------------------------
+GT               : ('aku', 'mampir ke', 'perpustakaan smp @smpn12')
+BEST MATCH PRED  : ('penulis', 'mampir ke', 'perpustakaan smp @smpn12')
+SCORE            : 0.8053
+--------------------------------------------------
+GT               : ('perpustakaan smp @smpn12', 'memiliki', 'suasana cozy')
+BEST MATCH PRED  : ('suasana', 'bersifat', 'cozy')
+SCORE            : 0.6708
+--------------------------------------------------
+GT               : ('perpustakaan smp @smpn12', 'memiliki', 'buku-buku baru')
+BEST MATCH PRED  : ('novel sci‐fi', 'termasuk dalam', 'buku‐buku baru')
+SCORE            : 0.6718
+--------------------------------------------------
+GT               : ('buku-buku baru', 'mencakup', 'novel sci-fi')
+BEST MATCH PRED  : ('penulis', 'membaca bersama', 'novel sci‐fi')
+SCORE            : 0.7075
+--------------------------------------------------
+PRECISION : 0.4000
+RECALL    : 0.5714
+F1 SCORE  : 0.4706
+================================================================================
+
+================================================================================
+ID: 189
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menggunakan platform p2p lending untuk pinjaman dengan proses cepat serta pentingnya memilih borrower dengan reputasi baik')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman meminjam uang melalui platform p2p lending lendmeid dengan suku bunga 8 % per tahun, proses cepat 2 hari, cocok untuk renovasi rumah kecil, serta pentingnya memilih borrower yang memiliki reputasi baik.')
+SCORE            : 0.9409
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'proses cepat dan bunga jelas membuat platform terasa cocok digunakan')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'platform lendmeid menawarkan suku bunga yang kompetitif (8 % per tahun) dan proses cepat (2 hari), sehingga cocok untuk renovasi rumah kecil‐kecilan.')
+SCORE            : 0.8546
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'netral')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 0.8901
+--------------------------------------------------
+GT               : ('netral', 'memiliki alasan', 'ada peringatan untuk berhati-hati dalam memilih borrower')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis memperingatkan perlunya kehati‐hatian dalam memilih borrower karena reputasi borrower sangat penting.')
+SCORE            : 0.8582
+--------------------------------------------------
+GT               : ('aku', 'meminjam uang melalui', 'platform p2p lending @lendmeid')
+BEST MATCH PRED  : ('aku', 'mencoba pinjam uang', 'platform p2p lending lendmeid')
+SCORE            : 0.9493
+--------------------------------------------------
+GT               : ('platform p2p lending @lendmeid', 'menawarkan', 'suku bunga 8% per tahun')
+BEST MATCH PRED  : ('platform p2p lending lendmeid', 'menawarkan', 'suku bunga 8 % per tahun')
+SCORE            : 0.9710
+--------------------------------------------------
+GT               : ('proses', 'berlangsung selama', '2 hari')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'aku')
+SCORE            : 0.5942
+--------------------------------------------------
+GT               : ('pinjaman', 'digunakan untuk', 'renovasi rumah kecil-kecilan')
+BEST MATCH PRED  : ('pinjaman', 'cocok untuk', 'renovasi rumah kecil‐kecilan')
+SCORE            : 0.9163
+--------------------------------------------------
+PRECISION : 0.6667
+RECALL    : 0.8889
+F1 SCORE  : 0.7619
+================================================================================
+
+================================================================================
+ID: 232
+GT               : ('unggahan', 'memilikitopik', 'penggunaan chatgpt dan openai api dalam pembelajaran bahasa indonesia serta reaksi murid terhadap kehadiran ai')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'penggunaan ai (chatgpt/openai api) dalam pembelajaran bahasa indonesia serta kekhawatiran tentang potensi ai menggantikan peran guru.')
+SCORE            : 0.9491
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'murid senang dengan bantuan ai dalam koreksi tugas')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'murid merasa senang karena ai membantu mengoreksi tugas.')
+SCORE            : 0.9643
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'ada kekhawatiran ai akan menggantikan guru')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'ada kekhawatiran bahwa ai dapat menggantikan guru.')
+SCORE            : 0.9870
+--------------------------------------------------
+GT               : ('chatgpt', 'masuk', 'kelas bahasa indonesia')
+BEST MATCH PRED  : ('chatgpt', 'masuk ke', 'kelas bahasa indonesia')
+SCORE            : 0.9977
+--------------------------------------------------
+GT               : ('guru', 'menggunakan', '@openai api')
+BEST MATCH PRED  : ('guru', 'menggunakan', 'openai api')
+SCORE            : 0.8489
+--------------------------------------------------
+GT               : ('@openai api', 'untuk membantu', 'koreksi tugas')
+BEST MATCH PRED  : ('openai api', 'membantu koreksi', 'tugas')
+SCORE            : 0.6730
+--------------------------------------------------
+GT               : ('murid', 'merasa', 'senang')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 0.6650
+--------------------------------------------------
+GT               : ('murid', 'merasa', 'takut')
+BEST MATCH PRED  : ('murid', 'senang', 'penggunaan ai dalam kelas')
+SCORE            : 0.6229
+--------------------------------------------------
+GT               : ('ai', 'berpotensi menggantikan', 'guru')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'penggunaan ai (chatgpt/openai api) dalam pembelajaran bahasa indonesia serta kekhawatiran tentang potensi ai menggantikan peran guru.')
+SCORE            : 0.5680
+--------------------------------------------------
+PRECISION : 0.7273
+RECALL    : 0.6364
+F1 SCORE  : 0.6788
+================================================================================
+
+================================================================================
+ID: 294
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menggunakan aplikasi fitlife dan mengikuti tantangan langkah harian untuk meningkatkan aktivitas fisik')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman penulis menggunakan aplikasi fitlife dan mengikuti tantangan 10 000 langkah harian, serta dampak positifnya pada energi.')
+SCORE            : 0.9431
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis merasa energi meningkat dan menunjukkan antusiasme terhadap challenge')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis merasa energi meningkat dan antusias mengajak orang lain untuk ikut tantangan.')
+SCORE            : 0.9844
+--------------------------------------------------
+GT               : ('aku', 'install', 'aplikasi fitlife')
+BEST MATCH PRED  : ('penulis', 'meng‐install', 'aplikasi fitlife')
+SCORE            : 0.7598
+--------------------------------------------------
+GT               : ('aku', 'ikut', 'tantangan 10k steps tiap hari')
+BEST MATCH PRED  : ('penulis', 'ikut', 'tantangan 10k steps tiap hari')
+SCORE            : 0.8053
+--------------------------------------------------
+GT               : ('hari pertama', 'mencapai', '7k steps')
+BEST MATCH PRED  : ('hari pertama', 'memiliki', '7 k steps')
+SCORE            : 0.9328
+--------------------------------------------------
+GT               : ('aku', 'merasakan', 'energi naik')
+BEST MATCH PRED  : ('penulis', 'merasakan', 'energi (naik)')
+SCORE            : 0.7317
+--------------------------------------------------
+GT               : ('aku', 'berjalan keliling', 'kantor')
+BEST MATCH PRED  : ('penulis', 'berjalan', 'keliling kantor saat istirahat kerja')
+SCORE            : 0.6758
+--------------------------------------------------
+GT               : ('aktivitas berjalan', 'dilakukan saat', 'istirahat kerja')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'penulis')
+SCORE            : 0.4943
+--------------------------------------------------
+GT               : ('aku', 'menyukai', 'challenge')
+BEST MATCH PRED  : ('penulis', 'ikut', 'tantangan 10k steps tiap hari')
+SCORE            : 0.5764
+--------------------------------------------------
+PRECISION : 0.6000
+RECALL    : 0.6000
+F1 SCORE  : 0.6000
+================================================================================
+
+================================================================================
+ID: 337
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menonton final olimpiade beijing 2024 dan kekaguman terhadap performa kento momota')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'penampilan kento momota dalam final olimpiade beijing 2024 yang berhasil mengalahkan anak‐anak muda dengan stamina luar biasa.')
+SCORE            : 0.8932
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis kagum terhadap performa dan stamina kento momota')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis mengapresiasi kemampuan kento momota dan mengekspresikan kekaguman serta dukungan.')
+SCORE            : 0.8766
+--------------------------------------------------
+GT               : ('aku', 'menonton', 'live streaming')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'kento momota')
+SCORE            : 0.4502
+--------------------------------------------------
+GT               : ('live streaming', 'tentang', 'final olimpiade beijing 2024')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'penampilan kento momota dalam final olimpiade beijing 2024 yang berhasil mengalahkan anak‐anak muda dengan stamina luar biasa.')
+SCORE            : 0.5713
+--------------------------------------------------
+GT               : ('kento momota', 'bermain di', 'final olimpiade beijing 2024')
+BEST MATCH PRED  : ('kento momota', 'menunjukkan kelasnya', 'final olimpiade beijing 2024')
+SCORE            : 0.8618
+--------------------------------------------------
+GT               : ('kento momota', 'melawan', 'anak muda')
+BEST MATCH PRED  : ('kento momota', 'ngelawan', 'anak muda')
+SCORE            : 0.9682
+--------------------------------------------------
+GT               : ('kento momota', 'dengan', 'stamina luar biasa')
+BEST MATCH PRED  : ('anak muda', 'memiliki', 'stamina luar biasa')
+SCORE            : 0.7487
+--------------------------------------------------
+PRECISION : 0.7143
+RECALL    : 0.6250
+F1 SCORE  : 0.6667
+================================================================================
+
+================================================================================
+ID: 347
+GT               : ('unggahan', 'memilikitopik', 'tanggapan terhadap film guardians of the galaxy vol. 4 dari marvel termasuk visual, humor, dan ending yang menggantung')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'peluncuran film marvel “guardians of the galaxy vol. 4”, penilaian visual dan humor yang memukau, ending yang bersifat cliffhanger, serta antisipasi penonton terhadap sequel selanjutnya.')
+SCORE            : 0.9633
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis mengapresiasi visual dan humor film')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'visual memukau, humor on point, antusias menunggu sequel.')
+SCORE            : 0.8829
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'netral')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 0.8901
+--------------------------------------------------
+GT               : ('netral', 'memiliki alasan', 'penulis menyebut ending cliffhanger sebagai catatan tanpa penilaian ekstrem')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'ending terasa agak cliffhanger, menimbulkan ketegangan.')
+SCORE            : 0.8092
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis antusias menunggu sequel selanjutnya')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'visual memukau, humor on point, antusias menunggu sequel.')
+SCORE            : 0.9189
+--------------------------------------------------
+GT               : ('marvel', 'merilis', 'guardians of the galaxy vol. 4')
+BEST MATCH PRED  : ('marvel', 'merilis', 'guardians of the galaxy vol. 4')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('guardians of the galaxy vol. 4', 'memiliki', 'visual memukau')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'marvel')
+SCORE            : 0.6309
+--------------------------------------------------
+GT               : ('guardians of the galaxy vol. 4', 'memiliki', 'humor')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'marvel')
+SCORE            : 0.5888
+--------------------------------------------------
+GT               : ('guardians of the galaxy vol. 4', 'memiliki', 'ending')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'marvel')
+SCORE            : 0.5481
+--------------------------------------------------
+GT               : ('ending', 'bersifat', 'cliffhanger')
+BEST MATCH PRED  : ('ending', 'agak cliffhanger', 'guardians of the galaxy vol. 4')
+SCORE            : 0.6337
+--------------------------------------------------
+GT               : ('aku', 'menunggu', 'sequel selanjutnya')
+BEST MATCH PRED  : ('penulis', 'siap nunggu', 'sequel')
+SCORE            : 0.7401
+--------------------------------------------------
+PRECISION : 0.5833
+RECALL    : 0.6154
+F1 SCORE  : 0.5989
+================================================================================
+
+================================================================================
+ID: 527
+GT               : ('unggahan', 'memilikitopik', 'kekecewaan terhadap keputusan mahkamah agung terkait sengketa tanah di bandung yang dianggap merugikan warga dan menguntungkan pengembang')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'keputusan mahkamah agung yang baru‐baru ini mengenai sengketa tanah di bandung, yang menguatkan hak pengembang dan melindungi korporasi, sementara mengabaikan hak warga setempat yang telah lama tinggal di lokasi tersebut.')
+SCORE            : 0.9323
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'penulis kecewa terhadap keputusan ma yang dinilai tidak adil')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis merasa sangat kecewa karena keputusan tersebut dianggap tidak adil bagi warga setempat dan lebih memihak korporasi.')
+SCORE            : 0.9265
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'penulis menilai keputusan lebih berpihak pada pengembang/korporasi daripada warga')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis merasa sangat kecewa karena keputusan tersebut dianggap tidak adil bagi warga setempat dan lebih memihak korporasi.')
+SCORE            : 0.8783
+--------------------------------------------------
+GT               : ('aku', 'merasa', 'kecewa')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 0.6039
+--------------------------------------------------
+GT               : ('kecewa', 'terhadap', 'keputusan ma')
+BEST MATCH PRED  : ('mahkamah agung', 'mengeluarkan', 'keputusan ma')
+SCORE            : 0.6542
+--------------------------------------------------
+GT               : ('keputusan ma', 'terkait dengan', 'sengketa tanah')
+BEST MATCH PRED  : ('keputusan ma', 'terkait dengan', 'sengketa tanah di bandung')
+SCORE            : 0.9613
+--------------------------------------------------
+GT               : ('sengketa tanah', 'di', 'bandung')
+BEST MATCH PRED  : ('warga setempat', 'tinggal di', 'bandung')
+SCORE            : 0.6015
+--------------------------------------------------
+GT               : ('keputusan ma', 'menguatkan', 'hak pengembang')
+BEST MATCH PRED  : ('keputusan ma', 'menguatkan', 'hak pengembang')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('warga setempat', 'tinggal selama', 'puluhan tahun')
+BEST MATCH PRED  : ('warga setempat', 'tinggal di', 'bandung')
+SCORE            : 0.7143
+--------------------------------------------------
+GT               : ('keputusan ma', 'dianggap tidak memberikan', 'keadilan')
+BEST MATCH PRED  : ('keputusan ma', 'terkait dengan', 'sengketa tanah di bandung')
+SCORE            : 0.6346
+--------------------------------------------------
+GT               : ('keputusan ma', 'dianggap melindungi', 'korporasi')
+BEST MATCH PRED  : ('keputusan ma', 'melindungi', 'korporasi')
+SCORE            : 0.9734
+--------------------------------------------------
+PRECISION : 0.7000
+RECALL    : 0.6154
+F1 SCORE  : 0.6550
+================================================================================
+
+================================================================================
+ID: 631
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menghadiri konser di senayan dengan suasana meriah dan penampilan tamu spesial raisa')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman menonton konser @jakartaconcert di senayan yang menonjolkan sound system berkualitas, antusiasme penonton, serta penampilan tamu surprise dari @raisaofficial, serta harapan akan tour selanjutnya.')
+SCORE            : 0.9220
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis sangat menikmati konser dan antusias menunggu tour berikutnya')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis menyatakan kepuasan tinggi dengan vibe konser, kualitas sound system, antusiasme penonton, dan penampilan tamu, serta menantikan tour berikutnya.')
+SCORE            : 0.9513
+--------------------------------------------------
+GT               : ('aku', 'menghadiri', 'konser @jakartaconcert')
+BEST MATCH PRED  : ('unggahan', 'mengenai', '@jakartaconcert (konser)')
+SCORE            : 0.7281
+--------------------------------------------------
+GT               : ('konser @jakartaconcert', 'berlangsung di', 'senayan')
+BEST MATCH PRED  : ('@jakartaconcert', 'berada di', 'senayan')
+SCORE            : 0.9085
+--------------------------------------------------
+GT               : ('konser @jakartaconcert', 'memiliki', 'vibe luar biasa')
+BEST MATCH PRED  : ('@jakartaconcert', 'berada di', 'senayan')
+SCORE            : 0.6502
+--------------------------------------------------
+GT               : ('konser @jakartaconcert', 'memiliki', 'sound system yang mantap')
+BEST MATCH PRED  : ('@jakartaconcert', 'berada di', 'senayan')
+SCORE            : 0.5847
+--------------------------------------------------
+GT               : ('penonton', 'menunjukkan', 'antusias')
+BEST MATCH PRED  : ('penonton', 'super antusias', '(di) @jakartaconcert')
+SCORE            : 0.5652
+--------------------------------------------------
+GT               : ('@raisaofficial', 'menjadi', 'guest appearance')
+BEST MATCH PRED  : ('@raisaofficial', 'melakukan', 'surprise guest appearance (di) @jakartaconcert')
+SCORE            : 0.8737
+--------------------------------------------------
+GT               : ('guest appearance', 'membuat', 'malam makin epic')
+BEST MATCH PRED  : ('surprise guest appearance', 'membuat', 'malam makin epic (di) @jakartaconcert')
+SCORE            : 0.8523
+--------------------------------------------------
+GT               : ('aku', 'menantikan', 'tour selanjutnya')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman menonton konser @jakartaconcert di senayan yang menonjolkan sound system berkualitas, antusiasme penonton, serta penampilan tamu surprise dari @raisaofficial, serta harapan akan tour selanjutnya.')
+SCORE            : 0.5302
+--------------------------------------------------
+PRECISION : 0.6667
+RECALL    : 0.5455
+F1 SCORE  : 0.6000
+================================================================================
+
+================================================================================
+ID: 651
+GT               : ('unggahan', 'memilikitopik', 'pengalaman mencoba ramen di warung baru di jakarta dengan rasa yang autentik seperti di jepang')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman mencicipi ramen di warung baru @ramenjakarta, jakarta, yang dianggap lezat, pas pedas, dengan topping chashu lembut, serta rekomendasi bagi #foodie yang suka bereksperimen.')
+SCORE            : 0.9616
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis sangat puas dengan rasa ramen dan merekomendasikan untuk pecinta kuliner')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis menilai kuah ramen “legit banget”, pedas “pas”, topping chashu “lembut”, dan menyebutnya “worth it” untuk para #foodie, menunjukkan kepuasan dan antusiasme terhadap tempat tersebut.')
+SCORE            : 0.9554
+--------------------------------------------------
+GT               : ('aku', 'mencoba', 'ramen')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'ramen')
+SCORE            : 0.7239
+--------------------------------------------------
+GT               : ('ramen', 'di', 'warung baru @ramenjakarta')
+BEST MATCH PRED  : ('ramen', 'disajikan di', 'warung baru @ramenjakarta')
+SCORE            : 0.8577
+--------------------------------------------------
+GT               : ('kuah', 'memiliki rasa', 'legit')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 0.5610
+--------------------------------------------------
+GT               : ('ramen', 'memiliki tingkat', 'pedas yang pas')
+BEST MATCH PRED  : ('ramen', 'disajikan di', 'warung baru @ramenjakarta')
+SCORE            : 0.6554
+--------------------------------------------------
+GT               : ('ramen', 'memiliki', 'topping chashu lembut')
+BEST MATCH PRED  : ('spot ramen', 'bikin kangen', 'jepang')
+SCORE            : 0.6865
+--------------------------------------------------
+GT               : ('jakarta', 'memiliki', 'spot ramen')
+BEST MATCH PRED  : ('jakarta', 'memiliki', 'spot ramen')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('spot ramen', 'mengingatkan pada', 'jepang')
+BEST MATCH PRED  : ('spot ramen', 'bikin kangen', 'jepang')
+SCORE            : 0.9414
+--------------------------------------------------
+PRECISION : 0.5833
+RECALL    : 0.6000
+F1 SCORE  : 0.5915
+================================================================================
+
+================================================================================
+ID: 656
+GT               : ('unggahan', 'memilikitopik', 'pengalaman liburan di pantai kuta bali dengan kondisi pantai yang menyenangkan dan tidak terlalu ramai berkat rekomendasi spot tersembunyi')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman liburan di pantai kuta, bali dengan cuaca cerah, pasir halus, ombak cocok untuk belajar surfing, serta informasi spot tersembunyi yang tidak ramai dari @balitourism.')
+SCORE            : 0.9613
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis menikmati cuaca, kondisi pantai, dan suasana yang tidak ramai')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis menyampaikan kepuasan atas cuaca, kondisi pantai, dan spot tersembunyi yang tidak ramai, serta mengucapkan terima kasih kepada @balitourism.')
+SCORE            : 0.9447
+--------------------------------------------------
+GT               : ('aku', 'pulang dari', 'pantai kuta')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'pantai kuta')
+SCORE            : 0.7003
+--------------------------------------------------
+GT               : ('pantai kuta', 'di', 'bali')
+BEST MATCH PRED  : ('pantai kuta', 'bali', 'memiliki, pasir putih')
+SCORE            : 0.5937
+--------------------------------------------------
+GT               : ('cuaca', 'dalam kondisi', 'cerah')
+BEST MATCH PRED  : ('pasir putih', 'masih', 'halus')
+SCORE            : 0.5045
+--------------------------------------------------
+GT               : ('pasir putih', 'memiliki kondisi', 'halus')
+BEST MATCH PRED  : ('pasir putih', 'masih', 'halus')
+SCORE            : 0.8790
+--------------------------------------------------
+GT               : ('ombak', 'cocok untuk', 'surfing')
+BEST MATCH PRED  : ('ombak', 'pas untuk', 'belajar surfing')
+SCORE            : 0.8703
+--------------------------------------------------
+GT               : ('@balitourism', 'memberikan', 'info spot tersembunyi')
+BEST MATCH PRED  : ('@balitourism', 'memberi', 'info spot tersembunyi')
+SCORE            : 0.9907
+--------------------------------------------------
+GT               : ('info spot tersembunyi', 'membuat', 'tidak rame')
+BEST MATCH PRED  : ('spot tersembunyi', 'menjadi', 'tidak ramai')
+SCORE            : 0.7858
+--------------------------------------------------
+PRECISION : 0.8000
+RECALL    : 0.7000
+F1 SCORE  : 0.7467
+================================================================================
+
+================================================================================
+ID: 684
+GT               : ('unggahan', 'memilikitopik', 'pengalaman mengikuti workshop di accelerateid dengan insight tentang product-market fit serta suasana acara')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman mengikuti workshop tentang product‐market fit di @accelerateid, dengan mentor yang memberikan insight, ruang yang sempit namun vibe yang sangat inspiratif, serta ajakan untuk bergabung batch selanjutnya.')
+SCORE            : 0.9470
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'mentor memberikan insight yang bermanfaat dan suasana inspiratif')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'mentor memberikan insight yang bermanfaat dan vibe workshop sangat inspiratif.')
+SCORE            : 0.9771
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'ruang workshop sempit')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'ruang workshop terasa sempit.')
+SCORE            : 0.9810
+--------------------------------------------------
+GT               : ('aku', 'mengikuti', 'workshop')
+BEST MATCH PRED  : ('saya', 'ikut', 'workshop')
+SCORE            : 0.9567
+--------------------------------------------------
+GT               : ('workshop', 'di', '@accelerateid')
+BEST MATCH PRED  : ('workshop', 'diadakan di', '@accelerateid')
+SCORE            : 0.8910
+--------------------------------------------------
+GT               : ('workshop', 'pada', 'minggu lalu')
+BEST MATCH PRED  : ('workshop', 'diadakan di', '@accelerateid')
+SCORE            : 0.7030
+--------------------------------------------------
+GT               : ('mentor', 'memberikan', 'insight')
+BEST MATCH PRED  : ('mentor', 'memberi', 'insight tentang product‐market fit')
+SCORE            : 0.7898
+--------------------------------------------------
+GT               : ('insight', 'tentang', 'product-market fit')
+BEST MATCH PRED  : ('mentor', 'memberi', 'insight tentang product‐market fit')
+SCORE            : 0.6638
+--------------------------------------------------
+GT               : ('ruang', 'memiliki kondisi', 'sempit')
+BEST MATCH PRED  : ('ruang', 'bersifat', 'sempit')
+SCORE            : 0.9466
+--------------------------------------------------
+GT               : ('vibe', 'memiliki kondisi', 'inspiratif')
+BEST MATCH PRED  : ('vibe', 'bersifat', 'super inspiratif')
+SCORE            : 0.9118
+--------------------------------------------------
+PRECISION : 0.8333
+RECALL    : 0.8333
+F1 SCORE  : 0.8333
+================================================================================
+
+================================================================================
+ID: 706
+GT               : ('unggahan', 'memilikitopik', 'kenaikan tarif mrt jakarta dan pertanyaan mengenai kewajaran kenaikan tersebut')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'kenaikan tarif mrt jakarta dan pertanyaan tentang kewajaran kenaikan tersebut.')
+SCORE            : 0.9967
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'penulis terkejut dan keberatan dengan kenaikan tarif')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis merasa terkejut dan tidak menyangka harus membayar lebih per perjalanan akibat naiknya tarif mrt jakarta.')
+SCORE            : 0.8855
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'netral')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 0.8901
+--------------------------------------------------
+GT               : ('netral', 'memiliki alasan', 'penulis meminta pendapat orang lain tentang kewajaran kenaikan')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis merasa terkejut dan tidak menyangka harus membayar lebih per perjalanan akibat naiknya tarif mrt jakarta.')
+SCORE            : 0.6898
+--------------------------------------------------
+GT               : ('tarif mrt jakarta', 'mengalami', 'kenaikan')
+BEST MATCH PRED  : ('tarif mrt jakarta', 'naik', '(lagi)')
+SCORE            : 0.7945
+--------------------------------------------------
+GT               : ('penumpang', 'harus membayar', 'tarif ekstra mrt jakarta')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'tarif mrt jakarta')
+SCORE            : 0.7012
+--------------------------------------------------
+GT               : ('tarif ekstra mrt jakarta', 'berlaku untuk', 'tiap perjalanan')
+BEST MATCH PRED  : ('naiknya tarif mrt jakarta', 'menyebabkan', 'harus bayar ekstra tiap perjalanan')
+SCORE            : 0.7454
+--------------------------------------------------
+PRECISION : 0.6250
+RECALL    : 0.6250
+F1 SCORE  : 0.6250
+================================================================================
+
+================================================================================
+ID: 798
+GT               : ('unggahan', 'memilikitopik', 'informasi tentang perpanjangan jam operasional perpustakaan unpad yang memungkinkan mahasiswa belajar lebih lama')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'perpanjangan jam operasional perpustakaan unpad hingga pukul 22.00 mulai minggu depan.')
+SCORE            : 0.8845
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis senang dengan kebijakan baru dan berterima kasih kepada admin')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis senang karena perpustakaan akan buka lebih lama, sehingga dapat belajar lebih lama tanpa harus pulang malam; ia mengucapkan terima kasih kepada admin.')
+SCORE            : 0.8630
+--------------------------------------------------
+GT               : ('perpustakaan unpad', 'buka sampai', 'jam 22.00')
+BEST MATCH PRED  : ('perpustakaan unpad', 'akan buka sampai', 'jam 22.00')
+SCORE            : 0.9674
+--------------------------------------------------
+GT               : ('kebijakan baru', 'mulai pada', 'minggu depan')
+BEST MATCH PRED  : ('perpustakaan unpad', 'mulai buka pada', 'minggu depan')
+SCORE            : 0.6906
+--------------------------------------------------
+GT               : ('kebijakan baru', 'memungkinkan bisa', 'belajar lebih lama')
+BEST MATCH PRED  : ('jam 22.00', 'memungkinkan', 'belajar lebih lama (tanpa pulang malam)')
+SCORE            : 0.7142
+--------------------------------------------------
+PRECISION : 0.6250
+RECALL    : 0.6667
+F1 SCORE  : 0.6452
+================================================================================
+
+================================================================================
+ID: 863
+GT               : ('unggahan', 'memilikitopik', 'pembukaan rute baru brt surabaya ke gubeng disertai antusiasme penumpang namun masih ada masalah pada jam operasional dan ketepatan waktu')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'brt surabaya membuka rute baru ke gubeng, namun jam operasional belum optimal dan bus sering datang 15 menit telat; harapannya operator memperbaiki jadwal agar layanan lebih nyaman.')
+SCORE            : 0.9347
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penumpang antusias terhadap rute baru')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penumpang antusias terhadap rute baru brt surabaya.')
+SCORE            : 0.9909
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'jam operasional belum optimal dan bus sering terlambat')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'jam operasional belum optimal dan bus datang 15 menit telat, sehingga penulis mengharapkan perbaikan jadwal.')
+SCORE            : 0.9449
+--------------------------------------------------
+GT               : ('brt surabaya', 'membuka', 'rute baru')
+BEST MATCH PRED  : ('brt surabaya', 'membuka', 'rute baru ke gubeng')
+SCORE            : 0.9606
+--------------------------------------------------
+GT               : ('rute baru', 'ke', 'gubeng')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'brt surabaya')
+SCORE            : 0.6652
+--------------------------------------------------
+GT               : ('penumpang', 'menunjukkan', 'antusias')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 0.5722
+--------------------------------------------------
+GT               : ('jam operasional', 'belum', 'optimal')
+BEST MATCH PRED  : ('jam operasional', 'belum optimal', '(tidak ada objek tambahan)')
+SCORE            : 0.6170
+--------------------------------------------------
+GT               : ('bus', 'terlambat', '15 menit')
+BEST MATCH PRED  : ('bus', 'datang', '15 menit telat')
+SCORE            : 0.7278
+--------------------------------------------------
+GT               : ('operator', 'diharapkan memperbaiki', 'jadwal')
+BEST MATCH PRED  : ('operator', 'diharapkan memperbaiki', 'jadwal')
+SCORE            : 1.0000
+--------------------------------------------------
+PRECISION : 0.5833
+RECALL    : 0.6364
+F1 SCORE  : 0.6087
+================================================================================
+
+================================================================================
+ID: 897
+GT               : ('unggahan', 'memilikitopik', 'perbandingan popularitas dan kualitas drama korea seperti squid game dan all of us are dead serta peningkatan kualitas produksinya')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'perbandingan antara squid game yang sudah menjadi ikon dengan drama korea “all of us are dead” yang menegangkan, serta apresiasi terhadap kualitas produksi yang tinggi berkat dukungan @huluid.')
+SCORE            : 0.9470
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis mengapresiasi kualitas produksi dan efek menegangkan dari drama korea')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis mengungkapkan kegembiraan dan kepuasan terhadap drama “all of us are dead” serta memuji peningkatan kualitas produksi yang dibantu oleh @huluid.')
+SCORE            : 0.8093
+--------------------------------------------------
+GT               : ('squid game', 'menjadi', 'ikon')
+BEST MATCH PRED  : ('squid game', 'menjadi', 'ikon')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('all of us are dead', 'termasuk dalam', 'drama korea')
+BEST MATCH PRED  : ('all of us are dead', 'merupakan', 'drama korea')
+SCORE            : 0.9425
+--------------------------------------------------
+GT               : ('all of us are dead', 'membuat', 'penonton deg-degan')
+BEST MATCH PRED  : ('all of us are dead', 'membuat', 'penonton deg‐degan')
+SCORE            : 0.9920
+--------------------------------------------------
+GT               : ('kualitas produksi', 'menjadi', 'semakin tinggi')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'squid game')
+SCORE            : 0.4940
+--------------------------------------------------
+PRECISION : 0.8750
+RECALL    : 0.8571
+F1 SCORE  : 0.8660
+================================================================================
+
+================================================================================
+ID: 955
+GT               : ('unggahan', 'memilikitopik', 'pengalaman keterlambatan pengiriman gofood akibat driver tersesat namun pelanggan tetap puas karena makanan masih panas')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'order gofood mengalami keterlambatan karena driver tersesat ke kantor pos, namun makanan tetap panas sehingga pelanggan tetap senyum.')
+SCORE            : 0.9695
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'keterlambatan pengiriman karena driver nyasar')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'driver nyasar dan terlambat 30 menit.')
+SCORE            : 0.8961
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'makanan masih panas dan pelanggan tetap senyum')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'makanan masih panas, pelanggan masih senyum.')
+SCORE            : 0.9968
+--------------------------------------------------
+GT               : ('aku', 'mendapatkan', 'order gofood')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'gofood')
+SCORE            : 0.7294
+--------------------------------------------------
+GT               : ('driver', 'nyasar ke', 'kantor pos')
+BEST MATCH PRED  : ('driver', 'nyasar ke', 'kantor pos')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('driver', 'terlambat', '30 menit')
+BEST MATCH PRED  : ('driver', 'terlambat selama', '30 menit')
+SCORE            : 0.9870
+--------------------------------------------------
+GT               : ('makanan', 'dalam kondisi', 'panas')
+BEST MATCH PRED  : ('makanan panas', 'menyebabkan', 'pelanggan senyum')
+SCORE            : 0.5708
+--------------------------------------------------
+GT               : ('pelanggan', 'tetap', 'senyum')
+BEST MATCH PRED  : ('makanan panas', 'menyebabkan', 'pelanggan senyum')
+SCORE            : 0.5498
+--------------------------------------------------
+PRECISION : 0.7273
+RECALL    : 0.7000
+F1 SCORE  : 0.7134
+================================================================================
+
+================================================================================
+ID: 984
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menghadiri konser stray kids di gelora bung karno dengan suasana meriah dan momen berkesan saat menyanyikan back door bersama penonton')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman menonton konser stray kids di gelora bung karno, dengan sorotan khusus pada penampilan lagu “back door” bersama penonton.')
+SCORE            : 0.9844
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis sangat menikmati konser dan menilai pengalaman tersebut sangat berkesan serta worth it')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis sangat menikmati konser, menyebut vibe “gila”, penampilan “perfect”, dan menyatakan konser tersebut “worth it”.')
+SCORE            : 0.9734
+--------------------------------------------------
+GT               : ('aku', 'menghadiri', 'konser')
+BEST MATCH PRED  : ('gue', 'menghadiri', 'konser stray kids')
+SCORE            : 0.8039
+--------------------------------------------------
+GT               : ('konser', 'menampilkan', '@straykidsofficial')
+BEST MATCH PRED  : ('konser', 'dilaksanakan di', 'gelora bung karno')
+SCORE            : 0.7772
+--------------------------------------------------
+GT               : ('konser', 'di', 'gelora bung karno')
+BEST MATCH PRED  : ('konser', 'dilaksanakan di', 'gelora bung karno')
+SCORE            : 0.8918
+--------------------------------------------------
+GT               : ('konser', 'memiliki', 'vibe')
+BEST MATCH PRED  : ('konser', 'dilaksanakan di', 'gelora bung karno')
+SCORE            : 0.8021
+--------------------------------------------------
+GT               : ('konser', 'memiliki', 'stage lighting')
+BEST MATCH PRED  : ('konser', 'dilaksanakan di', 'gelora bung karno')
+SCORE            : 0.7183
+--------------------------------------------------
+GT               : ('konser', 'memiliki', 'fan chant')
+BEST MATCH PRED  : ('konser', 'dilaksanakan di', 'gelora bung karno')
+SCORE            : 0.7419
+--------------------------------------------------
+GT               : ('@straykidsofficial', 'menyanyikan', 'back door')
+BEST MATCH PRED  : ('stray kids', 'menyanyikan', '“back door” bersama penonton')
+SCORE            : 0.6780
+--------------------------------------------------
+GT               : ('back door', 'dinyanyikan bersama', 'penonton')
+BEST MATCH PRED  : ('stray kids', 'menyanyikan', '“back door” bersama penonton')
+SCORE            : 0.5562
+--------------------------------------------------
+PRECISION : 0.5455
+RECALL    : 0.6364
+F1 SCORE  : 0.5874
+================================================================================
+
+================================================================================
+ID: 995
+GT               : ('unggahan', 'memilikitopik', 'eksperimen membuat playlist bertema travel asia di spotify yang membangkitkan suasana liburan ke berbagai negara asia')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pembuatan playlist bertema “travel asia” di spotify yang berisi lagu tradisional thailand, vietnam, malaysia, serta hits k‐pop terbaru, serta ajakan kepada orang lain untuk bergabung dan membayangkan liburan ke bangkok atau seoul.')
+SCORE            : 0.9508
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis menikmati playlist dan merasa terinspirasi suasana liburan')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis antusias dengan playlist yang dibuat, merasa terinspirasi untuk liburan, dan mengundang orang lain dengan semangat.')
+SCORE            : 0.9487
+--------------------------------------------------
+GT               : ('aku', 'membuat', "playlist 'travel asia'")
+BEST MATCH PRED  : ('gue', 'membuat', 'playlist ‘travel asia’')
+SCORE            : 0.9670
+--------------------------------------------------
+GT               : ("playlist 'travel asia'", 'di', 'spotify')
+BEST MATCH PRED  : ('playlist ‘travel asia’', 'berada di', 'spotify')
+SCORE            : 0.8744
+--------------------------------------------------
+GT               : ("playlist 'travel asia'", 'berisi', 'lagu tradisional thailand')
+BEST MATCH PRED  : ('playlist ‘travel asia’', 'berisi', 'lagu tradisional thailand')
+SCORE            : 0.9994
+--------------------------------------------------
+GT               : ("playlist 'travel asia'", 'berisi', 'lagu tradisional vietnam')
+BEST MATCH PRED  : ('playlist ‘travel asia’', 'berisi', 'lagu tradisional vietnam')
+SCORE            : 0.9994
+--------------------------------------------------
+GT               : ("playlist 'travel asia'", 'berisi', 'lagu tradisional malaysia')
+BEST MATCH PRED  : ('playlist ‘travel asia’', 'berisi', 'lagu tradisional malaysia')
+SCORE            : 0.9994
+--------------------------------------------------
+GT               : ("playlist 'travel asia'", 'berisi', 'hits k-pop terbaru')
+BEST MATCH PRED  : ('playlist ‘travel asia’', 'berisi', 'hits k‐pop terbaru')
+SCORE            : 0.9981
+--------------------------------------------------
+GT               : ('lagu', 'membuat jadi terbayang', 'liburan di bangkok')
+BEST MATCH PRED  : ('gue', 'membuat', 'playlist ‘travel asia’')
+SCORE            : 0.6426
+--------------------------------------------------
+GT               : ('lagu', 'membuat jadi terbayang', 'liburan di seoul')
+BEST MATCH PRED  : ('mendengar playlist ‘travel asia’', 'membangkitkan bayangan liburan ke', 'seoul')
+SCORE            : 0.6133
+--------------------------------------------------
+PRECISION : 0.6923
+RECALL    : 0.8182
+F1 SCORE  : 0.7500
+================================================================================
+
+================================================================================
+ID: 996
+GT               : ('unggahan', 'memilikitopik', 'pengalaman menonton debat pilpres 2024 dan opini tentang performa kandidat serta pengaturan waktu oleh kpu')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'pengalaman menonton debat pilpres 2024 via zoom bersama teman, kritik terhadap cara kandidat a membahas ekonomi yang dianggap ngelantur, serta harapan agar @kpu mengatur waktu debat lebih adil sehingga semua kandidat mendapat panggung.')
+SCORE            : 0.9529
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis merasa debat seru')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis merasa seru menonton debat #pilpres2024 bersama teman.')
+SCORE            : 0.9315
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'penulis menilai kandidat a berbicara ngelantur')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis menilai pembicaraan kandidat a tentang ekonomi ngelantur.')
+SCORE            : 0.8969
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'negatif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'negatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('negatif', 'memiliki alasan', 'penulis mengkritik pengaturan waktu oleh kpu')
+BEST MATCH PRED  : ('negatif', 'memiliki alasan', 'penulis mengkritik @kpu karena belum mengatur waktu debat secara adil untuk semua kandidat.')
+SCORE            : 0.8790
+--------------------------------------------------
+GT               : ('aku', 'menonton', 'debat')
+BEST MATCH PRED  : ('penulis', 'menonton', 'debat #pilpres2024')
+SCORE            : 0.7059
+--------------------------------------------------
+GT               : ('debat', 'terkait dengan', '#pilpres2024')
+BEST MATCH PRED  : ('penulis', 'menonton', 'debat #pilpres2024')
+SCORE            : 0.6491
+--------------------------------------------------
+GT               : ('aku', 'menggunakan', 'zoom')
+BEST MATCH PRED  : ('debat #pilpres2024', 'menggunakan', 'zoom')
+SCORE            : 0.7871
+--------------------------------------------------
+GT               : ('aku', 'menonton bersama', 'teman')
+BEST MATCH PRED  : ('penulis', 'menonton bersama', 'teman')
+SCORE            : 0.8053
+--------------------------------------------------
+GT               : ('kandidat a', 'membahas', 'ekonomi')
+BEST MATCH PRED  : ('kandidat a', 'membicarakan', 'ekonomi')
+SCORE            : 0.9911
+--------------------------------------------------
+GT               : ('kandidat a', 'berbicara', 'ngelantur')
+BEST MATCH PRED  : ('kandidat a', 'membicarakan', 'ekonomi')
+SCORE            : 0.7393
+--------------------------------------------------
+GT               : ('@kpu', 'harus mengatur', 'waktu')
+BEST MATCH PRED  : ('@kpu', 'harus mengatur', 'waktu (lebih adil)')
+SCORE            : 0.9522
+--------------------------------------------------
+GT               : ('waktu', 'dengan', 'lebih adil')
+BEST MATCH PRED  : ('waktu (lebih adil)', 'memberi', 'panggung (untuk semua)')
+SCORE            : 0.5829
+--------------------------------------------------
+GT               : ('waktu', 'mempengaruhi', 'panggung')
+BEST MATCH PRED  : ('waktu (lebih adil)', 'memberi', 'panggung (untuk semua)')
+SCORE            : 0.7323
+--------------------------------------------------
+PRECISION : 0.7500
+RECALL    : 0.6875
+F1 SCORE  : 0.7174
+================================================================================
+
+================================================================================
+ID: 1002
+GT               : ('unggahan', 'memilikitopik', 'informasi tentang program kur 2024 dengan bunga rendah untuk umkm serta harapan agar teman penulis mendapatkan pendanaan untuk usaha kafe')
+BEST MATCH PRED  : ('unggahan', 'memilikitopik', 'program kur 2024 dengan bunga 3 % untuk umkm sebagai peluang bagi teman yang sedang membangun kafe di surabaya, serta harapan agar dana cepat cair agar usahanya tidak kehabisan modal.')
+SCORE            : 0.9401
+--------------------------------------------------
+GT               : ('unggahan', 'memilikisentimen', 'positif')
+BEST MATCH PRED  : ('unggahan', 'memilikisentimen', 'positif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('positif', 'memiliki alasan', 'penulis melihat program sebagai peluang emas bagi umkm dan harapan dana cepat cair untuk mendukung usaha temannya')
+BEST MATCH PRED  : ('positif', 'memiliki alasan', 'penulis menyambut baik program kur 2024, menganggapnya kesempatan emas bagi temannya, dan berharap dana dapat segera cair.')
+SCORE            : 0.9113
+--------------------------------------------------
+GT               : ('aku', 'melihat', 'program kur 2024')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'program kur 2024')
+SCORE            : 0.7500
+--------------------------------------------------
+GT               : ('program kur 2024', 'dari', '@kemenkeu')
+BEST MATCH PRED  : ('program kur 2024', 'berasal dari', '@kemenkeu')
+SCORE            : 0.9685
+--------------------------------------------------
+GT               : ('program kur 2024', 'memiliki', 'bunga 3%')
+BEST MATCH PRED  : ('program kur 2024', 'memiliki', 'bunga 3 %')
+SCORE            : 0.9830
+--------------------------------------------------
+GT               : ('program kur 2024', 'ditujukan untuk', 'umkm')
+BEST MATCH PRED  : ('bunga 3 %', 'berlaku untuk', 'umkm')
+SCORE            : 0.7548
+--------------------------------------------------
+GT               : ('teman gue', 'membangun', 'kafe')
+BEST MATCH PRED  : ('temen gue', 'membangun', 'kafe di surabaya')
+SCORE            : 0.9037
+--------------------------------------------------
+GT               : ('kafe', 'berlokasi di', 'surabaya')
+BEST MATCH PRED  : ('unggahan', 'mengenai', 'program kur 2024')
+SCORE            : 0.5094
+--------------------------------------------------
+GT               : ('dana', 'digunakan sebagai', 'modal')
+BEST MATCH PRED  : ('dana', 'untuk', 'usaha temen gue')
+SCORE            : 0.7210
+--------------------------------------------------
+GT               : ('dana', 'diharapkan cepat cair untuk', 'teman gue')
+BEST MATCH PRED  : ('dana', 'untuk', 'usaha temen gue')
+SCORE            : 0.8272
+--------------------------------------------------
+PRECISION : 0.7500
+RECALL    : 0.7273
+F1 SCORE  : 0.7385
+================================================================================
+
+
+SUMMARY
+================================================================================
+triple_precision: 0.6724
+triple_recall: 0.6793
+triple_f1: 0.6727
+redundancy: 0.0498
+node_precision: 0.7469
+node_recall: 0.7936
+node_f1: 0.7642
+edge_precision: 0.8278
+edge_recall: 0.8835
+edge_f1: 0.8505

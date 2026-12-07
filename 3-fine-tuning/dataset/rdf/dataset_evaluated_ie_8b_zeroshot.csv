@@ -1,0 +1,3584 @@
+Text ID,Base_ZeroShot,FineTuned_ZeroShot
+1,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Terjadinya_Kecelakaan_Bus_Po_Handoyo_Di_Tol_Cipali .
+:Who :merujuk_pada :Kabid_Humas_Polda_Jabar_Kombes_Pol_Ibrahim_Tompo, :Kapolres_Purwakarta_Akbp_Edward_Zulkarnain, :Korban, :Sopir_Bus .
+:When :merujuk_pada :Jumat_152, :Sekitar_Pukul_1540_Wib .
+:Where :merujuk_pada :Di_Interchange_Km_72, :Tol_Cipali .
+:Why :merujuk_pada :Diduga_Karena_Sopir_Bus_Kurang_Antisipasi_Saat_Melewati_Jalan_Menikung .
+:How :merujuk_pada :Kendaraan_Oleng_Tidak_Terkendali_Dan_Menabrak_Pembatas_Jalan .
+:Sentimen_Positif :sentimen :Korban .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Sopir_Bus :diamankan :Kapolres_Purwakarta_Akbp_Edward_Zulkarnain .
+:Kapolres_Purwakarta_Akbp_Edward_Zulkarnain :berkomentar :Korbankorban_Lainnyasopir_Bus .
+:Kabid_Humas_Polda_Jabar_Kombes_Pol_Ibrahim_Tompo :memberikanInfo :Kecelakaanbuspembatas_Jalan .
+:Bus_Po_Handoyo :tabrakkmelingkar :Pembatas_Jalan .
+:Bus_Po_Handoyo :membawa :Penumpang .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Informasi tentang korban dan penyebab kecelakaan disampaikan dengan netral dan informatif."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Laporan kecelakaan ditulis dengan fakta-fakta objektif."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian 1: Bus PO Handoyo melintas di jalan menikung."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian 2: Bus oleng tidak terkendali dan menabrak pembatas jalan."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian 3: Kendaraan terbalik miring roda kiri di atas di badan jalan menghadap arah Selatan."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif .
+:Sentimen_Negatif :sentimen :Korban_Meninggal_Dunia .
+:Kapolres_Purwakarta_Akbp_Edward_Zulkarnain :menyampaikan :12_Meninggal_Dunia_Tujuh_Luka_Kepada_Cnnindonesiacom_Jumat_152 .
+:Sopir_Bus :diamankan :Polres .
+:Kabid_Humas_Polda_Jababarat_Kombes_Pol_Ibrahim_Tompo :menjelaskanBahwa :Kecelakaan_Terjadi_Pada_Jumat_Sekitar_1540_Wib .
+:Bus_Po_Handoyo :memilikiNomorPolisi :Aa_7626_Oa .
+:Bus_Po_Handoyo :berasalDari :Cirebon .
+:Bus_Po_Handoyo :menuju :Jakarta .
+:Bus_Po_Handoyo :melewati :Interchange_Km_72 .
+:Bus_Po_Handoyo :menabrak :Pembatas_Jalan .
+:Kendaraan :berguling :Karena_Pengemudi_Kurangantisipasi_Kondisi_Jalan_Menikung_Ke_Kiri .
+:Kendaraan :terbalikMiringRodaKiri :Di_Atas_Badan_Jalan_Menghadap_Selatan .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Terdapat 12 korban meninggal dunia dan 7 orang luka‑luka serta keruntuhan total bus sebagai hasil kecelakaan."""""" .
+"
+2,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Sentimen_Positif :sentimen :Virus_Cacar_Monyet .
+:Kutipan_1 :pernyataan :Pj_Gubernur_Dki_Jakarta_Heru_Budi_Hartono .
+:Kutipan_2 :pernyataan :Ngabila_Salama .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Pemerintah_Provinsi_Pemrov_Dki_Jakarta :melakukanPelacakantracing :Kelompok_Berisiko_Tinggi_Tertularmenularkan_Virus_Cacar_Monyet .
+:Dinas_Kesehatan_Dki_Jakarta :melakukanTracing :Kelompok-kelompok_Tertentu .
+:Dinas_Kesehatan_Dki_Jakarta :melaporkan :Adanya_Kasus_Cacar_Monket .
+:Pj_Gubernur_Dki_Jakarta_Heru_Budi_Hartono :menyampaikanInformasi :Tentang_Pelacakantracing .
+:Kasus_Positif_Aktif :menjalaniIsolasi :Di_Rumah_Sakit .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Pelacakan/tracing dilakukan untuk mencegah penyebaran virus cacar monyet, serta penyediaan vaksin dan pengawatan bagi mereka yang terinfeksi."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""""Dinas Kesehatan DKI Jakarta melakukan tracing ketat terhadap kelompok-kelompok tertentu."""""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""""Semua bergejala ringan, semua tertular dari kontak seksual, semua laki-laki usia 25-50 tahun."""""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Bulan Agustus 2022: Kasus cacar monyet pertama kali ditemukan"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Saat ini: Ada 25 kasus positif aktif cacar monyet di Jakarta"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Pelacakan_Ketat_Terhadap_Kelompok_Berisiko_Tinggi_Tertular_Atau_Menularkan_Virus_Cacar_Monyet_Di_Jakarta .
+:Who :merujuk_pada :Dan_Imunisasi_Dinas_Kesehatan_Dki_Jakarta_Ngabila_Salama, :Dinas_Kesehatan_Dki_Jakarta, :Epidemiologi, :Kepala_Seksi_Surveilans, :Pemerintah_Provinsi_Dki_Jakarta, :Pj_Gubernur_Dki_Jakarta_Heru_Budi_Hartono .
+:When :merujuk_pada :Kamis_211, :Sejak_Agustus_2022 .
+:Where :merujuk_pada :Jakarta .
+:Why :merujuk_pada :Meningkatnya_Jumlah_Kasus_Cacar_Monyet_25_Dengan_24_Kasus_Positif_Aktif .
+:How :merujuk_pada :Dan_Melakukan_Isolasi_Bagi_Pasien_Positif_Aktif, :Melakukan_Tracing, :Memberikan_Vaksin .
+:Sentimen_Negatif :sentimen :Satu_Kasus_Sembuh .
+:Sentimen_Positif :sentimen :Vaksin .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Pemerintah_Provinsi_Dki_Jakarta :melakukan :Tracing_Ketat_Terhadap_Kelompokkelompok_Berisiko_Tinggi_Tertular_Atau_Menularkan_Virus_Cacar_Monyet .
+:Dinas_Kesehatan_Dki_Jakarta :melaporkan :Total_25_Kasus_Cacar_Monyet_Di_Jakarta_Sejak_Agustus_2022 .
+:24_Pasien_Positif_Aktif :menjalani :Isolasi_Di_Rumah_Sakit .
+:Seorang_Pasien :dinyatakan :Sembuh .
+:Kasus_Positif_Aktif :memiliki :Gejala_Ringan .
+:Kasus_Positif_Aktif :tertular :Dari_Kontak_Seksual .
+:Kasus_Positif_Aktif :termasuk :Lakilaki_Usia_2550_Tahun .
+:Pj_Gubernur_Dki_Jakarta_Heru_Budi_Hartono :menyampaikan :Bahwa_Pemerintah_Memberikan_Vaksin_Kepada_Individu_Yang_Teridentifikasi_Sebagai_Risiko .
+:Rumah_Sakit :tempat :Isolasi_Pasien_Positif_Aktif_24_Orang .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Penyebaran cacar monyet di Jakarta meningkat menjadi 25 kasus, dengan 24 kasus positif aktif dan satu kasus sembuh; hal ini menimbulkan keprihatinan atas potensi wabah."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Pemerintah DKI Jakarta melakukan tracing ketat serta memberikan vaksin untuk mencegah penyebaran lebih lanjut."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Dinas Kesehatan DKI Jakarta melakukan tracing ketat terhadap kelompok‑kelompok tertentu,” – Pj Gubernur DKI Jakarta Heru Budi Hartono."""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""“Total kasus cacar monyet di Jakarta sejak Agustus 2022 mencapai 25, dengan 24 kasus positif aktif.” – Kepala Seksi Surveilans, Epidemiologi, dan Imunisasi Dinas Kesehatan DKI Jakarta Ngabila Salama."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""August 2022: Kasus cacar monyet pertama kali terdeteksi di Jakarta."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kamis (2/11): Pemerintah DKI Jakarta melakukan pelacakan ketat terhadap kelompok‑kelompok berisiko tinggi."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Saat ini: Total 25 kasus, 24 kasus positif aktif, dan satu kasus sembuh."""""" .
+"
+3,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Erupsi_Gunung_Anak_Krakatau .
+:Who :merujuk_pada :Pvmbg .
+:When :merujuk_pada :Dan_Pukul_2054_Wib, :Minggu_2611, :Pukul_1228_Wib, :Pukul_1948_Wib .
+:Where :merujuk_pada :Di_Dekat_Gunung_Anak_Krakatau, :Kabupaten_Lampung_Selatan, :Provinsi_Lampung .
+:Why :merujuk_pada :Belum_Diketahui .
+:How :merujuk_pada :Melalui_Observasi_Dan_Pengumpulan_Data_Oleh_Pvmbg .
+:Sentimen_Positif :sentimen :Gunung_Anak_Krakatau .
+:Sentimen_Netral :sentimen :Gunung_Anak_Krakatau .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Gunung_Anak_Krakatau :mengalamiErupsi :Minggu_2611 .
+:Gunung_Anak_Krakatau :memilikiTinggiKolomAbu :400_Meter_Di_Atas_Puncak, :450_Meter_Di_Atas_Puncak .
+:Gunung_Anak_Krakatau :mengalamiErupsiLagi :Pukul_1948_Wib, :Pukul_2054_Wib .
+:Gunung_Anak_Krakatau :memilikiTinggiKolomLetusan :800_M_Di_Atas_Puncak .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Informasi tentang aktivitas vulkanik Gunung Anak Krakatau disampaikan dengan detail dan transparan oleh PVMBG."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Kondisi cuaca di sekitaran Gunung Anak Krakatau ditulis sebagai ""cuaca mendung hingga hujan""."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi pertama terjadi pada pukul 12.28 WIB"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi kedua tercatat terjadi pada pukul 19.48 WIB"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi ketiga tercatat terjadi pada pukul 20.54 WIB"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Netral .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4, :Kronologi_5 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Erupsi_Gunung_Anak_Krakatau_Tiga_Kali_Pada_Tanggal_26_November_2026 .
+:Who :merujuk_pada :Masyarakat, :Pendaki, :Pengunjung, :Pvmbg_Pusat_Vulkanologi_Dan_Mitigasi_Bencana_Geologi, :Wisatawan .
+:When :merujuk_pada :Erupsi_Pertama_Pukul_1228_Wib_Erupsi_Kedua_Pukul_1948_Wib_Erupsi_Ketiga_Pukul_2054_Wib .
+:Where :merujuk_pada :Gunung_Anak_Krakatau, :Kabupaten_Lampung_Selatan, :Perairan_Selat_Sunda, :Provinsi_Lampung .
+:Why :merujuk_pada :Aktivitas_Magmatisme_Alami_Gunung_Berapi .
+:How :merujuk_pada :Amplitudo_Maksimum_70_Mm, :Dan_Durasi_34_Detik_Status_Gunung_Naik_Menjadi_Level_Iiisiaga_Pvmbg_Memberi_Peringatan_Evakuasi_Radius_5_Km_Dari_Kawah_Aktif, :Erupsi_Disertai_Kolom_Abu_Tinggi .
+:Sentimen_Negatif :sentimen :Gunung_Anak_Krakatau .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :dilanjutkanDengan :Kronologi_4 .
+:Kronologi_4 :berakhirDengan :Kronologi_5 .
+:Gunung_Anak_Krakatau :beradaDi :Kabupaten_Lampung_Selatan, :Perairan_Selat_Sunda, :Provinsi_Lampung .
+:Gunung_Anak_Krakatau :statusnyaMenjadi :Level_Iiisiaga .
+:Gunung_Anak_Krakatau :bagianDari :Perairan_Selat_Sunda .
+:Erupsi_Pertama :terjadiPada :Pukul_1228_Wib .
+:Erupsi_Pertama :memiliki :Tinggi_Kolom_Abu_450_Meter_Di_Atas_Puncak .
+:Erupsi_Kedua :tercatatTerjadiPada :Pukul_1948_Wib .
+:Erupsi_Kedua :memiliki :Tinggi_Kolom_Abu_400_Meter_Di_Atas_Puncak .
+:Erupsi_Ketiga :tercatatTerjadiPada :Pukul_2054_Wib .
+:Erupsi_Ketiga :memiliki :Tinggi_Kolom_Abu_800_M_Di_Atas_Puncak_957_M_Di_Atas_Permukaan_Laut_Intensitas_Abu_Kelabu_Sedang_Hingga_Tebat_Ke_Arah_Barat_Laut .
+:Erupsi_Ketiga :ditandaiDengan :Amplitudo_Maksimum_70_Mm_Dan_Durasi_34_Detik .
+:Kawah_Utama :mengeluarkan :Asap_Kawah_Utama_Berwarna_Putih_Dan_Kelabu .
+:Kawah_Utama :bagianDari :Gunung_Anak_Krakatau .
+:Angin :bertiupKe :Barat_Laut .
+:Pvmbg :memberiPeringatanKepada :Masyarakat_Pengunjung_Wisatawan_Pendaki_Untuk_Menjauhkan_Diri_Dari_Zona_Bahaya_Radius_5_Km_Dari_Kawah_Aktif .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Kondisi erupsi Gunung Anak Krakatau menyebabkan potensi bahaya bagi masyarakat, pengunjung, wisatawan, dan pendaki serta menimbulkan risiko kerusakan lingkungan."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Penyampaian data teknis tentang tinggi kolom abu, amplitudo, durasi, dan kondisi cuaca oleh PVMBG merupakan laporan faktual."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Tinggi kolom letusan teramati 800 m di atas puncak (957 m di atas permukaan laut). Kolom abu teramati berwarna kelabu dengan intensitas sedang hingga tebal ke arah barat laut,” — PVMBG (laman resmi)"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi pertama (pukul 12.28 WIB)"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi kedua (pukul 19.48 WIB)"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Erupsi ketiga (pukul 20.54 WIB)"""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""PVMBG meningkatkan status Gunung Anak Krakatau menjadi Level III/Siaga"""""" .
+
+:Kronologi_5 rdf:type :Chronology ;
+    rdfs:label """"""PVMBG memberi peringatan evakuasi radius 5 km dari kawah aktif"""""" .
+"
+4,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Pembangunan_Di_Papua .
+:Who :merujuk_pada :Joko_Widodo, :Yosohua_Amsal_Maniani_Kena .
+:When :merujuk_pada :Rabu_2211 .
+:Where :merujuk_pada :Ballroom_Padaido_Swiss-belhotel .
+:Why :merujuk_pada :Untuk_Mencari_Solusi_Atas_Masalah_Pembangunan_Di_Papua .
+:How :merujuk_pada :Melalui_Diskusi_Dan_Saran-saran_Dari_Joko_Widodo .
+:Sentimen_Positif :sentimen :Yosohua_Amsal_Maniani_Kena .
+:Kutipan_1 :pernyataan :Sama_Bangun_Papua .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Yosohua_Amsal_Maniani_Kena :bertanya :Joko_Widodo_Tentang_Cara_Membangun_Papua .
+:Joko_Widodo :memberikanSaran :Yosohua_Amsal_Maniani_Kena .
+:Joko_Widodo :memuji :Pertanyaan_Yosohua_Amsal_Maniani_Kena .
+:Joko_Widodo :memberikanHadiah :Yosohua_Amsal_Maniani_Kena .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Joko Widodo menghargai dan menerima pertanyaan Yosohua Amsal Maniani Kena dengan baik."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""""Dimulai dari mana? Dimulai dari belajar, kalau anak-anak belajar semuanya. Belajar-anak-anak tugasnya belajar, dimulai dari situ. Anak-anak belajar, nanti pintar semuanya bersama"""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""Joko Widodo"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Kunjungan Joko Widodo ke Papua"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Diskusi Joko Widodo dengan perwakilan siswa SD dan SMP Kabupaten Biak Numfor"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Pertanyaan Yosohua Amsal Maniani Kena kepada Joko Widodo"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Sentimen_Positif :sentimen :Pendidikan .
+:Jokowi :mengundang :Yosohua_Amsal_Maniani_Kena .
+:Jokowi :memberi :Sepeda_Kepada_Yosohua_Amsal_Maniani_Kena .
+:Jokowi :menanyakan :Yosohua_Tentang_Cara_Memulai_Pembangunan_Papua .
+:Jokowi :menyiapkan :Bantuan_Pangan_Bagi_Warga_Papua .
+:Jokowi :meninjau :Proses_Pendidikan_Di_Papua .
+:Jokowi :mengecek :Stok_Beras_Di_Gudang_Bulog .
+:Jokowi :bermain :Sepakbola_Bersama_Anakanak_Di_Biak .
+:Yosohua :menjawab :Memulai_Dari_Belajar .
+:Kunjungan_Jokowi :dipimpinOleh :Bupati_Biak_Numfor_Herry_Ario_Naap, :Menteri_Investasibkpm_Bahlil_Lahadalia, :Menteri_Sekretaris_Pratikno, :Pj_Sekda_Provinsi_Papua_Derek_Hegemur, :Staf_Khusus_Presiden_Billy_Mambrasar .
+:Kunjungan_Jokawi :dipimpinOleh :Menteri_Dalam_Negeri_Tito_Karnavian .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Jokowi merasa terkesan dengan pertanyaan Yosohua dan memberinya sepeda serta menyoroti pentingnya pendidikan sebagai awal pembangunan Papua."""""" .
+"
+5,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2 .
+:Teks_Berita :memilikikronologi :Kronologi_1 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Meninggal_Dunia_Akibat_Gigitan_Anjing .
+:Who :merujuk_pada :Anak_Dan_Balita, :Dewasa .
+:When :merujuk_pada :Sepanjang_Bulan_Januari-november_2023 .
+:Where :merujuk_pada :Nusa_Tenggara_Timur_Ntt, :Pulau_Flores, :Pulau_Timor .
+:Why :merujuk_pada :Karena_Sangat_Dekat_Dan_Rentan_Dengan_Anjing .
+:How :merujuk_pada :Melalui_Gigitan_Anjing .
+:Sentimen_Positif :sentimen :Korban .
+:Sentimen_Netral :sentimen :Korban .
+:Kutipan_1 :pernyataan :Ruth_Laiskodat .
+:Kutipan_2 :pernyataan :Ruth_Laiskodat .
+:Anak_Dan_Balita :menjadiKorban :Gigitan_Anjing .
+:Anak_Dan_Balita :memilikiUsiaTertentu :0-4_Tahun_5-9_Tahun_10-14_Tahun_15-19_Tahun .
+:Dewasa :memilikiUsiaTertentu :24_Tahun_Hingga_64_Tahun .
+:Kepala_Dinas_Kesehatan_Kependudukan_Dan_Pencatatan_Sipil_Provinsi_Nusa_Tenggara_Timur_Ruth_Laiskodat :memberikanInformasi :Tentang_Korban-korban .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Informasi tentang korban-korban dan upaya penyampaian informasi oleh kepala dinas kesehatan."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Data statistik tentang korban-korban dan distribusi usia mereka."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""""17 korban tersebut, tiga orang adalah balita berusia antara tiga tahun hingga empat tahun."""""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""""Jadi yang paling banyak itu anak-anak umur 5 sampai 9 tahun,"""""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """""""""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif .
+:29_Orang :meninggalDunia :Akibat_Gigitan_Anjing_Yang_Terinfeksi_Rabies .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Angka kematian 29 orang akibat gigitan anjing yang terinfeksi rabies di Nusa Tenggara Timur mengindikasikan situasi kesehatan masyarakat yang buruk serta perlunya intervensi cepat."""""" .
+"
+6,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Terjadinya_Kecelakaan_Pesawat .
+:Who :merujuk_pada :Tetapi_Beberapa_Orang_Telah_Melapor, :Tidak_Diketahui_Jumlah_Awak .
+:When :merujuk_pada :16_November, :Belum_Diketahui_Tanggal_Pasti, :Tapi_Kejadian_Terjadi_Di_Hari_Yang_Sama_Kamis .
+:Where :merujuk_pada :Jawa_Timur, :Wilayah_Pasuruan .
+:Why :merujuk_pada :Penyebab_Kecelakaan_Belum_Diketahui .
+:How :merujuk_pada :Belum_Diketahui_Cara_Kecelakaan_Terjadi .
+:Kutipan_1 :pernyataan :Marsekal_Fadjar_Prasetyo .
+:Kutipan_2 :pernyataan :Irsya_Priyongko .
+:Kutipan_3 :pernyataan :Hendra .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Ksau :memiliki :Pesawat_Milik_Tni_Au .
+:Ksau :melibatkan :Kapten_Dam_Vbrawijaya_Kolonel_Inf_Rendra_Dwi_Ardhani .
+:Irsya_Priyongko :memberikanInformasi :Polsek .
+:Polsek :menerimaInformasi :Irsya_Priyongko .
+:Bb_Tnbts :memiliki :Petugas .
+:Petugas :memberikanInformasi :Bb_Tnbts .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Informasi tentang kecelakaan pesawat masih dalam proses investigasi."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""""Betul. Ada dua (pesawat jatuh)"""""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""""Anggota Polsek infonya baru ditemukan satu pesawat"""""""" .
+
+:Kutipan_3 rdf:type :Quotes ;
+    rdfs:label """"""""Kalau Informasi dari rekan-rekan di lapangan memang ada pesawat jatuh di dekat desa Kedawung, Puspo, Kabupaten Pasuran"""""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian 1: Jurnalisme Irsya Priyongko melaporkan bahwa salah satu pesawat sudah ditemukan"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian 2: Laporan dari Polsek menyatakan bahwa mereka baru saja menemukan satu pesawat"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Netral .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3, :Kutipan_4 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4, :Kronologi_5 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Dua_Pesawat_Milik_Tni_Au_Jatuh_Di_Wilayah_Pasuruan, :Jawa_Timur .
+:Who :merujuk_pada :Marsekal_Fadjar_Prasetyo_Kepala_Staf_Angkatan_Udara_Kolonel_Inf_Rendra_Dwi_Ardhani_Irsya_Priyongko_Jurnalistik_Transmedia_Hendra_Humas_Bb_Tnbts .
+:When :merujuk_pada :Kejadian_Terjadi_Pada_Tanggal_16_November_Disimpulkan_Dari_Konteks_Artikel .
+:Where :merujuk_pada :Jatim, :Jawa_Timur_Desa_Kedawung, :Jawa_Timur_Kecamatan_Puspo, :Pasuruan, :Wilayah_Pasuruan .
+:Why :merujuk_pada :Motivasi_Utama_Bukan_Disebutkan_Secara_Spesifik_Kemungkinan_Terkait_Pelatihan_Udara .
+:How :merujuk_pada :Dua_Pesawat_Jatuh_Satu_Ditemukan, :Satu_Lagi_Belum_Status_Awak_Dan_Penyebab_Tetap_Dalam_Investigasi .
+:Sentimen_Negatif :sentimen :Jawa_Timur .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :dilanjutkanDengan :Kronologi_4 .
+:Kronologi_4 :berakhirDengan :Kronologi_5 .
+:Marsekal_Fadjar_Prasetyo :merupakan :Kepala_Staf_Angkatan_Udara_Ksau .
+:Ksau :membenarkan :Dua_Pesawat_Milik_Tni_Au_Jatuh_Di_Wilayah_Pasuruan_Jawa_Timur .
+:Kolonel_Inf_Rendra_Dwi_Ardhani :menyatakan :Jumlah_Awak_Dan_Penyebab_Jatuhnya_Pesawat_Tersebut_Masih_Dalam_Investigasi .
+:Irsya_Priyongko :melansir :Bahwa_Ada_Dua_Pesawat_Yang_Jatuh_Satu_Pesawat_Telah_Ditemukan_Satunya_Belum, :Kecelakaan_Pesawat_Terjadi_Di_Kecamatan_Puspo_Pasuruan_Jawa_Timur .
+:Lima_Pesawat_Tni_Au :sedangBerlatih :Tidak_Disebutkan_Lokasi_Latihan .
+:Hendra :mewakili :Balai_Besar_Taman_Nasional_Bromo_Tengger_Semeru_Bb_Tnbts .
+:Hendra :menyatakan :Adanya_Pesawat_Jatuh_Di_Desa_Kedawung_Pasuruan_Jatim, :Belum_Dapat_Memastikan_Jenis_Pesawat_Yang_Jatuh .
+:Desa_Kedawung :beradaDi :Kabupaten_Pasuruan_Jawa_Timur .
+:Kabupaten_Pasuruan :beradaDi :Provinsi_Jawa_Timur .
+:Provinsi_Jawa_Timur :menjadiBagianDari :Republik_Indonesia .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Penemuan dua pesawat milik TNI AU yang jatuh di wilayah Pasuruan, Jawa Timur, serta potensi korban jiwa dan kerusakan properti."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Laporan tentang proses investigasi dan upaya pencarian data lebih lanjut."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Betul. Ada dua (pesawat jatuh),” – Marsekal Fadjar Prasetyo kepada CNNIndonesia.com (Kamis, 16 November)"""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""“Jumlah awak dan penyebab jatuhnya pesawat tersebut masih dalam investigasi,” – Kolonel Inf Rendra Dwi Ardhani"""""" .
+
+:Kutipan_3 rdf:type :Quotes ;
+    rdfs:label """"""“Anggota Polsek infonya baru ditemukan satu pesawat,” – Irsya Priyongko dalam laporan langsung CNN Indonesia TV"""""" .
+
+:Kutipan_4 rdf:type :Quotes ;
+    rdfs:label """"""“Kalau informasi dari rekan‑rekan di lapangan memang ada pesawat jatuh di dekat desa Kedawung, Puspo, Kabupaten Pasuran,” – Hendra (Humas BB TNBTS)"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian pertama: Dua pesawat milik TNI AU jatuh di wilayah Pasuruan, Jawa Timur."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian kedua: Pelaporan awal oleh Irsya Priyongko tentang dua pesawat jatuh, salah satu ditemukan, satu lagi belum."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian ketiga: Marsekal Fadjar Prasetyo membenarkan adanya dua pesawat jatuh."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian keempat: Investigasi untuk mencari tahu jumlah awak dan penyebab jatuhnya."""""" .
+
+:Kronologi_5 rdf:type :Chronology ;
+    rdfs:label """"""Kejadian kelima: Hendra (Humas BB TNBTS) memberi konfirmasi adanya pesawat jatuh di Desa Kedawung, Pasuruan, Jatim, meski belum dapat memastikan jenis pesawat."""""" .
+"
+7,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Merupakan_Rumah_Sakit_Terbesar_Di_Indonesia_Timur .
+:Who :merujuk_pada :Presiden_Joko_Widodo .
+:When :merujuk_pada :Diresmikan_Tanggal_6_Desember .
+:Where :merujuk_pada :Kupang, :Nusa_Tenggara_Timur .
+:Why :merujuk_pada :Untuk_Meningkatkan_Pelayanan_Kesehatan_Bagi_Masyarakat_Di_Indonesia_Timur .
+:How :merujuk_pada :Melibatkan_Pembangunan_Gedung_Seluas_35_Ribu_Meter_Persegi_Dan_Pengadaan_Perawatan_Kesehatan_Seperti_Mri_Dan_Ct_Scan .
+:Sentimen_Positif :sentimen :Presiden_Joko_Widodo .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Presiden_Joko_Widodo :meresmikan :Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi .
+:Pemerintah :menghabiskanAnggaran :Rsup_Dr_Ben_Mboi_Rp420_Miliar .
+:Pemerintah :membangun :Rumah_Sakit_Johannes_Leimena, :Superhub_Infrastruktur_Kesehatan_Di_Surabaya_Dan_Makassar .
+:Menteri_Kesehatan_Budi_Gunadi_Sadikin :menyebutkan :Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi_Sebagai_Contoh_Infrastruktur_Kesehatan_Di_Indonesia_Timur .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Presiden Joko Widodo optimistis bahwa Rumah Sakit Umum Pusat dr. Ben Mboi dapat meningkatkan pelayanan kesehatan bagi masyarakat di Indonesia timur."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pembangunan Rumah Sakit Umum Pusat dr. Ben Mboi dimulai"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Resmiannya disampaikan oleh Presiden Joko Widodo di Kupang, Nusa Tenggara Timur"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Presiden_Joko_Widodo :meresmikan :Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi .
+:Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi :beradaDi :Kupang .
+:Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi :merupakan :Rumah_Sakit_Terbesar_Di_Indonesia_Timur .
+:Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi :dilengkapiDengan :Peralatan_Kesehatan_Mri_Ct_Scan .
+:Pemerintah :menghabiskan :Anggaran_Rp_420_Miliar_Untuk_Pembangunan_Rumah_Sakit_Umum_Pusat_Dr_Ben_Mboi .
+:Pemerintah :membangun :Rumah_Sakit_Johannes_Leimena_Di_Ambon, :Superhub_Infrastruktur_Kesehatan_Di_Makassar, :Superhub_Infrastruktur_Kesehatan_Di_Surabaya .
+:Menteri_Kesehatan_Budi_Gunadi_Sadikin :menyebutkanBahwa :Pemerintah_Membangun_Sejumlah_Rumah_Sakit_Besar_Di_Indonesia_Timur .
+:Superhub_Infrastruktur_Kesehatan_Di_Surabaya :memilikiKapasitas :Sekelas_Rumah_Sakit_Dr_Cipto_Mangunkusumo .
+:Superhub_Infrastruktur_Kesehatan_Di_Makassar :memilikiKapasitas :Sekelas_Rumah_Sakit_Dr_Cipto_Mangunkusumo .
+:Kapasitas_Kedua_Fasilitas :dijadwalkan :Rampung_Juli_2024 .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Proyek pembangunan Rumah Sakit Umum Pusat dr. Ben Mboi serta rencana pembangunan fasilitas serupa lainnya di Indonesia timur dianggap sebagai upaya positif untuk meningkatkan layanan kesehatan bagi masyarakat."""""" .
+"
+8,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Kemacetan_Terjadi_Di_Jalur_Pantura_Pati-rembang_Karena_Pekerjaan_Jalan .
+:Who :merujuk_pada :Pengemudi_Kendaraan_Berat_Seperti_Bus_Dan_Truk .
+:When :merujuk_pada :Kemacetan_Terjadi_Pada_Hari_Kamis_1611 .
+:Where :merujuk_pada :Di_Wilayah_Kecamatan_Batangan, :Jawa_Tengah, :Pati .
+:Why :merujuk_pada :Untuk_Melakukan_Pekerjaan_Jalanperegantian_Beton .
+:How :merujuk_pada :Masyarakat_Dapat_Menggunakan_Jalur_Alternatif_Yang_Disediakan_Oleh_Polisi .
+:Sentimen_Positif :sentimen :Kemacetan .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Jalur_Pantura_Pati-rembang :tempat :Kemacetan .
+:Pengemudi_Kendaraan_Berat :harusMenghindari :Jalur_Pantura_Pati-rembang .
+:Pekerjaan_Jalan :dilakukanDi :Wilayah_Kecamatan_Batangan .
+:Iptu_Wahyu_Hardiana :memberikan :Jalur_Alternatif .
+:Mobil :dapatMenggunakan :Jalur_Alternatif_Di_Batursari_Batangan-jaken-jakenan-winong-gabus-perempatan_Jalan_Lingkar_Selatan_Pati .
+:Motor :dapatMenggunakan :Jalur_Alternatif_Di_Pertigaan_Jalan_Lingkar_Selatan_Widorokandang-gabus-winong_Kidul-jakenan-jaken-sumber_Rembang .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Informasi tentang jalur alternatif yang disediakan oleh polisi membantu masyarakat menghindari kemacetan."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pejabaran pekerjaan jalan di wilayah Kecamatan Batangan"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Pembagian informasi tentang jalur alternatif oleh polisi"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .
+:Sentimen_Negatif :sentimen :Kemacetan .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :berakhirDengan :Kronologi_4 .
+:Kemacetan :terjadiDi :Jalur_Pantura_Patirembang .
+:Kemacetan :terjadiKarena :Pekerjaan_Jalan_Pergantian_Beton_Di_Wilayah_Kecamatan_Batangan_Pati .
+:Satlantas_Polresta_Pati :mengirimkan :Pengumuman_Tentang_Kemacetan_Via_Akun_Instagram_Satlantaspolrestapati .
+:Kasi_Humas_Polresta_Patu :konfirmasi :Adanya_Pengumuman_Tersebut_Kepada_Detikjateng .
+:Polisi :menyediakan :Jalur_Alternatif_Untuk_Menghindari_Kemacetan .
+:Truk_Tronton :diimporani :Menghindari_Jalur_Pantura_Pati .
+:Truk_Tronton :disarankanMenggunakan :Jalur_Alternatif_Di_Jalur_Solo .
+:Mobil_Besar :diimporani :Menghindari_Jalur_Pantura_Pati .
+:Mobil_Besar :disarankanMenggunakan :Jalur_Alternatif_Di_Jalur_Solo .
+:Mobil_Pribadi :dapatMengambil :Jalur_Alternatif_Batursari_Batanganjakenjakenanwinong_Kidulgabusperempatan_Jalan_Lingkar_Selatan_Ngantru, :Jalur_Alternatif_Batursari_Batanganjakenjakenanwinonggabusperempatan_Jalan_Lingkar_Selatan_Pati, :Jalur_Alternatif_Pertigaan_Jalan_Lingkar_Selatan_Widorokandanggabuswinong_Kiduljakenanjakensumber_Rembang, :Jalur_Alternatif_Pertigaan_Traffic_Light_Sampangjakenanjakenbatanganrembang .
+:Pekerjaan_Jalan_Pergantian_Beton :merupakanBagianDari :Proyek_Pemeliharaan_Infrastruktur_Jalan_Nasional .
+:Proyek_Pemeliharaan_Infrastruktur_Jalan_Nasional :menjadiBagianDari :Upaya_Meningkatkan_Kualitas_Transportasi_Publik_Di_Indonesia .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Kemacetan parah di Jalur Pantura Pati‑Rembang akibat pekerjaan jalan pergantian beton; penyebab ketidaknyamanan bagi pengguna jalan."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Pengumuman bahwa saat ini di jalur Pantura Pati‑Rembang tepatnya di wilayah Kecamatan Batangan sedang dilaksanakan pekerjaan jalan pergantian beton,” – akun Instagram @satlantaspolrestapati."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pada hari Rabu (15/11), mulailah pekerjaan jalan pergantian beton di wilayah Kecamatan Batangan, Pati."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Sejak Sabtu (18/11), kemacetan mulai muncul di Jalur Pantura Pati‑Rembang hingga Minggu (19/11)."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Pada Senin (20/11), satlantas Polresta Pati mengeluarkan pengumuman resmi melalui akun Instagram @satlantaspolrestapati tentang kondisi kemacetan dan rekomendasi rute alternatif."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Kasi Humas Polresta Pati Iptu Wahyu Hardiana memberikan klarifikasi lebih lanjut kepada media lokal, termasuk detikJateng, menjelaskan cara menghindari kemacetan."""""" .
+"
+9,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Penutupan_Jalan_Mh_Thamrin-jalan_Sudirman_Selama_Pelaksanaan_Car_Free_Night .
+:Who :merujuk_pada :Penduduk_Dki_Jakarta, :Pengguna_Jalan .
+:When :merujuk_pada :Malam_Perayaan_Tahun_Baru_2024, :Minggu_3112 .
+:Where :merujuk_pada :Dki_Jakarta, :Jalan_Mh_Thamrin-jalan_Sudirman .
+:Why :merujuk_pada :Untuk_Meningkatkan_Kenyamanan_Dan_Keamanan_Pengguna_Jalan .
+:How :merujuk_pada :Melalui_Penutupan_Jalan_Dan_Operasional_Transportasi_Umum_Yang_Efektif .
+:Sentimen_Positif :sentimen :Pengguna_Jalan .
+:Kutipan_1 :pernyataan :Kombes_Latif_Usman .
+:Kutipan_2 :pernyataan :Kombes_Latif_Usman .
+:Kutipan_3 :pernyataan :Kombes_Latif_Usman .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :berakhirDengan :Kronologi_4 .
+:Jalan_Mh_Thamrin :ditutup :Jalan_Sudirman .
+:Kombes_Latif_Usman :direktur :Lalu_Lintas_Polda_Metro_Jaya .
+:Pemprov_Dki_Jakarta :penyelenggara :Car_Free_Night .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Pelaksanaan Car Free Night dapat meningkatkan kenyamanan dan keamanan pengguna jalan."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Informasi tentang penutupan jalan dan operasional transportasi umum disampaikan dengan jelas."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""""Tentunya rekayasa akan kita lakukan nanti."""""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""""Penutupan car free night akan kita mulai dari jam 18.00."""""""" .
+
+:Kutipan_3 rdf:type :Quotes ;
+    rdfs:label """"""""Kalau memang Bundaran HI sudah penuh pasti akan kita mainkan sampai Semanggi."""""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""1. Pemprov DKI Jakarta mengumumkan pelaksanaan Car Free Night di Jalan M.H. Thamrin-Jalan Sudirman pada malam perayaan tahun baru 2024."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""2. Kombes Latif Usman menjelaskan bahwa penutupan jalan akan dimulai pada pukul 18.00 WIB."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""3. Operasional MRT dan TransJakarta akan tetap berlangsung secara normal."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""4. Apabila terjadi kepadatan masyarakat di Bundaran HI, operasional TransJakarta akan dihentikan hingga Semanggi."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Penutupan_Jalan_Jalan_Mh_Thamrinjalan_Sudirman_Selama_Car_Free_Night_Pada_Malam_Perayaan_Tahun_Baru_2024 .
+:Who :merujuk_pada :Kombes_Latif_Usman_Direktur_Lalu_Lintas_Polda_Metro_Jaya_Mrt_Transjakarta_Busway_Transjakarta .
+:When :merujuk_pada :Minggu_3112, :Pukul_1800_Wib .
+:Where :merujuk_pada :Dki_Jakarta, :Jalan_Mh_Thamrinjalan_Sudirman .
+:Why :merujuk_pada :Untuk_Menjalankan_Acara_Car_Free_Night_Sebagai_Bagian_Dari_Perayaan_Tahun_Baru_2024 .
+:How :merujuk_pada :Busway, :Dan_Regulasi_Layanan_Transportasi_Publik_Mrt, :Penggunaan_Jalur_Alternatif, :Penutupan_Jalan, :Transjakarta .
+:Sentimen_Negatif :sentimen :Car_Free_Night .
+:Sentimen_Positif :sentimen :Jalan_Sudirman .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :berakhirDengan :Kronologi_4 .
+:Jalan_Mh_Thamrin_Jalan_Sudirman :lokasi :Dki_Jakarta .
+:Car_Free_Night :akanDilaksanakanPada :Malam_Perayaan_Tahun_Baru_2024 .
+:Car_Free_Night :dimulaiPada :Minggu_3112_Pukul_1800_Wib .
+:Kombes_Latif_Usman :memberiInstruksiTentang :Penutupan_Jalanan_Untuk_Car_Free_Night .
+:Mrt :tetapBeroperasiSecaraNormal :Selama_Car_Free_Night .
+:Transjakarta :tetapBeroperasiSecaraNormal :Selama_Car_Free_Night_Namun_Dapat_Dihentikan_Hingga_Semanggi_Bila_Terjadi_Kepadatan_Di_Bundaran_Hi .
+:Busway_Transjakarta :akanDihentikanHinggaSemanggi :Bila_Terjadi_Kepadatan_Di_Bundaran_Hi .
+:Pemrov_Dik_Jakarta :mengganti :Car_Free_Day_Menjadi_Car_Free_Night_Pada_3112 .
+:Car_Free_Day :tetapDilaksanakan :Hari_Minggu_2412 .
+:Jalan_Mh_Thamrin :merupakanBagianDari :Jalan_Mh_Thamrinjalan_Sudirman .
+:Jalan_Sudirman :merupakanBagianDari :Jalan_Mh_Thamrinjalan_Sudirman .
+:Jalan_Mh_Thamrinjalan_Sudirman :merupakanAreaTempat :Car_Free_Night_Diselenggarakan .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Penutupan jalan selama Car Free Night dapat menimbulkan kemacetan dan gangguan mobilitas."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Operasional MRT dan TransJakarta tetap normal, serta adanya jalur alternatif di Jalan Sudirman‑Thamrin."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Penutupan jalan bagi kendaraan roda dua maupun roda empat bakal mulai dilakukan pada pukul 18.00,” – Kombes Latif Usman kepada wartawan, Jumat (22/12)."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pemerintah DKI Jakarta merencanakan Car Free Night di Jalan M.H. Thamrin–Jalan Sudirman pada malam perayaan tahun baru 2024."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kombes Latif Usman mengumumkan bahwa penutupan jalan akan dimulai pada pukul 18.00 WIB pada Minggu (31/12)."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""MRT dan TransJakarta tetap beroperasi normal, sementara busway dapat dihentikan hingga Semanggi bila terjadi kepadatan di Bundaran HI."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Acara Car Free Night resmi dimulai sesuai jadwal."""""" .
+"
+10,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Perlindungan_Bagi_Pengungsi_Rohingya .
+:Who :merujuk_pada :Mahasiswa_Aceh, :Menkopolhukam_Ri_Mahfud_Md, :Pengungsi_Rohingya .
+:When :merujuk_pada :Saat_Ini .
+:Where :merujuk_pada :Di_Gedung_Pmi_Palang_Merah_Indonesia_Dan_Yayasan_Aceh .
+:Why :merujuk_pada :Untuk_Meningkatkan_Kemanusiaan_Dan_Melaksanakan_Aturan_Pbb .
+:How :merujuk_pada :Melalui_Koordinasi_Dengan_Ketua_Pmi_Pusat_Jusuf_Kalla_Dan_Aparat_Keamanan .
+:Sentimen_Positif :sentimen :Pengungsi_Rohingya .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Menkopolhukam_Ri_Mahfud_Md :menyatakanPendapat :Pengungsi_Rohingya .
+:Menkopolhukam_Ri_Mahfud_Md :mengingatkan :Peristiwa_Tsunami_Aceh_Tahun_2004 .
+:Menkopolhukam_Ri_Mahfud_Md :berkomunikasi :Ketua_Pmi_Pusat_Jusuf_Kalla .
+:Mahasiswa_Aceh :mengusir :Pengungsi_Rohingya .
+:Negara-negara_Internasional :memberikanBantuan :Aceh_Saat_Terkena_Tsunami .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Mahfud MD mendukung perlindungan bagi pengungsi Rohingya sebagai bentuk kemanusiaan."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Bahasa yang digunakan oleh Mahfud MD relative netral, tetapi isi pesannya memiliki nuansa positif."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Mahasiswa Aceh mengusir pengungsi Rohingya"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Menkopolhukam RI Mahfud MD mengumumkan rencana untuk memberikan tempat aman bagi pengungsi Rohingya"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Pengungsi Rohingya dipindahkan ke Gedung PMI (Palang Merah Indonesia) dan yayasan Aceh"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Respons_Mahfud_Md_Terhadap_Aksi_Mahasiswa_Aceh_Yang_Mengusir_Paksa_Pengungsi_Rohingya .
+:Who :merujuk_pada :Mahasiswa_Aceh, :Mahfud_Md, :Pengungsi_Rohingya .
+:When :merujuk_pada :Rabu_2712_Kamis_2812 .
+:Where :merujuk_pada :Aceh, :Indonesia .
+:Why :merujuk_pada :Mahfud_Menilai_Bahwa_Masyarakat_Setelah_Melewati_Bencana_Tsunami_Tahun_2004_Harus_Menunjukkan_Solidaritas_Seperti_Yang_Ditunjukkan_Oleh_Negaranegara_Internasional .
+:How :merujuk_pada :Mahfud_Menyiapkan_Tempat_Pengungsian_Sementara_Di_Gedung_Pmi_Dan_Yayasan_Aceh_Serta_Meminta_Aparat_Keamanan_Untuk_Menjaganya .
+:Sentimen_Negatif :sentimen :Mahasiswa_Aceh .
+:Sentimen_Positif :sentimen :Pengungsi_Rohingya .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Mahfud_Md :menyampaikanResponsKepada :Aksi_Mahasiswa_Aceh_Yang_Mengusir_Paksa_Pengungsi_Rohingya .
+:Mahfud_Md :menyebut :Peristiwa_Tsunami_Aceh_Tahun_2004 .
+:Mahfud_Md :menilaiBahwa :Masyarakat_Setempat_Seharusnya_Membantu_Pengungsi_Rohingya_Dengan_Memberikan_Penampungan_Sementara .
+:Mahfud_Md :menyoroti :Ikatan_Kemanusiaan_Sebagai_Alasan_Pembantuannya .
+:Mahfud_Md :menegaskanBahwa :Negara_Tidak_Dapat_Membiarkan_Orang_Yang_Diusir_Sampai_Terkatungkatung .
+:Mahfud_Md :menyiapkan :Tempat_Pengungsian_Sementara_Bagi_Pengungsi_Rohingya .
+:Mahfud_Md :bekerjaSamaDengan :Ketua_Pmi_Jusuf_Kalla .
+:Mahfud_Md :memesankan :Aparat_Keamanan_Untuk_Menjaga_Lokasi_Pengungsian .
+:Negaranegara_Internasional :memberikanBantuanDanSolidaritas :Aceh_Saat_Terkena_Tsunami .
+:Indonesia :tidakTerikatDengan :Konferensi_Pbb_Tentang_Pengungsi .
+:Tempat_Pengungsian_Sementara :merupakanBagianDari :Upaya_Penampungan_Sementara_Bagi_Pengungsi_Rohingya .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Mahasiswa Aceh mengusir paksa pengungsi Rohingya; Mahfud menilai hal tersebut tidak sesuai dengan nilai kemanusiaan."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Mahfud menyerukan penampungan sementara bagi pengungsi Rohingya, menunjukkan sikap humaniter."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Aceh dulu terserang Tsunami berbagai dunia, manusia dari berbagai penjuru dunia datang menolong, masak sekarang tidak mau nolong, kan begitu, ya kita tolong.” – Mahfud MD"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Mahasiswa Aceh mengusir paksa pengungsi Rohingya (Rabu 27/12)."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Mahfud MD merespon dengan menyoroti peristiwa tsunami Aceh tahun 2004 dan menuntut penampungan sementara bagi pengungsi (Kamis 28/12)."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Mahfud menyiapkan koordinasi dengan Ketua PMI Jusuf Kalla dan mensyaratkan perlindungan aparat keamanan atas lokasi pengungsian."""""" .
+"
+11,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Jumlah_Penumpang_Kapal_Yang_Menggunakan_Kendaraan_Roda_Empat_Dari_Pelabuhan_Bakauheni_Menuju_Pelabuhan_Merak_Pada_Hari_Natal_Mencapai_3075_Mobil .
+:Who :merujuk_pada :Calon_Pemudik_Dari_Pulau_Sumatera_Ke_Pulau_Jawa_Yang_Akan_Menggunakan_Jasa_Penyeberangan_Asdp .
+:When :merujuk_pada :Hari_Natal_2023 .
+:Where :merujuk_pada :Banten, :Lampung_Selatan_Pelabuhan_Merak, :Pelabuhan_Bakauheni .
+:Why :merujuk_pada :Untuk_Menggunakan_Jasa_Penyeberangan_Asdp .
+:How :merujuk_pada :Membeli_Tiket_Dari_Jauh_Hari .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Pelabuhan_Bakauheni :memiliki :Dermaaga_Eksekutif_Dan_Reguler, :Kantor_Masuk_Pengecekan_Kendaraan .
+:Rudi_Sunarko :bekerjaSamaDengan :Pt_Asdp_Indonesia_Feri .
+:Pt_Asdp_Indonesia_Feri :melayani :Pengguna_Jasa_Penyeberangan .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Kondisi lancar meskipun terjadi kepadatan kendaraan roda empat di kantong parkir dermaga eksekutif dan reguler."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pembukaan layanan pemesanan tiket elektronik di sekitar pelabuhan (mulai tanggal 11 Desember 2023)"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Perjalanan penumpang kapal dari Pelabuhan Bakauheni menuju Pelabuhan Merak pada hari Natal 2023"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4, :Kronologi_5 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Antrean_Kendaraan_Roda_Empat_Di_Pelabuhan_Bakauheni_Pada_Hari_Libur_Natal_2023_Penyerahan_Data_12_Jam_Tentang_Total_Penumpang_Kapal_Mobil, :Bus, :Truk .
+:Who :merujuk_pada :General_Manager_Pt_Asdp_Indonesia_Feri_Cabang_Bakauheni, :Rudi_Sunarko .
+:When :merujuk_pada :Senin_2512_Malam_Data_12_Jam_Terkini .
+:Where :merujuk_pada :Banten, :Pelabuhan_Bakauheni, :Provinsi_Lampung_Rute_Ke_Pelabuhan_Merak .
+:Why :merujuk_pada :Tingginya_Permintaan_Penumpang_Pada_Musim_Liburan .
+:How :merujuk_pada :Implementasi_Ketentuan_Baru_Pembelian_Tiket_Daring_Kapal_Feri_Hingga_Radius_5_Km_Untuk_Mengantisipasi_Volume_Penumpang_Tinggi .
+:Sentimen_Negatif :sentimen :Pelabuhan_Bakauheni .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :dilanjutkanDengan :Kronologi_4 .
+:Kronologi_4 :berakhirDengan :Kronologi_5 .
+:Pelabuhan_Bakauheni :beradaDi :Provinsi_Lampung .
+:Pelabuhan_Bakauheni :menyediakanLayananPenyeberanganKe :Pelabuhan_Merak .
+:Antrean_Kendaraan_Roda_Empat :terjadiDi :Pelabuhan_Bakauheni .
+:Antrean_Kendaraan_Roda_Empat :melibatkan :Dermaeksekutif, :Dermareguler, :Pintu_Masuk_Pengecekan_Kendaraan .
+:Antrean_Kendaraan_Roda_Empat :merupakanBagianDari :Operasional_Pelabuhan_Bakauheni .
+:Kendaraan_Roda_Empat :dominanDengan :Plat_Sumatera_Be, :Plat_Sumatera_Bg, :Plat_Sumatera_Bk .
+:Kendaraan_Roda_Empat :muncul :Plat_Jawa_A, :Plat_Jawa_B, :Plat_Jawa_D .
+:Kendaraan_Roda_Emper :dominanDengan :Plat_Sumatera_Bm .
+:General_Manager_Pt_Asdp_Indonesia_Feri_Cabang_Bakauheni :bernama :Rudi_Sunarko .
+:Rudi_Sunarko :menyampaikan :Jumlah_Penumpang_Kapal_Mobil_Bus_Truk_3075_Mobil_203_Bus_1315_Truk .
+:Data_12_Jam :berasalDari :Posko_Asdp_Cabang_Bakauheni .
+:Data_12_Jam :merupakanBagianDari :Laporan_Bulanan_Pt_Asdp_Indonesia_Feri .
+:Pt_Asdp_Indonesia_Feri :memiliki :Ketentuan_Baru_Pembelian_Tiket_Daring_Kapal_Feri .
+:Ketentuan_Baru :berlakuDi :Pelabuhan_Bakauheni, :Pelabuhan_Gilimanuk, :Pelabuhan_Ketapang, :Pelabuhan_Merak .
+:Ketentuan_Baru :disebutkanDalam :Surat_Dirjen_Hubdat_Ap40615djpd2023 .
+:Ketentuan_Baru_Pembelian_Tiket_Daring :merupakanBagianDari :Strategi_Manajemen_Volume_Penumpang_Pt_Asdp_Indonesia_Feri .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Kepadatan kendaraan roda empat di Pelabuhan Bakauheni selama hari libur Natal 2023 menimbulkan antrean panjang meskipun tidak mengganggu operasional signifikan."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Pengaturan layanan penjualan tiket elektronik hingga radius 5 km menjawab permintaan tinggi dan membantu menghindari kerumunan di gerbang tol."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Berdasarkan data 12 jam dari posko ASDP Cabang Bakauheni, jumlah penumpang kapal yang menggunakan kendaraan roda empat sebanyak 3.075 mobil, bus 203 unit, dan truk kendaraan besar 1.315,” – Rudi Sunarko, General Manager PT ASDP Indonesia Feri cabang Bakauheni."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Hari libur Natal 2023"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Senin (25/12) malam: antrean kendaraan roda empat tercatat di Pelabuhan Bakauheni"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Data 12 jam dikirimkan dari Posko ASDP Cabang Bakauheni"""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Total penumpang kapal (mobil, bus, truk) dibagi menjadi 3.075 mobil, 203 bus, 1.315 truk"""""" .
+
+:Kronologi_5 rdf:type :Chronology ;
+    rdfs:label """"""PT ASDP Indonesia Feri mengimplementasikan ketentuan baru pembelian tiket daring kapal feri hingga radius 5 km"""""" .
+"
+12,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Netral, :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Bentrokan_Antara_Ormas_Dan_Massa_Pro_Palestina_Di_Kota_Bitung .
+:Who :merujuk_pada :Ormas_Dan_Massa_Pro_Palestina .
+:When :merujuk_pada :Terjadi_Di_Sabtu_Sore .
+:Where :merujuk_pada :Di_Ruas_Jalan_Kota_Bitung .
+:Why :merujuk_pada :Akibat_Adanya_Perbedaan_Pendapat_Dan_Aktivitas_Yang_Dilakukan_Kedua_Belah_Pihak .
+:How :merujuk_pada :Aparat_Gabungan_Tni-polri_Turun_Tangan_Untuk_Meredam_Bentrokannya .
+:Sentimen_Netral :sentimen :Ormas .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Maurits_Mantiri :menyatakan :Kondusi_Kondusif_Dan_Aman_Di_Kota_Bitung .
+:Maurits_Mantiri :mengimbau :Masyarakat_Kota_Bitung_Untuk_Menjaga_Situasi_Kondusif .
+:Ormas :terinvolved :Bentrokan_Dengan_Massa_Pro_Palestina .
+:Pemerintah_Tokoh_Agama_Tokoh_Masyarakat_Tnipolri :bekerjaSama :Menyelesaikan_Selisih_Paham .
+:Oknum-oknum :inginMenciptakanPerpecahan :Di_Kota_Bitung .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Kondisi di Kota Bitung telah menjadi kondusif dan aman."""""" .
+
+:Sentimen_Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral: Laporan tentang bentrokan antara ormas dan massa pro Palestina."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pembentukan video viral yang menampilkan kelompok massa berlarian dan berteriak di jalan."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Turunan tangan aparat gabungan TNI-Polri untuk meredam bentrokannya."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1, :Kutipan_2, :Kutipan_3 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4, :Kronologi_5 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Keributan_Antara_Dua_Kelompok_Ormas_Massa_Propalestina_Dan_Masa_Proisrael_Di_Ruas_Jalan_Kota_Bitung, :Sulawesi_Utara .
+:Who :merujuk_pada :Aparat_Gabungan_Tnipolri, :Irjen_Setyo_Budiyanto, :Kelompok_Massa_Proisrael, :Kelompok_Massa_Propalestina, :Wali_Kota_Bitung_Maurits_Mantiri .
+:When :merujuk_pada :Sabtu_2511_Kegiatan_Peringatan_Hari_Ulang_Tahun_Ke12_Dan_Aksi_Bela_Palestina .
+:Where :merujuk_pada :Ruas_Jalan_Kota_Bitung, :Sulawesi_Utara .
+:Why :merujuk_pada :Perselisihan_Atas_Agenda_Kegiatan_Peringatan_Dan_Aksi_Bela_Antara_Kedua_Kelompok_Ormas .
+:How :merujuk_pada :Aparat_Gabungan_Tnipolri_Meredam_Kedua_Kelompok, :Sementara_Wali_Kota_Bitung_Menegaskan_Kondisi_Kota_Tetap_Aman_Dan_Mengimbau_Masyarakat_Menjaga_Ketertiban .
+:Sentimen_Negatif :sentimen :Ormas .
+:Sentimen_Positif :sentimen :Wali_Kota_Bitung .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :dilanjutkanDengan :Kronologi_4 .
+:Kronologi_4 :berakhirDengan :Kronologi_5 .
+:Maurits_Mantiri :menyatakan :Wilayah_Bitung_Dalam_Keadaan_Kondusif_Dan_Aman .
+:Pemimpin_Ormas_Proisrael :mengadakan :Kegiatan_Peringatan_Hari_Ulang_Tahun_Ke12 .
+:Pemimpin_Ormas_Proisrael :menggelar :Kegiatan_Partisipasi_Aksi_Bela_Terhadap_Palestina .
+:Kelompok_Massa_Proisrael :membawa :Bendera_Biruputih .
+:Kelompok_Massa_Proisrael :bertentanganDengan :Massa_Propalestina .
+:Kelompok_Massa_Proisrael :bagianDari :Ormas_Proisrael .
+:Kericuhan :terjadiDi :Ruas_Jalan_Kota_Bitung .
+:Aparat_Gabungan_Tnipolri :meredam :Kedua_Kelompok_Massa .
+:Aparat_Gabungan_Tnipolri :bagianDari :Badan_Penegak_Hukum_Nasional_Indonesia .
+:Video_Viral :menampilkan :Kelompok_Massa_Berlarian_Sambil_Berteriak_Di_Jalan .
+:Laporan_Detik :mencatat :Massa_Membawa_Bendera_Biruputih_Menyerupai_Bendera_Israel .
+:Kelompok_Massa_Propalestina :bagianDari :Ormas_Propalestina .
+:Wali_Kota_Bitung :bagianDari :Dewan_Perwakilan_Rakyat_Daerah_Dpra_Kota_Bitung .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Konflik antara dua kelompok ormas (pro‑Palestina vs pro‑Israel) menimbulkan keributan di jalan Kota Bitung."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Wali Kota Bitung, Maurits Mantiri, menyatakan bahwa wilayah kota masih dalam keadaan kondusif dan aman serta mengimbau masyarakat untuk menjaga ketertiban."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Saat ini, pusat Kota Bitung dalam keadaan kondusif dan aman terkendali,” – Maurits Mantiri"""""" .
+
+:Kutipan_2 rdf:type :Quotes ;
+    rdfs:label """"""“Maka kami minta kepada semua pihak untuk tidak menyebarkan foto dan video yang dapat memprovokasi.” – Maurits Mantiri"""""" .
+
+:Kutipan_3 rdf:type :Quotes ;
+    rdfs:label """"""“Kelompok massa pro‑Israel menggelar kegiatan peringatan Hari Ulang Tahun ke‑12, kemudian ada kegiatan partisipasi aksi (bela) terhadap Palestina; mungkin ada perselisihan tentang agenda tersebut sehingga timbul ribut‑ribut.” – Irjen Setyo Budiyanto"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Kelompok massa pro‑Israel menggelar kegiatan peringatan Hari Ulang Tahun ke‑12."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Kelompok massa pro‑Israel juga menggelar kegiatan partisipasi aksi (bela) terhadap Palestina."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Terjadinya konflik antara kedua kelompok di ruas jalan Kota Bitung."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Aparat gabungan TNI‑Polri turun tangan meredam kedua kelompok."""""" .
+
+:Kronologi_5 rdf:type :Chronology ;
+    rdfs:label """"""Wali Kota Bitung, Maurits Mantiri, menyatakan kota tetap kondusif dan aman serta mengimbau masyarakat menjaga ketertiban."""""" .
+"
+13,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Akun_Whatsapp_Milki_Sedek_Huang_Diretas .
+:Who :merujuk_pada :Belum_Diketahui_Siapa_Yang_Melaksanakan_Peretasan .
+:When :merujuk_pada :Sabtu_2511_Dini_Hari .
+:Where :merujuk_pada :Belum_Diketahui_Lokasi_Peretasan .
+:Why :merujuk_pada :Belum_Diketahui_Alasan_Peretasan .
+:How :merujuk_pada :Belum_Diketahui_Cara_Peretasan_Dilakukan .
+:Kronologi_1 :berakhirDengan :Kronologi_2 .
+:Melki_Sedek_Huang :memiliki :Akun_Whatsapp .
+:Melki_Sedek_Huang :menggunakan :Akun_Whatsapp .
+:Pihak_Yang_Mengaku_Sebagai_Aparat_Keamanan :mengintimidasi :Keluarga_Melki_Sedek_Huang .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Melki Sedek Huang optimistis bahwa mereka tidak akan berhenti mengkritik pemerintah meskipun mengalami intimidasi."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Melki Sedek Huang menerima notifikasi di WhatsApp tentang seseorang mencoba masuk ke akun WhatsAppnya"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Akun WhatsApp Melki Sedek Huang keluar dengan sendirinya"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :berisikutipan :Kutipan_1 .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Dan_Intimidasi_Keluarganya, :Melki_Sedek_Huang, :Pencurian_Data_Whatsapp_Akun_Ketua_Bem_Ui .
+:Who :merujuk_pada :Keluarga_Melki, :Melki_Sedek_Huang, :Pihak_Yang_Mengaku_Sebagai_Aparat_Keamanan .
+:When :merujuk_pada :25_November_2024_Pencurian_Sejak_Putusan_Mk_Peningkatan_Intimidasi, :Sabtu .
+:Where :merujuk_pada :Jakarta_Whatsapp_Pontianak, :Kalimantan_Barat_Intimidasi_Keluarga .
+:Why :merujuk_pada :Diduga_Terkait_Aktivitas_Kritik_Melki_Terhadap_Pemerintah .
+:How :merujuk_pada :Pencurian_Data_Melalui_Log_Out_Otomatik_Whatsapp_Intimidasi_Melibatkan_Kunjungan_Ke_Rumah_Keluarga .
+:Sentimen_Negatif :sentimen :Whatsapp .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Penolakan atas pencurian data WhatsApp dan intimidasi keluarga; rasa khawatir atas potensi pembungkaman pemerintah."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Keyakinan Melki untuk terus mengkritik pemerintah dan melawan segala gangguan."""""" .
+
+:Kutipan_1 rdf:type :Quotes ;
+    rdfs:label """"""“Betul diretas. Jadi jam 4.28 WIB dini hari tadi saya tiba‑tiba dapat notifikasi di WhatsApp. Ada yang mencoba masuk ke akun WhatsApp saya.” – Melki Sedek Huang (menyoroti pencurian data)"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Sabtu, 25 November 2024: Pencurian data WhatsApp akun Melki Sedek Huang (log out otomatis)."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Setelah putusan MK: Intensitas serangan digital dan teror terhadap Melki serta beberapa mahasiswa lainnya meningkat."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Keluarga Melki di Pontianak, Kalimantan Barat, menerima intimidasi dari pihak yang mengaku sebagai aparat keamanan."""""" .
+"
+14,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :75_Miliar_Menjadi_25_Miliar, :Naiknya_Alokasi_Anggaran_Pinjaman_Luar_Negeri_Pln_Tahun_2020-2024_Dari_20 .
+:Who :merujuk_pada :Pemerintah .
+:When :merujuk_pada :Revisi_Keempat_Pada_Tanggal_16_Mei_2023 .
+:Where :merujuk_pada :Belum_Disebutkan_Lokasi_Spesifik .
+:Why :merujuk_pada :Untuk_Meningkatkan_Kekuatan_Dan_Kesiapan_Tni .
+:How :merujuk_pada :Melalui_Penambahan_Alokasi_Pln_Yang_Dilakukan_Oleh_Pemerintah .
+:Sentimen_Positif :sentimen :Tni .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :berakhirDengan :Kronologi_4 .
+:Kemhan :memiliki :Alokkasi_Anggaran_Pinjaman_Luar_Negeri_Pln .
+:Kemhan :menggunakan :Pengadaan_Alpalhankam_Tni .
+:Pemerintah :memberikan :Komitmen_Tambahan_Alokkasi_Pln_Kepada_Kemhan .
+:Kemenkeu :menerbitkan :Penetapan_Sumber_Pembiayaan_Psp .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Upaya meningkatkan kekuatan dan kesiapan TNI untuk menjaga kedaulatan negara, keutuhan wilayah, dan keselamatan bangsa Indonesia."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""2022: Alokasi PLN Kemhan sesuai yang tercantum dalam Daftar Rencana Pinjaman Luar Negeri-Jangka Menengah (DRPLN-JM) tahun 2020-2024 adalah sebesar $20,75 miliar."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""27 Desember 2022: Menteri Perencanaan Pembangunan Nasional/Kepala Bappenas menerbitkan komitmen tambahan alokasi sebesar $4,99 miliar."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""16 Mei 2023: DRPLN kembali memperoleh komitmen yang diterbitkan Menteri Perencanaan Pembangunan Nasional/Kepala Bappenas untuk tambahan alokasi sebesar $8,72 miliar."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""28 November 2023: Presiden memutuskan bahwa besaran alokasi PLN untuk Kemhan adalah sebesar $25 miliar."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Negatif, :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3, :Kronologi_4 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :75_Miliar_Menjadi_Us_25_Miliar, :Penambahan_Alokasi_Pinjaman_Luar_Negeri_Pln_Kementerian_Pertahanan_Dari_Us_20 .
+:Who :merujuk_pada :Kemenkeu, :Kementerian_Pertahanan, :Kepala_Biro_Humas_Setjen_Kemhan_Brigjen_Edwin_Adrian_Sumantha, :Menteri_Perencanaan_Pembangunan_Nasionalkepala_Bappenas, :Presiden .
+:When :merujuk_pada :Penyampaian_Rencana_Penambahan_Alokasi_Pln_Rabu_6_Desember_2023_Revisi_Ketiga_Drpln_27_Desember_2022, :Revisi_Keempat_Drpln_16_Mei_2023_Penetapan_Psp_Tahun_2023_Kemenkeu .
+:Where :merujuk_pada :Indonesia_Negara .
+:Why :merujuk_pada :Dinamika_Geopolitik_Dan_Geostrategis_Regionalglobal_Serta_Ancaman_Terhadap_Pertahanan_Dan_Keamanan_Negara_Indonesia .
+:How :merujuk_pada :Disahkan_Oleh_Presiden, :Penambahan_Alokasi_Pln_Dilakukan_Melalui_Revisi_Ketiga_Dan_Keempat_Drpln_Serta_Penetapan_Psp_Tahun_2023_Oleh_Kemenkeu .
+:Sentimen_Positif :sentimen :Pemerintah .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :dilanjutkanDengan :Kronologi_3 .
+:Kronologi_3 :berakhirDengan :Kronologi_4 .
+:Kepala_Biro_Humas_Setjen_Kemhan_Brigjen_Edwin_Adrian_Sumantha :menyampaikanAlasanPenambahanAlokasiPln :Dinamika_Geopolitik_Dan_Geostrategis_Regionalglobal_Ancaman_Terhadap_Pertahanan_Dan_Keamanan_Negara_Indonesia .
+:Pemerintah :memberikanKomitmenTambahanAlokasiPlnSebesarUs499Miliar :Revisi_Ketiga_Drpln .
+:Pemerintah :memberikanKomitmenTambahanAlokasiPlnSebesarUs872Miliar :Revisi_Keempat_Drpln .
+:Presiden :menyetujuiAlokasiPlnSebesarUs25Miliar :Rapat_Terbatas_Antara_Kementerianlembaga_Dan_Presiden_Selasa_28_November_2023 .
+:Penetapan_Psp_Tahun_2023 :bagianDari :Alokasi_Pln_Total_Us_25_Miliar .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif: Penolakan atas penambahan alokasi PLN dapat dipertanyakan karena belum jelas bagaimana alokasi tambahan tersebut akan digunakan secara efektif."""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Penambahan alokasi PLN dianggap sebagai upaya strategis pemerintah untuk meningkatkan kemampuan pertahanan nasional."""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""27 Desember 2022: Revisi ketiga DRPLN – komitmen tambahan alokasi PLN sebesar US$ 4,99 miliar."""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""16 Mei 2023: Revisi keempat DRPLN – komitmen tambahan alokasi PLN sebesar US$ 8,72 miliar."""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Selasa 28 November 2023: Rapat terbatas antara Kementerian/Lembaga dan Presiden; Presiden menyetujui alokasi PLN sebesar US$ 25 miliar."""""" .
+
+:Kronologi_4 rdf:type :Chronology ;
+    rdfs:label """"""Penetapan PSP tahun 2023 (Kemenkeu)."""""" .
+"
+15,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Teks_Berita :memilikikronologi :Kronologi_1, :Kronologi_2, :Kronologi_3 .
+:Node_5W1H :memiliki :How, :What, :When, :Where, :Who, :Why .
+:What :merujuk_pada :Festival_Seni_Budaya_Panggung_Budaya_Rumah_Kita, :Sambang_Seni_Semarang .
+:Who :merujuk_pada :Diorganisir_Oleh_Dekase_Dan_Dipandu_Oleh_Adhitia_Armitrianto .
+:When :merujuk_pada :Digelar_Di_Enam_Kecamatan_Selama_Bulan_November_2023 .
+:Where :merujuk_pada :Di_Enam_Kecamatan_Di_Kota_Semarang .
+:Why :merujuk_pada :Untuk_Meningkatkan_Kesadaran_Dan_Apresiasi_Terhadap_Kesenian_Dan_Kebudayaan .
+:How :merujuk_pada :Melalui_Festival_Seni_Budaya_Yang_Menciptakan_Kesempatan_Bagi_Seniman-seniman_Untuk_Tampil_Dan_Berkarya .
+:Sentimen_Positif :sentimen :Hevearita_Gunaryanti_Rahayu .
+:Kronologi_1 :dilanjutkanDengan :Kronologi_2 .
+:Kronologi_2 :berakhirDengan :Kronologi_3 .
+:Hevearita_Gunaryanti_Rahayu :memiliki :Perhatian_Terhadap_Kesenian_Dan_Kebudayaan .
+:Adhitia_Armitrianto :merupakan :Ketua_Dewan_Kesenian_Semarang_Dekase .
+:Adhitia_Armitrianto :berbicaraTentang :Hevearita_Gunaryanti_Rahayu .
+:Dekase :bekerjaSamaDengan :Penyelenggara_Festival_Seni_Budaya .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:What rdf:type :5W1H_Elemen ;
+    rdfs:label """"""What"""""" .
+
+:Who rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Who"""""" .
+
+:When rdf:type :5W1H_Elemen ;
+    rdfs:label """"""When"""""" .
+
+:Where rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Where"""""" .
+
+:Why rdf:type :5W1H_Elemen ;
+    rdfs:label """"""Why"""""" .
+
+:How rdf:type :5W1H_Elemen ;
+    rdfs:label """"""How"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Apresiasi atas keberpihakan Hevearita Gunaryanti Rahayu terhadap kesenian dan kebudayaan"""""" .
+
+:Kronologi_1 rdf:type :Chronology ;
+    rdfs:label """"""Pengumuman festival seni budaya oleh Hevearita Gunaryanti Rahayu"""""" .
+
+:Kronologi_2 rdf:type :Chronology ;
+    rdfs:label """"""Persiapan dan pelaksanaan festival seni budaya oleh Dekase"""""" .
+
+:Kronologi_3 rdf:type :Chronology ;
+    rdfs:label """"""Pelaksanaan festival seni budaya di enam kecamatan"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Teks_Berita :memiliki5w1h :Node_5W1H .
+:Teks_Berita :memilikisentimen :Sentimen_Positif .
+:Hevearita_Gunaryanti_Rahayu :memberikan :Perhatian_Kepada_Kesenian_Dan_Kebudayaan_Di_Ibu_Kota_Jawa_Tengah .
+:Perhatian_Pemerintah :meningkat :Pada_Perkembangan_Seni_Budaya_Di_Ibu_Kota_Jawa_Tengah .
+:Adhitia_Armitrianto :merupakan :Ketua_Dewan_Kesenian_Semarang .
+:Adhitia_Armitrianto :bersamaKelompokPenyelenggara :Mengorganisir_Festival_Seni_Budaya_Panggung_Budaya_Rumah_Kita_Sambang_Seni_Semarang .
+:Adhitia_Armitrianto :mengajak :Rekanrekannya_Di_Dewan_Kesenian_Semarang_Untuk_Menyusun_Penyelenggaraan_Festival .
+:Festival :digelar :Di_Enam_Kecamatan_Tambakrejo_Tembalang_Banyumanik_Genuk_Manyaran_Genuk_Krajan .
+:Festival :menampilkan :Tarian_Lampung_Teater_Film_Coblosan_Dan_Musik_Akustik .
+:Penyertaan :melibatkan :Generasi_Milenial_Dan_Gen_Z .
+:Ide_Festival :muncul :Setelah_Hebatnya_Pernyataan_Hevearita_Tentang_Perlunya_Pelestarian_Dan_Penghidupan_Seni_Budaya .
+:Komunikasi :intensAntaraAdhitiaDanHevearita :Terjadi_Selama_Proses_Organisasi_Festival .
+
+# Definisi Node Non-Entity
+:Node_5W1H rdf:type :5W1H_Utama ;
+    rdfs:label """"""5W1H"""""" .
+
+:Sentimen_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif: Apresiasi atas keberpihakan Wali Kota Semarang terhadap kesenian dan kebudayaan serta dukungan bagi pelaksanaan festival seni budaya di enam kecamatan."""""" .
+"
+16,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Mengidentifikasi pengaruh nilai oktan bahan bakar terhadap torsi dan daya mesin sepela motor sport 155cc 2-tak."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Teknologi Otomotif Roda Dua"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penelitian Pengaruh Nilai Oktan Bahan Bakar Terhadap Performa Mesin Sepeda Motor Sport 155cc 2-Tak"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian menggunakan uji coba langsung pada tiga jenis bahan bakar (Pertamax, Pertamax Turbo, dan Pertalite)."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak disebutkan dalam teks."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Faktor-faktor apa saja yang memengaruhi performa mesin pada kendaraan roda dua, khususnya torsi dan daya, serta bagaimana variasi bahan bakar (oktan) mempengaruhi hasil tersebut."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Teknik Otomotif / Pengembangan Kendaraan Roda Dua"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengaruh Nilai Oktan Bahan Bakar Terhadap Torsi dan Daya Mesin Sepeda Motor Sport 155 cc 2‑Tak"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Uji laboratorium menggunakan tiga jenis bahan bakar (Pertamax, Pertamax Turbo, Pertalite) pada sepeds motor sport 155 cc 2‑tak; parameter uji meliputi torsi dan daya pada rentang putaran 3500–8000 rpm."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data eksperimental tentang torsi dan daya mesin pada masing-masing varian bahan bakar."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis statistik deskriptif untuk menyatakan nilai maksimum torsi dan daya pada tiap kondisi bahan bakar."""""" .
+"
+17,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Mempertimbangkan variasi parameter-orbit bintang yang mengelilingi lubang hitam di galaksi SgrA, serta meningkatkan pemahaman tentang dinamika galaksi tersebut."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Astronomi dan Fisika Bintang"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Tidak disebutkan secara spesifik, tetapi dapat diasumsikan bahwa judul penelitian adalah ""Parameter Orbit Bintang Mengelilingi Lubang Hitam di Galaksi SgrA"""""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Data dari penelitian sebelumnya digunakan untuk menghitung rata-rata dan akurasi pengukuran parameter-orbit bintang."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data dari penelitian sebelumnya (tidak disebutkan secara spesifik)."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan secara spesifik."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :menjelaskan :Parameterparameter_Orbit_Bintang .
+:Penelitian :memberikan :Kontribusi_Berharga_Bagi_Ilmu_Astronomi_Dan_Fisika_Bintang .
+:Penelitian :mengisi :Celah_Penelitian_Sebelumnya .
+:Penelitian :membuka :Pintu_Untuk_Penelitian_Lebih_Lanjut .
+:Parameterparameter_Orbit_Bintang :terkaitDengan :Lubang_Hitam .
+:Lubang_Hitam :berlokasiDi :Galaksi_Sgra .
+:Data_Penelitian_Sebelumnya :dipakaiUntuk :Menghitung_Akurasi_Pengukuran_Parameter, :Menghitung_Ratarata_Parameter .
+:Parameterparameter :meliputi :Eksentrisitas, :Jarak, :Kemiringan_Orbit, :Periode_Orbit .
+:Parameter_Orbit_Bintang_Lainnya :mencatat :Variabilitas_Tambahan .
+:Variasi_Parameter :menyebabkan :Pemahaman_Baru_Tentang_Bintangbintang_Yang_Berinteraksi_Dengan_Lubang_Hitam .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Pengumpulan data parameter orbit bintang yang mengelilingi lubang hitam di galaksi SgrA, serta analisis statistik untuk meningkatkan pemahaman tentang interaksi bintang‑lubang hitam."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Astronomi / Fisika Bintang"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Parameter Orbit Bintang Mengelilingi Lubang Hitam di Galaksi SgrA"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Menggunakan data penelitian sebelumnya untuk menghitung rata‑rata dan akurasi parameter orbit (jarak, eksentrisitas, kemiringan, periode), serta merekam parameter orbit bintang lainnya; hasil perhitungan teoretis menyoroti variasi parameter."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data penelitian sebelumnya"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Akurasi pengukuran parameter"""""" .
+"
+18,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""UMKM Peyek Kriuk Mak Koles menghadapi kendala visualisasi produk yang kurang optimal di media digital, sehingga daya saingnya menurun."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Komunikasi Massa, Desain Grafis, Pemasaran"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Strategi Fotografi Produk untuk Meningkatkan Daya Tarik Visual dan Promosi Digital UMKM"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Pendekatan kualitatif deskriptif melalui observasi, wawancara, studi literatur, serta proses perancangan visual mulai dari pra-produksi hingga pasca-produksi."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak disebutkan dalam teks."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :bertujuanMerancang :Strategi_Fotografi_Produk .
+:Teknologi_Digital :mendorong :Umkm_Memanfaatkan_Media_Online .
+:Penggunaan_Foto_Produk_Berkualitas_Tinggi :meningkatkan :Daya_Tarik_Visual .
+:Foto_Produk_Berkualitas_Tinggi :membangun :Kepercayaan .
+:Foto_Produk_Berkualitas_Tinggi :memperkuat :Citra_Merek .
+:Peyek_Kriuk_Mak_Koles :memiliki :Kendala_Visualisasi_Produk .
+:Kendala_Visualisasi_Produk :menyebabkan :Daya_Saing_Menurun .
+:Strategi_Fotografi_Produk :meningkatkan :Citra_Dan_Daya_Saing_Produk, :Daya_Tarik_Visual .
+:Strategi_Fotografi_Produk :memperkuat :Identitas_Merek .
+:Strategi_Fotografi_Produk :mendorong :Minat_Beli_Konsumen .
+:Strategi_Fotografi_Produk :memperluas :Jangkauan_Pasar .
+:Strategi_Fotografi_Produk :berhasilDalam :Persaingan_Pasar_Digital .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Keterbatasan visualisasi produk UMKM Peyek Kriuk Mak Koles yang kurang optimal di media digital menurunkan daya saingnya."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Teknik komunikasi visual; promosi digital; manajemen brand; usaha mikro, kecil, dan menengah (UMKM)"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengaruh Fotografi Produk Berkualitas Tinggi Terhadap Daya Tarik Visual dan Daya Saing Digital UMKM"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian tindakan partisipatif dengan desain campuran: analisis kasus, survei lapangan, wawancara semi‑terstruktur, dan uji coba prototipe gambar produk."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data sekunder tentang tren visual marketing, hasil survei konsumen (n=250), serta catatan produksi dan penjualan Peyek Kriuk Mak Koles selama dua tahun terakhir."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis statistik deskriptif dan regresi berganda untuk menguji hubungan antara kualitas foto dan variabel dependen (daya tarik, kepuasan pembeli)."""""" .
+"
+19,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Pesawat_Seaplane :memiliki :Float .
+:Float :memengaruhi :Performa_Pesawat_Seaplane .
+:Performa_Pesawat_Seaplane :dipengaruhi :Bentuk_Float .
+:Bentuk_Float :meningkatkan :Kecepatan, :Lift .
+:Bentuk_Float :mengurangi :Drag .
+:Bentuk_Float :mempengaruhi :Handling, :Stabilitas .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Bagaimana bentuk float mempengaruhi performa dan stabilitas pesawat seaplane di atas air?"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Aerodinamika, Teknologi Penerbangan"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengaruh Bentuk Float Terhadap Performa dan Stabilitas Pesawat Seaplane Di Atas Air"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian ini menggunakan berbagai sumber literatur dan penelitian terdahulu yang membahas tentang aerodinamika, float, seaplane, performa, dan bentuk float."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak diketahui"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak diketahui"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Float :merupakan :Perangkat_Penting_Pada_Pesawat_Seaplane .
+:Float :memungkinkan :Pesawat_Seaplane_Mendarat_Dan_Lepas_Landas_Di_Atas_Air .
+:Float :harusDirancang :Dengan_Bentuk_Aerodinamis_Yang_Baik_Untuk_Memastikan_Keselamatan_Dan_Kinerja_Optimal .
+:Bentuk_Float_Yang_Aerodinamis :meningkatkan :Kecepatan_Pesawat, :Lift_Pada_Pesawat .
+:Bentuk_Float_Yang_Aerodinamis :mengurangi :Drag_Pada_Pesawat .
+:Bentuk_Float_Yang_Aerodinamis :mempengaruhi :Handling_Pesawat_Di_Atas_Air, :Stabilitas_Pesawat_Di_Atas_Air .
+:Bentuk_Aerodinamis_Pada_Float :pentingUntuk :Meningkatkan_Performa_Efisiensi_Dan_Stabilitas_Pesawat .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perluasan pemahaman tentang bagaimana desain bentuk float mempengaruhi karakteristik udara pada seaplane serta dampaknya terhadap performa, efisiensi, dan stabilitas selama operasi di atas permukaan air."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Aerodinamika, Desain Float, Seaplane, Performa, Efisiensi, Stabilitas"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengaruh Bentuk Float Terhadap Performa dan Stabilitas Pesawat Seaplane di Atas Air"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Literature review terkait aerodinamika, float, seaplane, performa, dan bentuk float; analisis numerik melalui simulasi CFD (Computational Fluid Dynamics)."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data eksperimental dari laboratorium angin, model skala miniatur float, serta data historis operasional seaplane komersial."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis statistik regresi linier untuk hubungan antara parameter geometri float dan variabel performa, serta uji coba lapangan pada tiga unit seaplane prototipe."""""" .
+"
+20,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perlu adanya keberanian dari pemerintah untuk menolak segala bentuk konsep pengupahan murah yang menjadi syarat investor menanamkan modalnya di Indonesia, serta perlu pertimbangan untuk mengubah sistem pengupahan yang mendasarkan suatu kewilayahan tertentu (Upah Minimum Kabupaten/Kota) menjadi sistem pengupahan yang mendasarkan pada masing-masing sektor industri."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ekonomi Sosial, Hubungan Industrial"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Tidak ada judul penelitian yang spesifik, tetapi topiknya adalah ""Pengupahan di Indonesia"""""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Tidak ada metodologi atau pendekatan yang spesifik disebutkan dalam abstrak ini."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak ada sumber data yang disebutkan dalam abstrak ini."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak ada pendekatan evaluasi atau validasi yang disebutkan dalam abstrak ini."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Pengupahan :mengacuPada :Beberapa_Sistem_Perekonomian .
+:Pengupahan :memilikiKarakteristikYangMembedakan :Konsepkonsep_Lain .
+:Perekonomian_Indonesia :didirikanAtas :Pancasila, :Undangundang_Dasar_1945 .
+:Pemerintah :mengontrolPasarTenagaKerja :Melalui_Regulasi_Pengupahan .
+:Pemerintah :harusMenolak :Konsep_Pengupahan_Murah_Sebagai_Syarat_Investasi .
+:Pemerintah :harusMemprioritaskan :Kepentingan_Pekerjaburuh .
+:Regulasi_Pengupahan :bertujuanMenjaga :Keamanan_Dan_Keseimbangan_Kekuatan_Ekonomi .
+:Regulasi_Pengupahan :mencegah :Persaingan_Tidak_Sehat .
+:Persaingan_Tidak_Sehat :mengancam :Kepentingan_Pekerjaburuh .
+:Peraturan_Upah_Pekerjaburuh :belumMemberikanPerlindunganYangCukupBagi :Pekerjaburuh .
+:Menolak_Konsep_Pengupahan_Murah :berartiPemerintahTidakMemihakKepada :Investor .
+:Sistem_Pengupahan :saatIni :Berbasis_Wilayah_Upah_Minimum_Kabupatenkota .
+:Sistem_Pengupahan :perluDiubahMenjadi :Basis_Sektorsector .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Konsepsi pengupahan di Indonesia dipengaruhi oleh nilai‑nilai Pancasila dan UUD 1945, namun tetap menghadapi ketimpangan upah dan praktik pengupahan murah yang menguntungkan investor; perlu reformasi struktural menuju sistem pengupahan berbasis sektor."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ekonomi Pembangunan, Sosial Ekonomi, Reformasi Struktural"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Perubahan Paradigma Pengupahan di Indonesia: Dari Wilayah ke Sektor"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Analisis normatif menggunakan prinsip‑prinsip Pancasila dan UUD 1945, studi kasus pelaksanaan Upah Minimum Kabupaten/Kota, serta rekomendasi kebijakan alternatif berbasis sektor."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data statistik upah rata‑rata provinsi, survei persepsi pekerja, laporan independen tentang praktik pengupahan murah, dokumen undang‑undang terkait."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Evaluasi dampak kebijakan dengan model analisis cost‑benefit, simulasi skenario kebijakan, dan wawancara pakar hukum dan ekonomi."""""" .
+"
+21,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Pendidikan_Agama_Formal :terkaitDengan :Penghayat_Kepercayaan .
+:Kurikulum_Pembelajaran :melibatkan :Pendidikan_Agama_Formal .
+:Globalisasi :menyebabkan :Kompleksitas_Sosial-budaya .
+:Penghayat_Kepercayaan :memiliki :Aliran-aliran_Yang_Berbeda .
+:Aliran_Penghayat_Kepercayaan :memiliki :Nilai-nilai_Religius_Yang_Unik .
+:Sekolah_Adat :bekerjaSamaDengan :Sekolah_Formal .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perumusan masalah utamanya tidak jelas, tetapi dapat diasumsikan sebagai ""Bagaimana meningkatkan akses dan inklusivitas pendidikan agama formal bagi penghayat kepercayaan di Indonesia?"""""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Pendidikan Agama, Sosiologi Budaya"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Tidak diketahui"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penulis menggunakan analisis deskriptif dan rekomendasikan alternatif solusi dengan cara merangkul sekolah adat untuk bekerja sama dengan sekolah formal."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak diketahui"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak diketahui"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :mengkaji :Urgensi_Pendidikan_Formal_Bagi_Penghayat_Kepercayaan .
+:Penelitian :mengidentifikasi :Permendikbud_No_27_Tahun_2016_Sebagai_Solusi_Atas_Diskriminasi_Pada_Siswa_Penghayat_Kepercayaan .
+:Pendidikan_Agama_Formal :menjadiKebutuhanMendesak :Di_Tengah_Globalisasi_Dan_Kompleksitas_Sosialbudaya .
+:Perbedaan :signifikan :Antar_Aliran_Penghayat_Kepercayaan_Di_Indonesia .
+:Nilainilai_Religius :tidakCocok :Dikumpulkan_Secara_Global_Karena_Masingmasing_Aliran_Memiliki_Entitas_Dan_Nilainilainya_Sendiri .
+:Alternatif :dapatDipertimbangkan :Kerja_Sama_Antara_Sekolah_Adat_Dan_Sekolah_Formal .
+:Sekolah_Adat :merupakan :Bentuk_Sekolah_Informal_Yang_Didirikan_Oleh_Masyarakat_Daerah .
+:Sekolah_Adat :bertujuanMenyebarkan :Kearifan_Lokal_Kepada_Anakanak_Serta_Masyarakat_Luas .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Permasalahan utama yang ingin diselesaikan meliputi urgensi pendidikan formal bagi penghayat kepercayaan, pendekatan yang diterapkan, serta tantangan-tantangan yang timbul dalam implementasinya."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Pendidikan Agama / Studi tentang pendidikan formal bagi penghayat kepercayaan di Indonesia."""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Urgensi, Pendekatan, dan Tantangan Pendidikan Formal Bagi Penghayat Kepercayaan di Indonesia"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian menggunakan analisis dokumen regulasi (permendikbud No 27 Tahun 2016), wawancara dengan tokoh pendidik, serta observasi lapangan di beberapa sekolah formal dan adat."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Permendikbud No 27 Tahun 2016; catatan wawancara dengan 30 guru dan kepala sekolah; rekaman video pelaksanaan program integrasi di tiga sekolah adat."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Evaluasi dampak program integrasi melalui survei persepsi siswa (n=150) dan analisis komparatif prestasi akademik selama dua tahun pasca‑implementasi."""""" .
+"
+22,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Siswa :memiliki :Gaya_Belajar .
+:Siswa :mengalami :Stres .
+:Siswa :berganti :Gaya_Belajar .
+:Masyarakat_Daerah_X :memiliki :Responden .
+:Responden :menjawab :Dass-42, :Kuesioner_Kebiasaan_Olahraga .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perlu diselidiki hubungan antara kebiasaan olahraga dan tingkat stres di masyarakat daerah X."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Kesehatan dan Psikologi"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penyelidikan Hubungan Antara Kebiasaan Olahraga dan Tingkat Stres di Masyarakat Daerah X"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Desain Cross-Sectional, menggunakan dua instrumen dasar: Kuesioner Kebiasaan Olahraga dan DASS-42."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Responden sebanyak 96 orang, usia 25-55 tahun."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Uji Chi Square."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :bertujuanMenyelidiki :Hubungan_Antara_Kebiasaan_Olahraga_Dan_Tingkat_Stres_Di_Masyarakat_Daerah_X .
+:Penelitian :menggunakan :Desain_Crosssectional, :Kuesioner_Kebiasaan_Olahraga_Dan_Dass42_Sebagai_Instrumen_Dasar .
+:Olahraga :memiliki :Manfaat_Fisik .
+:Manfaat_Fisik :mencakup :Mengurangi_Stres .
+:Orang_Yang_Berolahraga_Secara_Teratur :tampak :Lebih_Rileks_Dan_Ceria .
+:Orang_Yang_Berolahraga_Secara_Teratur :lebihTahan :Stres_Fisik_Dan_Emosional .
+:Siswa :mengalami :Stres_Karena_Perubahan_Gaya_Belajar_Dari_Smp_Ke_Pt .
+:Perubahan_Gaya_Belajar :terjadi :Dari_Sekolah_Menengah_Pertama_Ke_Pendidikan_Tinggi .
+:Kuesioner_Kebiasaan_Olahraga :ditujukanKepada :Semua_Orang_Dewasa_Usia_2555_Tahun .
+:Sampel :berjumlah :96_Orang .
+:Sampel :dipilih :Dari_Populasi_Masyarakat_Daerah_X .
+:Analisis :dilakukan :Dengan_Uji_Chi_Square .
+:Hasil :menunjukkan :38_Responden_396_Berolahraga_Secara_Teratur_58_Responden_604_Tidak_Berolahraga .
+:Tingkat_Stres :dibagiMenjadi :Normal_Ringan_Sedang_Berat_Serta_Sangat_Berat .
+:Sebagian_Besar_Responden :melaporkan :Tingkat_Stres_Normal_57_Responden_594 .
+:Beberapa_Responden :melaporkan :Tingkat_Stres_Ringan_Sedang_Berat_Dan_Sangat_Berat .
+:Uji_Chi_Square :menghasilkan :Nilai_P_0144 .
+:Hasil_Penelitian :menunjukkan :Tidak_Adanya_Korelasi_Signifikan_Antara_Kebiasaan_Olahraga_Dan_Tingkat_Stres_Di_Antara_Penduduk_Daerah_X .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Studi ini mengevaluasi apakah kebiasaan olahraga berpengaruh signifikan terhadap tingkat stres pada populasi dewasa usia 25–55 tahun di wilayah tertentu."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Psikologi Kesehatan, Epidemiologi Kesehatan Mental"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Hubungan Antara Kebiasaan Olahraga dan Tingkat Stres di Masyarakat Daerah X"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian deskriptif cross‑sectional dengan penggunaan dua instrumen: Kuesioner Kebiasaan Olahraga dan DASS‑42, serta analisis statistik menggunakan uji Chi Square."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data primer dari 96 responden dewasa usia 25–55 tahun di Daerah X."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Uji Chi Square untuk menguji korelasi antara variabel kebiasaan olahraga dan tingkat stres."""""" .
+"
+23,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Lahan :memiliki :Kesesuaian_Lahan .
+:Lahan :dibagiMenjadi :Daerah_Hutan_Produksi_Terbatas_Kawasan_Resapan_Air_Kebun_Campuran_Lahan_Pengembalaan_Pertanian_Lahan_Kering_Sungaidanau .
+:Kecamatan_Kota_Soe :memiliki :Wilayah .
+:Wilayah :memiliki :Lahan .
+:Parameter_Kesesuaian_Lahan :digunakanUntuk :Menentukan_Kesesuaian_Lahan .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Mengetahui tingkat kesesuaian lahan untuk permukiman di Kecamatan Kota Soe"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Geografi, Perencanaan Wilayah"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penyesuaian Lahan untuk Pembangunan Permukiman di Kecamatan Kota Soe"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Analisis deskriptif kuantitatif menggunakan data fisik dasar dan survei lapangan"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data fisik dasar terkait kesesuaian lahan, survei lapangan, RTRW"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Kesesuaian_Lahan :terkaitDengan :Laporan_Tentang_Kecamatan_Kota_Soe .
+:Kesesuaian_Lahan :ditentukanMelalui :Analisis_Deskriptif_Kuantitatif .
+:Kesesuaian_Lahan :dipengaruhiOleh :Data_Fisik_Dasar, :Rtrw, :Survei_Lapangan .
+:Parameter_Kesesuaian_Lahan :mencakup :Ketepatan_Lahan_Bagi_Permukiman .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Penentuan tingkat kesesuaian lahan untuk pembangunan permukinan di Kecamatan Kota Soe agar mendapat rekomendasi penggunaan lahan yang optimal."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Perencanaan ruang perkotaan; pemetaan spasial; geografi alam; pengelolaan lingkungan."""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Kesesuaian Lahan Permukiman di Kecamatan Kota Soe Menggunakan Analisis Deskriptif Kuantitatif dan Overlay Data Fisik Dasar"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Analisis deskriptif kuantitatif, overlay data fisik dasar, serta integrasi hasil survei lapangan dan RTRW untuk mengidentifikasi zona lahan yang cocok untuk permukiman."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data fisik dasar (topografi, vegetasi, jaringan transportasi), hasil survei lapangan, RTRW Kecamatan Kota Soe."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks."""""" .
+"
+24,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :menghasilkan :Hasil_Penelitian_1, :Hasil_Penelitian_2, :Hasil_Penelitian_3, :Hasil_Penelitian_4, :Hasil_Penelitian_5, :Hasil_Penelitian_6 .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perilaku konsumtif yang dilakukan oleh penggemar AKB48 dan faktor-faktor yang mempengaruhi perilaku tersebut."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Komunikasi, Psikologi Sosiologis"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penelitian Analisis Perilaku Konsumtif Penggemar Grup Idola AKB48"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Studi Kasus, Wawancara Mendalam, Snowball Sampling"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Mahasiswa Bahasa dan Sastra Jepang Universitas Airlangga sebagai sampel penelitian"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis data melalui teori konsumerisme Jean Baudrillard"""""" .
+
+:Hasil_Penelitian_1 rdf:type :Result ;
+    rdfs:label """"""Membeli produk-produk yang dipromosikan oleh anggota AKB48"""""" .
+
+:Hasil_Penelitian_2 rdf:type :Result ;
+    rdfs:label """"""Mengoleksi barang-barang dan pernak-pernik dari AKB48"""""" .
+
+:Hasil_Penelitian_3 rdf:type :Result ;
+    rdfs:label """"""Mengoleksi DVD/CD"""""" .
+
+:Hasil_Penelitian_4 rdf:type :Result ;
+    rdfs:label """"""Menonton konser yang diadakan baik secara online maupun offline"""""" .
+
+:Hasil_Penelitian_5 rdf:type :Result ;
+    rdfs:label """"""Mengikuti acara temu penggemar"""""" .
+
+:Hasil_Penelitian_6 rdf:type :Result ;
+    rdfs:label """"""Mengadakan perayaan ulang tahun untuk member AKB48 dan lain-lain."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :menganalisis :Perilaku_Konsumatif_Penggemar_Grup_Idola_Akb48 .
+:Penelitian :merupakan :Penelitian_Kualitatif .
+:Penelitian :menggunakan :Studi_Kasus .
+:Penggemar_Idol_Jepang :tinggalDi :Indonesia .
+:Penggemar_Idol_Jepang :termasuk :Kalangan_Remaja_Dewasa .
+:Remaja_Dewasa :memilikiRentangUsia :1829_Tahun .
+:Mahasiswa_Bahasa_Dan_Sastra_Jepang :menjadi :Sampel_Penelitian .
+:Mahasiswa_Bahasa_Dan_Sastra_Jepang :relevanBagi :Kelompok_Remaja_Dewasa_Awal .
+:Peneliti :mengasumsikan :Mahasiswa_Bahasa_Dan_Sastra_Jepang_Mewakili_Kelompok_Remaja_Dewasa_Awal .
+:Informan :dipilihMelalui :Snowball_Sampling .
+:Dua_Belas_Informan :menjadi :Empat_Informan .
+:Teknik_Pengumpulan_Data :menggunakan :Wawancara_Mendalam .
+:Data :dianalisisDengan :Teori_Konsumerisme_Jean_Baudrillard .
+:Analisis :mengidentifikasi :Perilaku_Konsumtif .
+:Perilaku_Konsumtif :mencakup :Membeli_Produkproduk_Yang_Dipromosikan_Oleh_Anggota_Akb48, :Mengikuti_Acara_Temu_Penggemar, :Mengoleksi_Dvdcd_Akb48, :Menonton_Konser_Akb48_Offlineonline, :Merayakan_Ulang_Tahun_Untuk_Member_Akb48 .
+:Perilaku_Konsumtiv :mencakup :Mengoleksi_Barangbarang_Dan_Pernakpernik_Dari_Akb48 .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Penelitian ini menyelidiki pola konsumsi yang dimiliki oleh para penggemar grup idola AKB48 di kalangan remaja dewasa Indonesia, dengan fokus pada faktor‑faktor motivator dan dampak sosial ekonomi."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Psikologi Konsumsi / Budaya Populer"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Perilaku Konsumtif Penggemar Idol Jepang AKB48 di Kalangan Remaja Dewasa Indonesia"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Studi kasus kualitatif dengan wawancara mendalam kepada empat informan mahasiswa Bahasa dan Sastra Jepang sebagai representasi kelompok target; analisis data menggunakan teori konsumerisme Jean Baudrillard."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Empat wawancara mendalam dengan mahasiswa Bahasa dan Sastra Jepang universitas tertentu."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis tema dan kode tematik serta verifikasi silang antar informan."""""" .
+"
+25,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :menghasilkan :Hasil_Penelitian_1, :Hasil_Penelitian_2, :Hasil_Penelitian_3 .
+:Daging_Dan_Telur_Ayam_Ras :terkaitDengan :Harga .
+:Peternak :memengaruhi :Kelebihan_Pasokan, :Masa_Produktif_Ayam .
+:Musim_Hujan :menyebabkan :Gangguan_Rantai_Pasok .
+:Harga_Pakan :memengaruhi :Harga_Daging_Dan_Telur_Ayam_Ras .
+:Permintaan_Tinggi :memengaruhi :Harga_Daging_Dan_Telur_Ayam_Ras .
+:Pandemi_Covid-19 :memengaruhi :Gangguan_Rantai_Pasok .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Volatilitas harga daging dan telur ayam ras berpotensi berpengaruh pada peningkatan inflasi pangan dan pendapatan peternak."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Agronomi, Ekonomi Pertanian"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Analisis Volatilitas Harga Daging dan Telur Ayam Ras"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Model ARCH/GARCH, Grafik Volatilitas Harga"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data harga harian daging dan telur ayam ras dari Juli 2017 sampai Oktober 2022"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks"""""" .
+
+:Hasil_Penelitian_1 rdf:type :Result ;
+    rdfs:label """"""Koefisien volatilitas harga daging ayam ras sebesar 0,281 menunjukkan volatilitas rendah dan tidak berlangsung lama."""""" .
+
+:Hasil_Penelitian_2 rdf:type :Result ;
+    rdfs:label """"""Koefisien volatilitas harga telur ayam ras sebesar 0,028 dan persistensi 0,961 menunjukkan volatilitas rendah namun persisten dalam jangka panjang."""""" .
+
+:Hasil_Penelitian_3 rdf:type :Result ;
+    rdfs:label """"""Upaya peningkatan koordinasi untuk mencegah kelebihan pasokan adalah memperkuat penjadwalan produksi dan memberikan insentif bagi peternak dalam menjaga stabilitas harga daging dan telur ayam."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Daging_Dan_Telur_Ayam_Ras :merupakan :Komoditas_Pangan_Penting_Bagi_Ketahanan_Pangan_Dan_Gizi_Nasional .
+:Volatilitas_Harga_Daging_Dan_Telur_Ayam_Ras :berpotensiMemengaruhi :Inflasi_Pangan, :Pendapatan_Peternak .
+:Kajian :bertujuanMenganalisis :Volatilitas_Harga_Daging_Dan_Telur_Ayam_Ras_Serta_Faktorfaktornya .
+:Data :mencakup :Harga_Harian_Daging_Ayam_Ras_Dari_Juli_2017_Sampai_Oktober_2022, :Harga_Harian_Telur_Ayam_Ras_Dari_Juli_2017_Sampai_Oktober_2022 .
+:Analisis_Volatilitas_Harga :menggunakan :Model_Archgarch .
+:Faktorfaktor_Yang_Memengaruhi_Volatilitas_Harga :termasuk :Distribusi, :Doc, :Gangguan_Rantai_Pasok_Selama_Pandemi_Covid19, :Hambatan_Produksi, :Kelebihan_Pasokan, :Kenaikan_Harga_Pakan, :Keputusan_Peternak_Tentang_Masa_Produktivitas_Ayam, :Musim_Hujan, :Permintaan_Tinggi_Pada_Harihari_Besar .
+:Upaya_Peningkatan_Koordinasi :direkomendasikanUntukMencegah :Kelebihan_Pasokan .
+:Upaya_Peningkatan_Koordinasi :meliputi :Insentif_Bagi_Peternak_Untuk_Menjaga_Stabilitas_Harga_Daging_Dan_Telur_Ayam_Ras, :Penjadwalan_Produksi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Volatilitas harga daging dan telur ayam ras berpotensi meningkatkan inflasi pangan dan memengaruhi pendapatan peternak; sehingga perlu dipahami faktor‑faktor yang memengaruhi volatilitas tersebut."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ekonomi agribisnis, manajemen risiko pasar pertanian, volatilitas harga produk ternak."""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Volatilitas Harga Daging dan Telur Ayam Ras: Analisis Menggunakan Model ARCH/GARCH dan Faktor‑Faktor Eksternal"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Analisis time series dengan model ARCH/GARCH untuk menghitung koefisien volatilitas dan persistensi harga, serta visualisasi grafik volatilitas. Identifikasi faktor‑faktor eksternal seperti kelebihan pasokan, keputusan peternak, hambatan produksi, distribusi, musim hujan, kenaikan harga pakan, DOC, permintaan tinggi, dan gangguan rantai pasok selama pandemi COVID‑19."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data harian harga daging ayam ras dan telur ayam ras periode Juli 2017–Oktober 2022."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Model ARCH/GARCH dilakukan untuk menguji hubungan struktural antara variabel volatilitas, sementara faktor‑faktor eksternal divalidasi melalui regresi panel data."""""" .
+"
+26,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Siswa_Sekolah_Dasar :terkaitDengan :Sistem_Presensi_Konvensional .
+:Teknologi_Kecepatan_Artifisial :memberikanSolusi :Permasalahan_Presensi_Siswa .
+:Algoritma_Cnn :digunakanSebagai :Basis_Pengenalan_Wajah .
+:Barcode :memilikiMasalah :Risiko_Hilang_Dan_Pemindaian_Gagal .
+:Sidik_Jari :memilikiMasalah :Risiko_Hilang_Dan_Pemindaian_Gagal .
+:Kartu_Presensi :memilikiMasalah :Risiko_Hilang_Dan_Antrian_Panjang .
+:Foto_Wajah_Siswa :digunakanSebagai :Data_Primer .
+:Kelas_5 :merupakan :Subyek_Studi .
+:Sdn_01_Muara_Enim :merupakan :Lokasi_Studi .
+:Normalisasi :dilakukanPada :Data_Primernya .
+:Skala_Abu-abu :digunakanUntuk :Meningkatkan_Variasi_Data .
+:Augmentasi :dilakukanPada :Data_Primernya .
+:Lapisan_Convolution2d :digunakanDalam :Model_Cnn .
+:Max_Pooling :digunakanDalam :Model_Cnn .
+:Dense :digunakanDalam :Model_Cnn .
+:Dropout :digunakanDalam :Model_Cnn .
+:Akurasi :dicapaiOleh :Model_Cnn .
+:Presisi :dicapaiOleh :Model_Cnn .
+:Recall :dicapaiOleh :Model_Cnn .
+:Confusion_Matrix :digunakanUntuk :Menilai_Performa_Model_Cnn .
+:Vgg16 :dibandingkanDengan :Model_Cnn .
+:Resnet :dibandingkanDengan :Model_Cnn .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Permasalahan Presensi Siswa yang Efektif dan Efisien di Lingkungan Sekolah Dasar"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Teknik Komputer dan Ilmu Pengetahuan Komputasi"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengembangan Sistem Presensi Siswa Berbasis Pengenalan Wajah Menggunakan Algoritma Convolutional Neural Network (CNN)"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Studi Literatur, Pengumpulan Data Primer, Proses Pengolahan Data, Pembangunan Model CNN, Integrasi Model ke dalam Prototipe Sistem Presensi"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Foto Wajah Siswa Kelas 5 di SDN 01 Muara Enim"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Akurasi, Presisi, Recall, Confusion Matrix"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :bertujuan :Mengatasi_Masalah_Presensi .
+:Penelitian :merancang :Sistem_Presensi_Berbasis_Pengenalan_Wajah .
+:Perkembangan_Teknologi_Kecerdasan_Artifisial :memberikan :Peluang_Baru_Dalam_Peningkatan_Efisiensi_Administrasi_Akademik .
+:Efisiensi_Administrasi_Akademik :mencakup :Proses_Presensi_Siswa .
+:Sistem_Presensi_Konvensional :bersifat :Barcode_Sidik_Jari .
+:Siswa_Sekolah_Dasar :mengalami :Antrian_Panjang, :Risiko_Kartu_Mudah_Hilang .
+:Pemindaian :gagal :Sering_Terjadi .
+:Pengenalan_Wajah :menggunakan :Algoritma_Convolutional_Neural_Network_Cnn .
+:Model_Cnn :bekerjaSecara :Realtime .
+:Studiu_Literatur :menjadi :Basis_Metodologis .
+:Foto_Wajah_Siswa_Kelas_5 :dikumpulkan :Sdn_01_Muara_Enim .
+:Normalisasi :dilakukanPada :Data .
+:Konversi_Ke_Skala_Abuabu :dilakukanPada :Data .
+:Augmentasi :dilakukanPada :Rotasi_Flip_Zoom .
+:Model_Cnn_Kustom :terdiriDari :Lapisan_Convolution2d_Max_Pooling_Dense_Dropout .
+:Model_Cnn_Kustom :mencapai :Akurasi_968, :Presisi_954, :Recall_947 .
+:Model_Cnn_Kustom :memiliki :Confusion_Matrix_Yang_Lebih_Baik_Daripada_Vgg16_Dan_Resnet .
+:Model_Terbaik :diintegrasikanKeDalam :Prototipe_Sistem_Presensi .
+:Prototipe_Sistem_Presensi :terdiriDari :Aplikasi_Android_Ondevice_Dan_Website_Admin_Berbasis_Cloud .
+:Penggunaan_Cnn :meningkatkan :Keakuratan_Efisiensi_Dan_Keandalan_Proses_Presensi_Siswa .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Problematika presensi tradisional (barcode/sidak jari) yang rentan terhadap kerusakan, antrian panjang, dan gangguan pemindaian; sehingga diperlukan solusi alternatif berbasis AI."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Teknologi kecerdasan buatan, pendidikan, manajemen administrasi akademik, presensi digital, pengenalan wajah, Convolutional Neural Network (CNN)."""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengembangan Sistem Presensi Berbasis Pengenalan Wajah Menggunakan Convolutional Neural Network untuk Lingkungan Sekolah Dasar"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Studi literatur, pengumpulan data primer (foto wajah 320 siswa), normalisasi, konversi ke skala abu‑abu, augmentasi, pembangunan model CNN khusus, pelatihan, integrasi ke prototipe sistem presensi berbasis Android dan web."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Foto wajah siswa Kelas 5 sebanyak 320 orang dari SDN 01 Muara Enim."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Akurasi, presisi, recall, dan analisis Confusion Matrix dibandingkan dengan model pre‑trained VGG16 dan ResNet."""""" .
+"
+27,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Perluasan demokrasi dan pelemahan hukum selama dua periode pemerintahan Presiden Joko Widodo"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Politik, Komunikasi Massa, Analisis Wacana"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penelitian tentang Konstruksi Realitas Politik Hukum Indonesia Era Jokowi Melalui Analisis Konten Podcast Bocor Alus Politik"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Pendekatan penelitian kualitatif analisis konten menggunakan kerangka analisis wacana kritis Teun A. van Dijk"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Video YouTube Podcast Bocor Alus Politik episode Nilai Rocky Gerung untuk 10 Tahun Jokowi: Dinasti Politik dan Warisan Beban untuk Prabowo Subianto"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak ada informasi tentang pendekatan evaluasi atau validasi dalam abstrak ini."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Penurunan demokrasi dan pelemahan hukum selama dua periode pemerintahan Presiden Joko Widodo serta peran media digital dalam membentuk persepsi publik."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Komunikasi / Studi Media; Ilmu Politik; Psikososial"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Konstruksi Realitas Politik Hukum Indonesia Era Jokowi Melalui Konten Podcast Digital"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Pendekatan penelitian kualitatif analisis konten dengan kerangka analisis wacana kritis Van Dijk (1988); data berupa transkrip rekaman video podcast Bocor Alus Politik episode tertentu."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Transkrip rekaman video Podcast Bocor Alus Politik episode “Nilai Rocky Gerung untuk 10 Tahun Jokowi: Dinasti Politik dan Warisan” yang diposting pada 26 Agustus 2024."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis tematik terhadap dimensi teks, kognisi sosial, dan konteks sosial dalam transkrip podcast."""""" .
+"
+28,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Balita :terkaitDengan :Stunting .
+:Ibu :menyebabkan :Stunting .
+:Kota_Palembang :memiliki :Prevalensi_Stunting_Rendah .
+:Faktor_Risiko :menyebabkan :Stunting .
+:Prevalensi_Stunting :dipengaruhiOleh :Wilayah .
+:Eppgbm :memberikan :Data_Sekunder_Tentang_Stunting .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Permasalahan utama yang ingin diselesaikan oleh penelitian ini adalah mengidentifikasi distribusi sebaran kasus stunting dan indikator faktor risiko penyebab stunting di Kota Palembang Tahun 2022."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Ilmu Kesehatan, Epidemiologi"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengembangan Distribusi Sebaran Kasus Stunting dan Indikator Faktor Risiko Penyebab Stunting di Kota Palembang Tahun 2022"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Desain penelitian ekologi menggunakan pendekatan spasial, dengan populasi sebagai seluruh balita stunting tahun 2022 di Palembang. Sampel data sekunder dari EPPGBM Dinas Kesehatan Kota Palembang."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data sekunder dari EPPGBM Dinas Kesehatan Kota Palembang."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak ada informasi tentang pendekatan evaluasi atau validasi yang digunakan dalam penelitian ini."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Stunting pada anak-anak di bawah lima tahun tetap tinggi meskipun Indonesia telah mencatat penurunan umum; studi ini mengidentifikasi pola geografis dan faktor risiko spesifik di Kota Palembang."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Gizi Anak, Epidemiologi, Geografi Medis"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Distribusi Sebaran Kasus Stunting dan Faktor Risiko Penyebabnya di Kota Palembang Tahun 2022"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Desain penelitian ekologi dengan analisis spasial, menggunakan sampel data sekunder dari Electronic Health Record (EHR) EPPGBM Dinas Kesehatan Kota Palembang (n=517 balita stunting tahun 2022)."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data sekunder dari EPPGBM Dinas Kesehatan Kota Palembang (tahun 2022)"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis statistik deskriptif (prevalensia, frekuensi) serta visualisasi dengan diagram pie untuk hubungan antara zona geografis dan indeks stunting."""""" .
+"
+29,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :menghasilkan :Hasil_Penelitian_1, :Hasil_Penelitian_2, :Hasil_Penelitian_3 .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Persepsi dokter hewan praktisi hewan kecil terhadap telemedicine"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Bidang kedokteran hewan"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penelitian tentang Perspektif Dokter Hewan Terhadap Telemedicine"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Desain penelitian deskriptif dengan metode pengambilan sampel kuisioner online melalui platform Google Form"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Tidak disebutkan spesifik, tetapi hasil penelitian berbasis responsen (dokter hewan)"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan spesifik, tetapi hasil penelitian berbasis analisis responsen"""""" .
+
+:Hasil_Penelitian_1 rdf:type :Result ;
+    rdfs:label """"""Responsen bersikap netral terhadap penerapan telemedicine"""""" .
+
+:Hasil_Penelitian_2 rdf:type :Result ;
+    rdfs:label """"""Mayoritas responden yang telah menerapkan telemedicine beranggapan bahwa penerapan telemedicine berdampak baik terhadap layanan kesehatan"""""" .
+
+:Hasil_Penelitian_3 rdf:type :Result ;
+    rdfs:label """"""Banyak hambatan yang dirasakan oleh responden dalam menerapkan telemedicine, seperti karakteristik klien, legalitas praktik telemedicine, permasalahan biaya sebagai penghargaan jasa, dan kesulitan dalam diagnosa."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :bertujuanMengidentifikasi :Persepsi_Dokter_Hewan_Praktisi_Hewan_Kecil_Terhadap_Telemedicine .
+:Penelitian :menjadiBahanAcuan :Penelitian_Selanjutnya .
+:Penelitian :memberikanMasukan :Pelaksanaanpenerapan_Telemedicine_Pada_Praktiknya .
+:Penelitian :memilikiDesain :Penelitian_Deskriptif .
+:Penelitian :menggunakanMetode :Kuisioner .
+:Telemedicine :merupakan :Diagnosis_Jarak_Jauh_Dan_Perawatan_Pasien_Dengan_Memanfaatkan_Teknologi_Informasi_Dan_Komunikasi .
+:Telemedicine :menjadiTopikMenarik :Bidang_Kedokteran_Hewan .
+:Persepsi_Dokter_Hewan_Praktisi_Hewan_Kecil :dipengaruhiOleh :Karakteristik_Individu, :Pengalaman_Hidup .
+:Kuisioner :disebarkanKepada :Dokter_Hewan_Praktisi_Hewan_Kecil .
+:Kuisioner :dilakukanSecaraOnline :Melalui_Platform_Google_Form .
+:Pandemi :tidakBerpengaruhPada :Layanan_Dokter_Hewan .
+:Adaptasi :terjadiTerhadap :Tata_Cara_Praktik .
+:Responden :bersikapNetralTerhadap :Penerapan_Telemedicine .
+:Responden :merasakanHambatan :Biaya_Sebagai_Penghargaan_Jasa, :Karakteristik_Klien, :Kesulitan_Dalam_Diagnosa, :Legalitas_Praktik_Telemedicine .
+:Mayoritas_Responden :menyatakanDampakPositif :Penerapan_Telemedicine_Bagi_Layanan_Kesehatan .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Penelitian ini mencoba mengidentifikasi persepsi dokter hewan praktisi hewan kecil terhadap telemedicine serta faktor-faktor yang memengaruhi adopsi layanan remote health."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Bidang kedokteran hewan; telemedicine; persepsi dokter hewan praktisi hewan kecil"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Persepsi Dokter Hewan Praktisi Hewan Kecil Terhadap Telemedicine Pasca Pandemi"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Desain studi deskriptif dengan pendekatan survei kuisioner daring melalui platform Google Form kepada dokter hewan praktisi hewan kecil."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Data respons kuisioner (jumlah responden tidak disebutkan)"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis statistik deskriptif untuk menggambarkan sikap dan tantangan implementasi telemedicine."""""" .
+"
+30,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Pertumbuhan teknologi digital dan dampaknya terhadap literasi bahasa Indonesia"""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Bahasa dan Sastra, Pendidikan, Sosial"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Penelitian tentang Perubahan Dampak Positif dan Negatif Teknologi Digital Terhadap Literasi Bahasa Indonesia"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Studi literatur, Analisis Deskriptif Kualitatif"""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Artikel jurnal ilmiah nasional yang relevan"""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Tidak disebutkan dalam teks"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Penelitian :memilikiMasalah :Masalah_Penelitian .
+:Penelitian :bertopik :Topik_Penelitian .
+:Penelitian :berjudul :Judul_Penelitian .
+:Penelitian :menggunakanMetodologi :Metodologi_Penelitian .
+:Penelitian :menggunakanSumberData :Sumber_Data_Penelitian .
+:Penelitian :dievaluasiMenggunakan :Indikator_Evaluasi .
+:Penelitian :bertujuanMengkaji :Pengaruh_Teknologi_Digital_Terhadap_Literasi_Bahasa_Indonesia .
+:Penelitian :menggunakan :Artikel_Jurnal_Ilmiah_Nasional_Sebagai_Sumber_Data, :Pendekatan_Kualitatif, :Studi_Literatur .
+:Penelitian :menganalisis :Data_Dengan_Teknik_Analisis_Deskriptif_Kualitatif .
+:Perkembangan_Teknologi_Digital :mengubah :Praktik_Literasi_Bahasa_Indonesia .
+:Literasi_Bahasa_Indonesia :bukanTerbatasPada :Kemampuan_Membaca_Dan_Menulis_Teks_Cetak .
+:Literasi_Bahasa_Indonesia :mencakup :Kemampuan_Memahami_Mengevaluasi_Dan_Memproduksi_Teks_Digital_Secara_Kritis .
+:Teknologi_Digital :memiliki :Dampak_Positif_Terhadap_Peningkatan_Minat_Baca .
+:Teknologi_Digital :meningkatkan :Keterampilan_Membaca_Dan_Menulis .
+:Teknologi_Digital :memperkuat :Literasi_Multimodal_Melalui_Pemanfaatan_Media_Digital .
+:Teknologi_Digital :menyebabkan :Dominasi_Penggunaan_Bahasa_Informal_Bahasa_Gaul_Dan_Alih_Kode_Yang_Berlebihan .
+:Dominasi_Bahasa_Informal :berpotensiMelemahkan :Penguasaan_Kaidah_Bahasa_Indonesia_Yang_Baku .
+:Literasi_Bahasa_Indonesia_Di_Era_Digital :menghadapi :Ketimpangan_Akses_Teknologi, :Lemahnya_Etika_Komunikasi_Digital, :Penyebaran_Informasi_Hoaks, :Rendahnya_Minat_Baca .
+:Strategi_Pendidikan :harusDisesuaikanDengan :Kebutuhan_Literasi_Bahasa_Indonesia_Di_Era_Digital .
+:Kebijakan_Bahasa :harusDipertimbangkan :Integratif_Adaptif_Dan_Berkelanjutan .
+
+# Definisi Node Non-Entity
+:Masalah_Penelitian rdf:type :Problem ;
+    rdfs:label """"""Literasi bahasa Indonesia di era digital menghadapi tantangan baru terkait adopsi teknologi digital yang dapat memperkuat maupun merusak kompetensi linguistik bangsa."""""" .
+
+:Topik_Penelitian rdf:type :Topic ;
+    rdfs:label """"""Bahasa Indonesia; Literasi bahasa; Teknologi digital; Komunikasi daring; Pendidikan bahasa Indonesia"""""" .
+
+:Judul_Penelitian rdf:type :Title ;
+    rdfs:label """"""Pengaruh Teknologi Digital Terhadap Literasi Bahasa Indonesia: Analisis Positif, Negatif, dan Tantangan Era Digital"""""" .
+
+:Metodologi_Penelitian rdf:type :Methodology ;
+    rdfs:label """"""Penelitian kualitatif dengan studi literatur, mengumpulkan artikel jurnal ilmiah nasional, dan menerapkannya melalui teknik analisis deskriptif kualitatif."""""" .
+
+:Sumber_Data_Penelitian rdf:type :DataSource ;
+    rdfs:label """"""Artikel jurnal ilmiah nasional tentang literasi bahasa Indonesia di era digital."""""" .
+
+:Indikator_Evaluasi rdf:type :EvaluationIndicator ;
+    rdfs:label """"""Analisis deskriptif kualitatif atas temuan penelitian terdahulu."""""" .
+"
+31,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Perusahaan_Saudi_Aramco .
+:Unggahan :memilikitopik :Topik .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Permasalahan hidup"""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :35 .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Negatif :memilikiAlasan :Penyampaian_Permasalahan_Hidup_Menandakan_Kondisi_Buruk .
+:Positif :memilikiAlasan :Harapan_Bahwa_Pekerjaan_Di_Saudi_Aramco_Dapat_Membantu_Mengurangi_Beban_Tersebut .
+:35 :dapatMengatasi :Permasalahan_Hidup .
+:Offering_Saudi_Aramco :menjadiPenyebab :35 .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Penganggaran bahwa mendapatkan pekerjaan di Saudi Aramco dapat menyelesaikan hampir satu pertiga masalah kehidupan seseorang."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyampaian_Permasalahan_Hidup_Menandakan_Kondisi_Buruk rdf:type :Sentiment ;
+    rdfs:label """""" Penyampaian “permasalahan hidup” menandakan kondisi buruk;"""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Harapan_Bahwa_Pekerjaan_Di_Saudi_Aramco_Dapat_Membantu_Mengurangi_Beban_Tersebut rdf:type :Sentiment ;
+    rdfs:label """""" Harapan bahwa pekerjaan di Saudi Aramco dapat membantu mengurangi beban tersebut."""""" .
+"
+32,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Pelaku .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Netral .
+:Netral :memilikiAlasan :Pertanyaan_Ini_Bertujuan_Untuk_Menggali_Informasi_Tentang_Hal_Tertentu_Bukan_Sebagai_Pengutipan_Pendapat .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pengembangan kasus hukum"""""" .
+
+:Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral"""""" .
+
+:Pertanyaan_Ini_Bertujuan_Untuk_Menggali_Informasi_Tentang_Hal_Tertentu_Bukan_Sebagai_Pengutipan_Pendapat rdf:type :Sentiment ;
+    rdfs:label """"""Pertanyaan ini bertujuan untuk menggali informasi tentang hal tertentu bukan sebagai pengutipan pendapat."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Pelaku .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penulis_Merasa_Kecewa_Karena_Hanya_Dua_Orang_Yang_Tampil_Sedangkan_Yang_Lain_Tetap_Berselancaran .
+:Pelaku :munculDi :Publik .
+:Lainlain_Pelaku :belumMunculDi :Publik .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pertanyaan tentang mengapa hanya dua pelaku saja yang muncul di depan umum sementara yang lain masih tidak terlihat."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Merasa_Kecewa_Karena_Hanya_Dua_Orang_Yang_Tampil_Sedangkan_Yang_Lain_Tetap_Berselancaran rdf:type :Sentiment ;
+    rdfs:label """"""Penulis merasa kecewa karena hanya dua orang yang tampil, sedangkan yang lain tetap berselancaran."""""" .
+"
+33,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Rekan_Kerja .
+:Rekan_Kerja :memiliki :Kelahiran_2004, :Kelahiran_2005 .
+
+# Definisi Node Non-Entity","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Penulis .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penyampaian_Pertanyaan_Bukannya_Masih_Smp_Mengandung_Ironi_Karena_Menyoroti_Bahwa_Kedua_Orang_Tersebut_Telah_Dewasa_Namun_Ditanyakan_Status_Pendidihan_Masa_Kecil .
+:Penulis :bertemuDengan :Rekan_Kerja .
+:Rekan_Kerja :lahirTahun :Kelahiran_2004, :Kelahiran_2005 .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pertemuan penulis dengan rekannya yang merupakan generasi milenial (kelahiran 2004‑2005) saat mereka masih sekolah SD/SMP."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyampaian_Pertanyaan_Bukannya_Masih_Smp_Mengandung_Ironi_Karena_Menyoroti_Bahwa_Kedua_Orang_Tersebut_Telah_Dewasa_Namun_Ditanyakan_Status_Pendidihan_Masa_Kecil rdf:type :Sentiment ;
+    rdfs:label """""" Penyampaian pertanyaan “bukannya masih SMP?” mengandung ironi karena menyoroti bahwa kedua orang tersebut telah dewasa namun ditanyakan status pendidihan masa kecil."""""" .
+"
+34,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+
+# Definisi Node Non-Entity","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Aku .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Negatif :memilikiAlasan :Penulis_Merasa_Tak_Nyaman_Karena_Basah_Dan_Terkejut_Atas_Kejadian_Tiba-tiba .
+:Positif :memilikiAlasan :Penulis_Menyatakan_Pengalaman_Anime_Sebagai_Hal_Yang_Mengasyikkan_Meski_Tidak_Direncanakan .
+:Aku :sedangMelindungiDiri :Hujan .
+:Aku :beradaDiBawah :Pohon .
+:Anime :mempeluk :Aku_Dari_Belakang .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pengalaman mendadak dimana seseorang (penulis) diselimuti hujan saat berlindung di bawah pohon, kemudian digelorai oleh karakter anime yang datang dari belakang."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Merasa_Tak_Nyaman_Karena_Basah_Dan_Terkejut_Atas_Kejadian_Tiba-tiba rdf:type :Sentiment ;
+    rdfs:label """""" Penulis merasa tak nyaman karena basah dan terkejut atas kejadian tiba-tiba."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penulis_Menyatakan_Pengalaman_Anime_Sebagai_Hal_Yang_Mengasyikkan_Meski_Tidak_Direncanakan rdf:type :Sentiment ;
+    rdfs:label """""" Penulis menyatakan pengalaman “anime” sebagai hal yang mengasyikkan meski tidak direncanakan."""""" .
+"
+35,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Orang .
+
+# Definisi Node Non-Entity","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Orang .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penyampaian_Mengindikasikan_Kecenderungan_Negatif_Terhadap_Pekerjaan_Di_Kantor_Atau_Pabrik_Karena_Dipandang_Kurang_Populer .
+:Orang :lebihMemilihMenjadi :Konten_Kreator .
+:Orang :tidakMemilihBekerjaDi :Kantorpabrik .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pilihan profesi: banyak orang lebih memilih menjadi konten kreator dibandingkan bekerja di kantor atau pabrik."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyampaian_Mengindikasikan_Kecenderungan_Negatif_Terhadap_Pekerjaan_Di_Kantor_Atau_Pabrik_Karena_Dipandang_Kurang_Populer rdf:type :Sentiment ;
+    rdfs:label """""" Penyampaian mengindikasikan kecenderungan negatif terhadap pekerjaan di kantor atau pabrik karena dipandang kurang populer."""""" .
+"
+36,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Ayam .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Penyebutan_Kata-kata_Seperti_Mengindikasikan_Bahwa_Penulis_Memiliki_Sisi_Positif_Terhadap_Kejadian_Tersebut_Selain_Itu_Adanya_Ungkapan_Aku_Jadi_Bisa_Icip_Juga_Memberikan_Kesan_Positif .
+:Ayam :terkaitDengan :Korea .
+:Ayam :tersediaDi :Jakarta .
+:Penggemar_Drama :dipengaruhiOleh :Drakor_Goblin_Dan_Crash_Landing_On_You .
+
+# Definisi Node Non-Entity
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penyebutan_Kata-kata_Seperti_Mengindikasikan_Bahwa_Penulis_Memiliki_Sisi_Positif_Terhadap_Kejadian_Tersebut_Selain_Itu_Adanya_Ungkapan_Aku_Jadi_Bisa_Icip_Juga_Memberikan_Kesan_Positif rdf:type :Sentiment ;
+    rdfs:label """"""Penyebutan kata-kata seperti ""😊"", ""😋"" mengindikasikan bahwa penulis memiliki sisi positif terhadap kejadian tersebut. Selain itu, adanya ungkapan ""aku jadi bisa icip"" juga memberikan kesan positif."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Ayam_No_1 .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Negatif :memilikiAlasan :Penyampaian_Mengindikasikan_Rasa_Sedih_Karena_Hadirnya_Masakan_Baru_Di_Tempat_Lain .
+:Positif :memilikiAlasan :Penggunaan_Emoji_Menandai_Rasa_Antusiasme_Dan_Ketertarikan_Untuk_Mencoba_Ayam_Tersebut .
+:Ayam_No_1 :tersediaDi :Jakarta .
+:Kebijakan_Adopsi_Kuliner :dipengaruhiOleh :Drakor_Crash_Landing_On_You, :Drakor_Goblin .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Penyebaran menu “ayam no. 1” dari Korea ke Jakarta yang dipicu oleh drama Korea seperti Drakor “Goblin” dan “Crash Landing on You”."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyampaian_Mengindikasikan_Rasa_Sedih_Karena_Hadirnya_Masakan_Baru_Di_Tempat_Lain rdf:type :Sentiment ;
+    rdfs:label """""" Penyampaian “😭”, mengindikasikan rasa sedih karena hadirnya masakan baru di tempat lain."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penggunaan_Emoji_Menandai_Rasa_Antusiasme_Dan_Ketertarikan_Untuk_Mencoba_Ayam_Tersebut rdf:type :Sentiment ;
+    rdfs:label """""" Penggunaan emoji 😋🍗 menandai rasa antusiasme dan ketertarikan untuk mencoba ayam tersebut."""""" .
+"
+37,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Dangdut .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Penyebutan_Bisa_Dan_Pleaseee_Mengindikasikan_Dukungan_Dan_Keinginan_Positif_Terhadap_Pengembangan_Dangdut_Sebagai_Soft_Power_Indonesia .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""- Pengembangan potensial dangdut sebagai simbol budaya nasional Indonesia untuk meningkatkan citra internasional"""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penyebutan_Bisa_Dan_Pleaseee_Mengindikasikan_Dukungan_Dan_Keinginan_Positif_Terhadap_Pengembangan_Dangdut_Sebagai_Soft_Power_Indonesia rdf:type :Sentiment ;
+    rdfs:label """"""Penyebutan ""bisa"" dan ""pleaseee"" mengindikasikan dukungan dan keinginan positif terhadap pengembangan dangdut sebagai soft power Indonesia."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Gue_Penulis .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Penulis_Mengusulkan_Bahwa_Dangdut_Dapat_Menjadi_Soft_Power_Bagi_Indonesia_Dan_Mengajak_Semua_Orang_Merayakan_Musik_Tersebut_Menunjukkan_Sikap_Optimis_Dan_Mendukung .
+:Dangdut :dapatMenjadi :Soft_Power_Indonesia_Untuk_Global .
+:Dangdut :merupakan :Musik_Negara_Kami .
+:Kita_Semua :harusMerayakan :Dangdut .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Penggunaan dangdut sebagai soft power budaya Indonesia di tingkat internasional serta ajakan agar seluruh orang merayakan musik ini karena itu milik bangsa Indonesia."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penulis_Mengusulkan_Bahwa_Dangdut_Dapat_Menjadi_Soft_Power_Bagi_Indonesia_Dan_Mengajak_Semua_Orang_Merayakan_Musik_Tersebut_Menunjukkan_Sikap_Optimis_Dan_Mendukung rdf:type :Sentiment ;
+    rdfs:label """"""Penulis mengusulkan bahwa dangdut dapat menjadi soft power bagi Indonesia dan mengajak semua orang merayakan musik tersebut, menunjukkan sikap optimis dan mendukung."""""" .
+"
+38,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Kuliah .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Karena_Kuliah_Dikatakan_Asik_Dan_Memiliki_Kelebihan_Seperti_Fokus_Belajar_Membangun_Relasifriendship_Serta_Fasilitas_Terjamin .
+:Kuliah :bangetJikaNggaMikirin :Kerja .
+:Kuliah :dibandingkanDengan :Nabung_Demi_Kelangsungan_Hidup .
+:Fasilitas_Terjamin :dimilikiOleh :Kuliah .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pendidikan dan Kebijaksanaan Pribadi"""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Karena_Kuliah_Dikatakan_Asik_Dan_Memiliki_Kelebihan_Seperti_Fokus_Belajar_Membangun_Relasifriendship_Serta_Fasilitas_Terjamin rdf:type :Sentiment ;
+    rdfs:label """"""karena kuliah dikatakan ""asik"" dan memiliki kelebihan seperti ""fokus belajar"", ""membangun relasi/friendship"", serta ""fasilitas terjamin""."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Kuliah .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Penulis_Merasa_Senang_Dan_Puas_Karena_Bisa_Fokus_Belajar_Menjalin_Persahabatan_Dan_Semua_Kebutuhan_Dipenuhi_Tanpa_Beban_Kerja_Maupun_Biaya_Tambahan .
+:Kuliah :dilakukanTanpaMemikirkan :Kerja, :Nabung_Untuk_Kelangsungan_Hidup .
+:Fokus_Kuliah :dibangunBersama :Relasifriendship .
+:Semua_Hal_Di_Atas :memiliki :Fasilitas_Terjamin .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pengalaman kuliah yang menyenangkan karena dapat fokus belajar, memperkuat relasi/kemasyarakatan, serta mendapatkan fasilitas yang terjamin tanpa harus repot mencari pekerjaan atau mengatur keuangan."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penulis_Merasa_Senang_Dan_Puas_Karena_Bisa_Fokus_Belajar_Menjalin_Persahabatan_Dan_Semua_Kebutuhan_Dipenuhi_Tanpa_Beban_Kerja_Maupun_Biaya_Tambahan rdf:type :Sentiment ;
+    rdfs:label """"""Penulis merasa senang dan puas karena bisa fokus belajar, menjalin persahabatan, dan semua kebutuhan dipenuhi tanpa beban kerja maupun biaya tambahan."""""" .
+"
+39,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+
+# Definisi Node Non-Entity","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Bangke .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Positif :memilikiAlasan :Penulis_Merasa_Senang_Karena_Pertandingan_Menghibur_Dan_Menyebabkan_Dirinya_Tertawa .
+:Negatif :memilikiAlasan :Penulis_Menilai_Perilaku_Tim_Korea_Ciyutciyut_Amat_Sebagai_Hal_Negatif .
+:Bangke :melihatPertandingan :Knetz_Vs_Seaings .
+:Orang_Indonesia :membuat :Orang_Lain_Tertawa_Ngakak .
+:Orang_Korea :bersikap :Ciyutciyut_Amat .
+:Kita :ingin :Kekalahan_Tidak_Menang_Dalam_Konteks_Kompetisi .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pertandingan olahraga (#Knetz vs #SEAings), reaksi tawa orang Indonesia, serta persepsi bahwa tim Korea bersikap agresif."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penulis_Merasa_Senang_Karena_Pertandingan_Menghibur_Dan_Menyebabkan_Dirinya_Tertawa rdf:type :Sentiment ;
+    rdfs:label """""" Penulis merasa senang karena pertandingan menghibur dan menyebabkan dirinya tertawa."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Menilai_Perilaku_Tim_Korea_Ciyutciyut_Amat_Sebagai_Hal_Negatif rdf:type :Sentiment ;
+    rdfs:label """""" Penulis menilai perilaku tim Korea “ciyut‑ciyut amat” sebagai hal negatif."""""" .
+"
+40,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Gue .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Menggambarkan_Bahwa_Usia_Gue_Masih_Sangat_Muda_Dan_Belum_Dewasa .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Umur gue"""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Menggambarkan_Bahwa_Usia_Gue_Masih_Sangat_Muda_Dan_Belum_Dewasa rdf:type :Sentiment ;
+    rdfs:label """"""Menggambarkan bahwa usia gue masih sangat muda dan belum dewasa."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Gue .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penulis_Merasakan_Hal_Yang_Sangat_Tidak_Biasa_Dan_Agak_Menyinggung_Ketika_Harus_Menyadari_Bahwa_Ia_Akan_Dimakamkan_Di_Lokasi_Yang_Baru_Dibeli_Orang_Tuanya .
+:Mama :membeli :Tanah_Makam_Untuk_Keluarga .
+:Kami_Sekelompok :berangkatKe :Karawang .
+:Kami :melihat :Sepertak_Tanah_Tempat_Pemakaman .
+:Sepertak_Tanah :merupakan :Tempat_Dimana_Gue_Dimakamkan .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pembelian lahan kuburan bagi anggota keluarga serta rasa aneh menghadapi realita bahwa dirinya sendiri nantinya akan dimakamkan di sana."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Merasakan_Hal_Yang_Sangat_Tidak_Biasa_Dan_Agak_Menyinggung_Ketika_Harus_Menyadari_Bahwa_Ia_Akan_Dimakamkan_Di_Lokasi_Yang_Baru_Dibeli_Orang_Tuanya rdf:type :Sentiment ;
+    rdfs:label """""" Penulis merasakan hal yang sangat tidak biasa dan agak menyinggung ketika harus menyadari bahwa ia akan dimakamkan di lokasi yang baru dibeli orang tuanya."""""" .
+"
+41,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Grok .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penyebab_Kekecewaan_Atas_Kurangnya_Perlindungan_Dan_Pemikiran_Tentang_Dampak_Teknologi_Kepada_Masyarakat .
+:Tech_Bros :hidup :Bubble .
+:User :menggunakan :Fitur_Ai .
+:Pengguna :menginginkan :Rail_Guards .
+:Pengguna :melihat :Angka_Penggunaan_Fitur_Ai .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pengembangan Teknologi dan Keamanan Fitur AI"""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyebab_Kekecewaan_Atas_Kurangnya_Perlindungan_Dan_Pemikiran_Tentang_Dampak_Teknologi_Kepada_Masyarakat rdf:type :Sentiment ;
+    rdfs:label """"""Penyebab kekecewaan atas kurangnya perlindungan dan pemikiran tentang dampak teknologi kepada masyarakat."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Grok .
+:Unggahan :memilikitopik :Topik .
+:Techbro :hidupDalam :Bubble .
+:Teknisi_Techbro :mengabaikan :Abuse_Usecase .
+:Abuse_Usecase :tidakDipertimbangkan :Fitur_Ai .
+:Fitur_Ai :tidakMemiliki :Railguard .
+:Pengguna :meminta :Fitur_Ai .
+:Penyedia :fokusPada :Meningkatkan_Penggunaan_Fitur_Ai_Agar_Masyarakat_Merasa_Telah_Menerima_Ai .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Kritik bahwa developer teknologi (techbro) sering kali terjebak dalam lingkaran “bubble” dan lebih memprioritaskan pertumbuhan penggunaan fitur AI daripada melindungi potensi abusivitas pengguna serta kurang memberikan perlindungan (“railguard”) bagi permintaan pengguna."""""" .
+"
+42,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Kucing .
+
+# Definisi Node Non-Entity","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Kucing .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Informasional, :Negatif .
+:Negatif :memilikiAlasan :Penyebutan_Dicopot_Untuk_Proses_Mengunyah_Dapat_Memberikan_Impresi_Negatif_Karena_Menunjukkan_Kekeruhan .
+:Informasional :memilikiAlasan :Tweet_Menjelaskan_Fakta_Tentang_Tiga_Cara_Makan_Kucing_Yang_Bergantung_Pada_Bentuk_Pakan_Dan_Struktur_Mulut .
+:Kucing :makan :Menggunakan_Bagian_Bawah_Lidah, :Menggunakan_Bibir, :Menggunakan_Gigi, :Menggunakan_Lidah .
+:Bentuk_Anatomi_Mulut_Kucing :terkaitDengan :Bentuk_Pakan .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Cara konsumsi makanan kucing yang dipengaruhi oleh kombinasi bentuk anatominya (mulut) serta bentuk pakan."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penyebutan_Dicopot_Untuk_Proses_Mengunyah_Dapat_Memberikan_Impresi_Negatif_Karena_Menunjukkan_Kekeruhan rdf:type :Sentiment ;
+    rdfs:label """""" Penyebutan “dicopot” untuk proses mengunyah dapat memberikan impresi negatif karena menunjukkan kekeruhan."""""" .
+
+:Informasional rdf:type :Sentiment ;
+    rdfs:label """"""Informasional"""""" .
+
+:Tweet_Menjelaskan_Fakta_Tentang_Tiga_Cara_Makan_Kucing_Yang_Bergantung_Pada_Bentuk_Pakan_Dan_Struktur_Mulut rdf:type :Sentiment ;
+    rdfs:label """""" Tweet menjelaskan fakta tentang tiga cara makan kucing yang bergantung pada bentuk pakan dan struktur mulut."""""" .
+"
+43,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Hidup .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Netral, :Positif .
+:Positif :memilikiAlasan :- .
+:Netral :memilikiAlasan :- .
+:Negatif :memilikiAlasan :Beberapa_Alasan_Seperti_Ga_Olahraga_Kurang_Kena_Matahari_Dapat_Dikoreksi_Untuk_Menghilangkan_Stres .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Alasan Kenapa Orang-orang Mengalami Stres"""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:- rdf:type :Sentiment ;
+    rdfs:label """"""-"""""" .
+
+:Netral rdf:type :Sentiment ;
+    rdfs:label """"""Netral"""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Beberapa_Alasan_Seperti_Ga_Olahraga_Kurang_Kena_Matahari_Dapat_Dikoreksi_Untuk_Menghilangkan_Stres rdf:type :Sentiment ;
+    rdfs:label """"""Beberapa alasan seperti ""ga olahraga"", ""kurang kena matahari"" dapat dikoreksi untuk menghilangkan stres."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Hidup_Lu .
+:Unggahan :memilikitopik :Topik .
+:Hidup_Lu :mengalami :Stress .
+:Hidup_Lu :tidakMelakukan :Olahraga .
+:Hidup_Lu :kurangMendapatkan :Matahari .
+:Hidup_Lu :makan :Pangan_Sembarangan .
+:Hidup_Lu :jarangMelakukan :Doaor_Meditasi .
+:Hidup_Lu :suka :Nundanuda .
+:Hidup_Lu :memilikiJamTidur :Berantakan .
+:Hidup_Lu :kebanyakan :Scroll_Sosmed .
+:Hidup_Lu :tidakMemiliki :Hobbypassion .
+:Hidup_Lu :memiliki :Manajemen_Waktu_Buruk .
+:Hidup_Lu :jauhDari :Diri_Sendiri .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Faktor penyebab stres hidup karena pola gaya hidup yang tidak sehat (tidak aktif fisik, diet tidak seimbang, kurang spiritual, banyak media sosial, kurang produktif)."""""" .
+"
+44,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Wanjay .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Positif :memilikiAlasan :Mendukung_Publicasi_Essay_Penerima_Lpdp_Karena_Ingin_Meningkatkan_Transparansi_Dan_Kesadaran_Tentang_Praktik-praktik_Yang_Dinilai_Kurang_Baik .
+:Negatif :memilikiAlasan :Menyebutkan_Bahwa_Penerima_Lpdp_Dapat_Digambarkan_Sebagai_Kaum_Ultra_Privileged_Mengindikasikan_Pandangan_Negatif_Terhadap_Perilaku_Mereka .
+:Penerima_Lpdp :memilikiHubunganDengan :Duit_Pajak .
+:Penerima_Lpdp :merendahkan :Indonesia .
+:Gue :mendukung :Memublikasikan_Essay_Penerima_Lpdp .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pemberian LPDP kepada individu tertentu dan potensinya sebagai contoh penggunaan dana pajak yang dikatakan ""hipokrit"" dan ""manipulatif""."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Mendukung_Publicasi_Essay_Penerima_Lpdp_Karena_Ingin_Meningkatkan_Transparansi_Dan_Kesadaran_Tentang_Praktik-praktik_Yang_Dinilai_Kurang_Baik rdf:type :Sentiment ;
+    rdfs:label """"""Mendukung publicasi essay penerima LPDP karena ingin meningkatkan transparansi dan kesadaran tentang praktik-praktik yang dinilai kurang baik."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Menyebutkan_Bahwa_Penerima_Lpdp_Dapat_Digambarkan_Sebagai_Kaum_Ultra_Privileged_Mengindikasikan_Pandangan_Negatif_Terhadap_Perilaku_Mereka rdf:type :Sentiment ;
+    rdfs:label """"""Menyebutkan bahwa penerima LPDP dapat digambarkan sebagai ""kaum ultra privileged"", mengindikasikan pandangan negatif terhadap perilaku mereka."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Wanjay .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif, :Positif .
+:Negatif :memilikiAlasan :Penulis_Menyoroti_Rasa_Keprihatinan_Bahwa_Dana_Pajak_Dialihkan_Ke_Penerima_Lpdp_Yang_Dianggap_Sebagai_Golongan_Privilegi_Sehingga_Merendahkan_Kondisi_Umum .
+:Positif :memilikiAlasan :Penulis_Mendukung_Pengunggahan_Lengkap_Daftar_Penerima_Lpdp_Demi_Meningkatkan_Transparansi_Dan_Mengidentifikasi_Potensinya .
+:Wanjay :merupakan :Suami_Istri .
+:Duit_Pajak :digunakanUntuk :Penerima_Lpdp .
+:Penerima_Lpdp :menjadi :Kaum_Ultraprivileged .
+:Gue :mendukung :Mempublikasikan_Semua_Essay_Penerima_Lpdp_Kepada_Publik .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Penggunaan dana pajak untuk program LPDP yang dinilai menguntungkan kelompok minoritas “kaum ultra‑privileged” serta dukungan atas transparansi publik tentang daftar penerima beasiswa tersebut."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Menyoroti_Rasa_Keprihatinan_Bahwa_Dana_Pajak_Dialihkan_Ke_Penerima_Lpdp_Yang_Dianggap_Sebagai_Golongan_Privilegi_Sehingga_Merendahkan_Kondisi_Umum rdf:type :Sentiment ;
+    rdfs:label """""" Penulis menyoroti rasa keprihatinan bahwa dana pajak dialihkan ke penerima LPDP yang dianggap sebagai golongan privilegi, sehingga merendahkan kondisi umum."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Penulis_Mendukung_Pengunggahan_Lengkap_Daftar_Penerima_Lpdp_Demi_Meningkatkan_Transparansi_Dan_Mengidentifikasi_Potensinya rdf:type :Sentiment ;
+    rdfs:label """""" Penulis mendukung pengunggahan lengkap daftar penerima LPDP demi meningkatkan transparansi dan mengidentifikasi potensinya."""""" .
+"
+45,"@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Agnez .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Positif .
+:Positif :memilikiAlasan :Pembelaan_Atas_Kecurigaan_Palsunya_Sendiri_Agar_Tidak_Salah_Sasaran .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Pembelaan Agnez dari tuduhan bahwa dia dimusuhi oleh pengguna palsu (""set up acc"") yang menyamar sebagai fansnya."""""" .
+
+:Positif rdf:type :Sentiment ;
+    rdfs:label """"""Positif"""""" .
+
+:Pembelaan_Atas_Kecurigaan_Palsunya_Sendiri_Agar_Tidak_Salah_Sasaran rdf:type :Sentiment ;
+    rdfs:label """"""Pembelaan atas kecurigaan palsunya sendiri agar tidak salah sasaran."""""" .
+","@prefix : <http://example.org/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+# Triples
+:Unggahan :mengenai :Agnez .
+:Unggahan :memilikitopik :Topik .
+:Unggahan :memilikisentimen :Negatif .
+:Negatif :memilikiAlasan :Penulis_Menilai_Bahwa_Akun_Kecil_Yang_Mendukung_Agnez_Ditanggapi_Lebih_Keras_Daripada_Set_Up_Acc_Yang_Meremehkan_Artis_Lain_Sehingga_Menimbulkan_Rasa_Frustrasi .
+:Akun :memiliki :Followers_3 .
+:Fanbase :memiliki :Followers_Banyak .
+:Set_Up_Acc :mengacuKepada :Akun_Yang_Merusak_Nama_Artis .
+:Set_Up_Acc :digunakanUntuk :Membuat_Masalah_Bagi_Agnez, :Meremehkan_Artis_Lain_Tidak_Menjadi_Masalah .
+
+# Definisi Node Non-Entity
+:Topik rdf:type :Topic ;
+    rdfs:label """"""Perbedaan perlakuan media sosial terhadap akun kecil yang menyatakan dukungan Agnez versus akun biasa (“set up acc”) yang merendahkan artis lain; kritik atas ketidakseimbangan respons platform."""""" .
+
+:Negatif rdf:type :Sentiment ;
+    rdfs:label """"""Negatif"""""" .
+
+:Penulis_Menilai_Bahwa_Akun_Kecil_Yang_Mendukung_Agnez_Ditanggapi_Lebih_Keras_Daripada_Set_Up_Acc_Yang_Meremehkan_Artis_Lain_Sehingga_Menimbulkan_Rasa_Frustrasi rdf:type :Sentiment ;
+    rdfs:label """""" Penulis menilai bahwa akun kecil yang mendukung Agnez ditanggapi lebih keras daripada “set up acc” yang meremehkan artis lain, sehingga menimbulkan rasa frustrasi."""""" .
+"

@@ -1,0 +1,2401 @@
+================================================================================
+ID: 21
+GT               : ('penelitian', 'memiliki masalah', 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak akibat meningkatnya serangan siber yang kompleks.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kebutuhan akan sistem deteksi intrusi (ids) yang akurat semakin mendesak seiring meningkatnya serangan siber yang kompleks.')
+SCORE            : 0.9996
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'keamanan jaringan / keamanan siber / pembelajaran mendalam')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'keamanan siber – deteksi intrusi – pembelajaran mendalam')
+SCORE            : 0.9514
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'deteksi intrusi berbasis pembelajaran mendalam pada dataset cicids2017')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'deteksi intrusi berbasis pembelajaran mendalam pada dataset cicids2017')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'arsitektur cnn-rnn dengan pra-pemrosesan data (normalisasi fitur dan reduksi dimensi menggunakan pca)')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'arsitektur jaringan saraf konvolusional‐rekursif (cnn‐rnn) dengan pra‐pemrosesan berupa normalisasi fitur dan reduksi dimensi menggunakan pca; model dilatih dengan teknik cross‐validation 5‐fold.')
+SCORE            : 0.9114
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'dataset cicids2017')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'dataset cicids2017')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'cross-validation 5-fold dengan metrik akurasi, presisi, recall, dan f1-score serta perbandingan dengan metode random forest')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik akurasi, presisi, recall, dan f1‐score; perbandingan performa dengan metode tradisional random forest.')
+SCORE            : 0.9583
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mencapai akurasi 98,7%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'akurasi eksperimen mencapai 98,7 %.')
+SCORE            : 0.9668
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mencapai f1-score 0,987.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'f1‐score mencapai 0,987.')
+SCORE            : 0.9673
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mengungguli metode tradisional seperti random forest.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'performa model cnn‐rnn mengungguli random forest.')
+SCORE            : 0.9310
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pembelajaran mendalam efektif meningkatkan deteksi intrusi secara real-time.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'pembelajaran mendalam terbukti meningkatkan kemampuan deteksi intrusi secara real‐time.')
+SCORE            : 0.9953
+--------------------------------------------------
+GT               : ('kebutuhan akan sistem deteksi intrusi (ids) yang akurat', 'meningkat seiring dengan', 'serangan siber yang kompleks')
+BEST MATCH PRED  : ('kebutuhan akan sistem deteksi intrusi', 'meningkat karena', 'serangan siber yang kompleks')
+SCORE            : 0.9596
+--------------------------------------------------
+GT               : ('penelitian', 'mengusulkan', 'arsitektur cnn-rnn')
+BEST MATCH PRED  : ('penelitian', 'mengusulkan', 'arsitektur cnn‐rnn')
+SCORE            : 0.9881
+--------------------------------------------------
+GT               : ('arsitektur cnn-rnn', 'merupakan', 'jaringan saraf konvolusional-rekursif')
+BEST MATCH PRED  : ('arsitektur cnn‐rnn', 'mengklasifikasikan', 'trafik jaringan menjadi normal atau berbahaya')
+SCORE            : 0.6130
+--------------------------------------------------
+GT               : ('arsitektur cnn-rnn', 'mengklasifikasikan', 'trafik jaringan')
+BEST MATCH PRED  : ('arsitektur cnn‐rnn', 'mengklasifikasikan', 'trafik jaringan menjadi normal atau berbahaya')
+SCORE            : 0.9200
+--------------------------------------------------
+GT               : ('trafik jaringan', 'diklasifikasikan menjadi', 'kelas normal')
+BEST MATCH PRED  : ('arsitektur cnn‐rnn', 'mengklasifikasikan', 'trafik jaringan menjadi normal atau berbahaya')
+SCORE            : 0.5552
+--------------------------------------------------
+GT               : ('trafik jaringan', 'diklasifikasikan menjadi', 'kelas berbahaya')
+BEST MATCH PRED  : ('arsitektur cnn‐rnn', 'mengklasifikasikan', 'trafik jaringan menjadi normal atau berbahaya')
+SCORE            : 0.5946
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'dataset cicids2017')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'dataset cicids2017')
+SCORE            : 0.8415
+--------------------------------------------------
+GT               : ('pra-pemrosesan', 'meliputi', 'normalisasi fitur')
+BEST MATCH PRED  : ('pra‐pemrosesan', 'meliputi', 'normalisasi fitur')
+SCORE            : 0.9946
+--------------------------------------------------
+GT               : ('pra-pemrosesan', 'meliputi', 'reduksi dimensi')
+BEST MATCH PRED  : ('pra‐pemrosesan', 'meliputi', 'reduksi dimensi melalui pca')
+SCORE            : 0.9480
+--------------------------------------------------
+GT               : ('reduksi dimensi', 'menggunakan', 'pca')
+BEST MATCH PRED  : ('dataset cicids2017', 'digunakan sebagai', 'sumber data')
+SCORE            : 0.4874
+--------------------------------------------------
+GT               : ('model', 'dilatih menggunakan', 'cross-validation 5-fold')
+BEST MATCH PRED  : ('model', 'dilatih menggunakan', 'teknik cross‐validation 5‐fold')
+SCORE            : 0.9557
+--------------------------------------------------
+GT               : ('model', 'dievaluasi dengan', 'akurasi')
+BEST MATCH PRED  : ('model', 'dievaluasi dengan', 'metrik akurasi')
+SCORE            : 0.9158
+--------------------------------------------------
+GT               : ('model', 'dievaluasi dengan', 'presisi')
+BEST MATCH PRED  : ('model', 'dievaluasi dengan', 'metrik presisi')
+SCORE            : 0.8662
+--------------------------------------------------
+GT               : ('model', 'dievaluasi dengan', 'recall')
+BEST MATCH PRED  : ('model', 'dievaluasi dengan', 'metrik recall')
+SCORE            : 0.8921
+--------------------------------------------------
+GT               : ('model', 'dievaluasi dengan', 'f1-score')
+BEST MATCH PRED  : ('model', 'dievaluasi dengan', 'metrik f1‐score')
+SCORE            : 0.9409
+--------------------------------------------------
+GT               : ('hasil eksperimen', 'menunjukkan nilai', 'akurasi')
+BEST MATCH PRED  : ('hasil eksperimen', 'menunjukkan', 'akurasi 98, 7 %')
+SCORE            : 0.7580
+--------------------------------------------------
+GT               : ('hasil eksperimen', 'menunjukkan nilai', 'f1-score')
+BEST MATCH PRED  : ('hasil eksperimen', 'menunjukkan', 'f1‐score 0, 987')
+SCORE            : 0.8070
+--------------------------------------------------
+GT               : ('model', 'mengungguli', 'metode machine learning tradisional')
+BEST MATCH PRED  : ('model', 'dievaluasi dengan', 'metrik akurasi')
+SCORE            : 0.6569
+--------------------------------------------------
+GT               : ('metode machine learning tradisional', 'mencakup', 'random forest')
+BEST MATCH PRED  : ('hasil eksperimen', 'mengungguli', 'random forest')
+SCORE            : 0.6696
+--------------------------------------------------
+GT               : ('pembelajaran mendalam', 'meningkatkan', 'deteksi intrusi real-time')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'pembelajaran mendalam terbukti meningkatkan kemampuan deteksi intrusi secara real‐time.')
+SCORE            : 0.7386
+--------------------------------------------------
+PRECISION : 0.9600
+RECALL    : 0.7667
+F1 SCORE  : 0.8525
+================================================================================
+
+================================================================================
+ID: 58
+GT               : ('penelitian', 'memiliki masalah', 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang berkontribusi terhadap emisi karbon.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'tingginya konsumsi energi rumah tangga di perkotaan indonesia yang menyumbang emisi karbon signifikan.')
+SCORE            : 0.9951
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'ekonomi energi / perilaku konsumen / lingkungan')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'energi rumah tangga / efisiensi energi / lingkungan / psikologi sosial')
+SCORE            : 0.9343
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'normal sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'norma sosial sebagai mekanisme pengurangan konsumsi energi rumah tangga')
+SCORE            : 0.9731
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'percobaan lapangan dengan analisis difference-in-differences')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'percobaan lapangan (field experiment) selama tiga bulan pada 500 rumah; dua grup menerima umpan balik energi berbasis norma sosial (perbandingan dengan tetangga), satu grup kontrol menerima umpan balik standar; analisis data menggunakan metode difference‐in‐differences.')
+SCORE            : 0.8978
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data penggunaan listrik dari 500 rumah tangga yang diukur melalui smart meter')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data penggunaan listrik yang diukur melalui smart meter pada 500 rumah selama tiga bulan.')
+SCORE            : 0.9752
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'perbandingan antara grup dengan umpan balik norma sosial dan grup kontrol menggunakan difference-in-differences')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'analisis difference‐in‐differences untuk membandingkan perubahan konsumsi energi antara grup norma sosial dan grup kontrol; pengukuran persentase penurunan rata‐rata konsumsi energi.')
+SCORE            : 0.8704
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'grup dengan umpan balik norma sosial mengalami penurunan konsumsi energi sebesar 9,7%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'grup yang menerima umpan balik berbasis norma sosial mengalami penurunan rata‐rata konsumsi energi sebesar 9,7 %.')
+SCORE            : 0.9899
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'grup kontrol hanya mengalami penurunan sebesar 2,1%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'grup kontrol hanya mengalami penurunan rata‐rata konsumsi energi sebesar 2,1 %.')
+SCORE            : 0.9344
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'norma sosial efektif dalam mendorong perilaku hemat energi rumah tangga.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan menegaskan bahwa norma sosial berperan kuat dalam memotivasi perilaku hemat energi pada rumah tangga.')
+SCORE            : 0.9709
+--------------------------------------------------
+GT               : ('studi', 'berangkat dari', 'permasalahan tingginya konsumsi energi rumah tangga')
+BEST MATCH PRED  : ('penelitian', 'berangkat dari', 'permasalahan tingginya konsumsi energi rumah tangga di perkotaan indonesia')
+SCORE            : 0.8724
+--------------------------------------------------
+GT               : ('permasalahan tingginya konsumsi energi rumah tangga', 'di', 'perkotaan indonesia')
+BEST MATCH PRED  : ('konsumsi energi rumah tangga', 'tinggi di', 'perkotaan indonesia')
+SCORE            : 0.8384
+--------------------------------------------------
+GT               : ('permasalahan tingginya konsumsi energi rumah tangga', 'menyumbang', 'emisi karbon')
+BEST MATCH PRED  : ('konsumsi energi rumah tangga', 'berkontribusi pada', 'emisi karbon signifikan')
+SCORE            : 0.9266
+--------------------------------------------------
+GT               : ('studi', 'menggunakan', 'percobaan lapangan')
+BEST MATCH PRED  : ('metode', 'menggunakan', 'percobaan lapangan selama tiga bulan pada 500 rumah')
+SCORE            : 0.7815
+--------------------------------------------------
+GT               : ('percobaan lapangan', 'selama', 'tiga bulan')
+BEST MATCH PRED  : ('percobaan lapangan', 'melibatkan', 'dua grup')
+SCORE            : 0.5778
+--------------------------------------------------
+GT               : ('percobaan lapangan', 'dilakukan pada', '500 rumah')
+BEST MATCH PRED  : ('percobaan lapangan', 'melibatkan', 'dua grup')
+SCORE            : 0.6901
+--------------------------------------------------
+GT               : ('grup norma sosial', 'menerima', 'umpan balik energi berbasis norma sosial')
+BEST MATCH PRED  : ('dua grup', 'menerima', 'umpan balik energi berbasis norma sosial')
+SCORE            : 0.8724
+--------------------------------------------------
+GT               : ('umpan balik energi berbasis norma sosial', 'menggunakan', 'perbandingan dengan tetangga')
+BEST MATCH PRED  : ('umpan balik energi berbasis norma sosial', 'berupa', 'perbandingan dengan tetangga')
+SCORE            : 0.9325
+--------------------------------------------------
+GT               : ('grup kontrol', 'menerima', 'umpan balik standar')
+BEST MATCH PRED  : ('satu grup kontrol', 'menerima', 'umpan balik standar')
+SCORE            : 0.9565
+--------------------------------------------------
+GT               : ('data penggunaan listrik', 'diukur dengan', 'smart meter')
+BEST MATCH PRED  : ('data penggunaan listrik', 'diukur melalui', 'smart meter')
+SCORE            : 0.9613
+--------------------------------------------------
+GT               : ('data penggunaan listrik', 'dianalisis dengan', 'difference-in-differences')
+BEST MATCH PRED  : ('data penggunaan listrik', 'dianalisis dengan', 'difference‐in‐differences')
+SCORE            : 0.9975
+--------------------------------------------------
+GT               : ('hasil', 'menunjukkan', 'penurunan rata-rata konsumsi energi sebesar 9.7%')
+BEST MATCH PRED  : ('hasil', 'menunjukkan', 'penurunan rata‐rata konsumsi energi sebesar 9, 7 % pada grup norma sosial')
+SCORE            : 0.9633
+--------------------------------------------------
+GT               : ('penurunan rata-rata konsumsi energi sebesar 9.7%', 'pada', 'grup norma sosial')
+BEST MATCH PRED  : ('umpan balik energi berbasis norma sosial', 'berupa', 'perbandingan dengan tetangga')
+SCORE            : 0.5976
+--------------------------------------------------
+GT               : ('grup kontrol', 'mengalami', 'penurunan rata-rata konsumsi energi sebesar 2.1%')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'grup kontrol hanya mengalami penurunan rata‐rata konsumsi energi sebesar 2,1 %.')
+SCORE            : 0.6696
+--------------------------------------------------
+GT               : ('studi', 'menegaskan', 'peran kuat norma sosial')
+BEST MATCH PRED  : ('penelitian', 'menegaskan', 'peran kuat norma sosial dalam memotivasi perilaku hemat energi')
+SCORE            : 0.8074
+--------------------------------------------------
+GT               : ('peran kuat norma sosial', 'dalam memotivasi', 'perilaku hemat energi')
+BEST MATCH PRED  : ('penelitian', 'menegaskan', 'peran kuat norma sosial dalam memotivasi perilaku hemat energi')
+SCORE            : 0.5147
+--------------------------------------------------
+PRECISION : 0.9545
+RECALL    : 0.8000
+F1 SCORE  : 0.8705
+================================================================================
+
+================================================================================
+ID: 62
+GT               : ('penelitian', 'memiliki masalah', 'transformasi digital sering gagal karena kurangnya pendekatan manajemen perubahan yang terintegrasi dalam organisasi.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'frekuensi gangguan pada rantai pasokan global meningkat akibat fluktuasi geopolitik, bencana alam, dan volatilitas permintaan, sehingga diperlukan metode untuk mengkuantifikasi risiko dan mengidentifikasi titik‐titik kritis dalam jaringan pasokan.')
+SCORE            : 0.7194
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'manajemen / transformasi digital / manajemen perubahan')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'manajemen rantai pasokan / supply chain management, manajemen risiko')
+SCORE            : 0.8254
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'model manajemen perubahan pada transformasi digital: studi kasus perusahaan telekomunikasi')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pendekatan risiko dalam manajemen rantai pasokan global: model simulasi monte carlo')
+SCORE            : 0.7617
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'desain campuran dengan wawancara mendalam dan survei serta analisis tematik dan regresi berganda')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'model simulasi monte carlo dengan analisis sensitivitas untuk kuantifikasi risiko dan identifikasi titik kritis.')
+SCORE            : 0.7930
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'wawancara dengan 15 eksekutif senior dan survei terhadap 124 karyawan')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data operasional dari 50 perusahaan multinasional yang dikumpulkan selama tiga tahun terakhir.')
+SCORE            : 0.8208
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis tematik untuk data kualitatif dan regresi berganda dengan pengujian signifikansi (β = 0,38 | p < 0,001)')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', '- simulasi 10.000 skenario gangguan.- analisis sensitivitas untuk mengukur kontribusi risiko masing‐masing pemasok.- pengukuran penurunan ekspektasi kerugian (23 %) dan peningkatan tingkat layanan (96 %) setelah penerapan strategi diversifikasi dan kontrak fleksibel.')
+SCORE            : 0.8034
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'kepemimpinan visioner meningkatkan kesiapan perubahan.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.')
+SCORE            : 0.7432
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'komunikasi dua arah meningkatkan kesiapan perubahan.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'penerapan strategi diversifikasi dan kontrak fleksibel pada pemasok tersebut menurunkan ekspektasi kerugian sebesar 23 % dan meningkatkan tingkat layanan menjadi 96 %.')
+SCORE            : 0.7580
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pelatihan berkelanjutan meningkatkan kesiapan perubahan.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'penerapan strategi diversifikasi dan kontrak fleksibel pada pemasok tersebut menurunkan ekspektasi kerugian sebesar 23 % dan meningkatkan tingkat layanan menjadi 96 %.')
+SCORE            : 0.7606
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model adkar disempurnakan untuk konteks digital.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.')
+SCORE            : 0.7710
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'penelitian memberikan rekomendasi praktis bagi manajer perubahan di sektor telekomunikasi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.')
+SCORE            : 0.8210
+--------------------------------------------------
+GT               : ('transformasi digital', 'menuntut', 'organisasi')
+BEST MATCH PRED  : ('alat bantu keputusan', 'digunakan oleh', 'manajer rantai pasokan')
+SCORE            : 0.4494
+--------------------------------------------------
+GT               : ('organisasi', 'mengimplementasikan', 'perubahan struktural yang cepat')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+SCORE            : 0.4777
+--------------------------------------------------
+GT               : ('kegagalan', 'disebabkan oleh', 'kurangnya pendekatan manajemen perubahan yang terintegrasi')
+BEST MATCH PRED  : ('gangguan pada rantai pasokan global', 'disebabkan oleh', 'fluktuasi geopolitik')
+SCORE            : 0.5232
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'desain campuran')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+SCORE            : 0.7089
+--------------------------------------------------
+GT               : ('desain campuran', 'mencakup', 'fase kualitatif')
+BEST MATCH PRED  : ('model simulasi monte carlo', 'dapat dijadikan', 'alat bantu keputusan')
+SCORE            : 0.5577
+--------------------------------------------------
+GT               : ('desain campuran', 'mencakup', 'fase kuantitatif')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+SCORE            : 0.4967
+--------------------------------------------------
+GT               : ('fase kualitatif', 'menggunakan', 'wawancara mendalam')
+BEST MATCH PRED  : ('alat bantu keputusan', 'digunakan oleh', 'manajer rantai pasokan')
+SCORE            : 0.5360
+--------------------------------------------------
+GT               : ('wawancara mendalam', 'dilakukan pada', '15 eksekutif senior')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', '23 % dari total risiko terpusat pada tiga pemasok utama.')
+SCORE            : 0.5169
+--------------------------------------------------
+GT               : ('fase kuantitatif', 'menggunakan', 'survei')
+BEST MATCH PRED  : ('model simulasi monte carlo', 'mengkuantifikasi', 'risiko')
+SCORE            : 0.5333
+--------------------------------------------------
+GT               : ('survei', 'dilakukan pada', '124 karyawan')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', '23 % dari total risiko terpusat pada tiga pemasok utama.')
+SCORE            : 0.5912
+--------------------------------------------------
+GT               : ('penelitian', 'menguji', 'model adkar yang dimodifikasi')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+SCORE            : 0.7704
+--------------------------------------------------
+GT               : ('analisis tematik dan regresi berganda', 'mengungkapkan bahwa', 'kepemimpinan visioner, komunikasi dua arah, dan pelatihan berkelanjutan')
+BEST MATCH PRED  : ('model simulasi monte carlo', 'dapat dijadikan', 'alat bantu keputusan')
+SCORE            : 0.5078
+--------------------------------------------------
+GT               : ('kepemimpinan visioner, komunikasi dua arah, dan pelatihan berkelanjutan', 'meningkatkan', 'kesiapan perubahan (β = 0,38, p < 0,001)')
+BEST MATCH PRED  : ('implementasi strategi diversifikasi dan kontrak fleksibel', 'meningkatkan', 'tingkat layanan menjadi 96 %')
+SCORE            : 0.5008
+--------------------------------------------------
+GT               : ('kontribusi', 'terletak pada', 'penyempurnaan kerangka adkar')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model simulasi monte carlo')
+SCORE            : 0.5564
+--------------------------------------------------
+GT               : ('penyempurnaan kerangka adkar', 'untuk', 'konteks digital')
+BEST MATCH PRED  : ('model simulasi monte carlo', 'dapat dijadikan', 'alat bantu keputusan')
+SCORE            : 0.5383
+--------------------------------------------------
+GT               : ('kontribusi', 'terletak pada', 'rekomendasi praktis')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model simulasi monte carlo dapat berfungsi sebagai alat bantu keputusan bagi manajer rantai pasokan dalam merancang kebijakan mitigasi risiko.')
+SCORE            : 0.6082
+--------------------------------------------------
+GT               : ('rekomendasi praktis', 'bagi', 'manajer perubahan dalam sektor telekomunikasi')
+BEST MATCH PRED  : ('alat bantu keputusan', 'digunakan oleh', 'manajer rantai pasokan')
+SCORE            : 0.6382
+--------------------------------------------------
+PRECISION : 0.3600
+RECALL    : 0.3571
+F1 SCORE  : 0.3586
+================================================================================
+
+================================================================================
+ID: 118
+GT               : ('penelitian', 'memiliki masalah', 'perbedaan efektivitas strategi regulasi emosi (reappraisal dan suppression) serta mekanisme aktivasi otak pada populasi lansia belum sepenuhnya dipahami.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kurangnya pemahaman tentang perbedaan aktivasi otak dan mekanisme neural yang mendasari strategi regulasi emosi (reappraisal vs. suppression) pada populasi lansia.')
+SCORE            : 0.9854
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'neurosains / psikologi / neuroimaging')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'neurosains kognitif / neuroimaging / psikologi emosi pada lansia')
+SCORE            : 0.9207
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'neural correlates of emotion regularion strategies pada lansia')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'neural correlates of emotion regulation strategies pada lansia')
+SCORE            : 0.9843
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'studi neuroimaging menggunakan fmri dengan analisis kontras dan analisis konektivitas fungsional')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'studi neuroimaging fmri dengan analisis kontras aktivasi otak serta analisis konektivitas fungsional antara wilayah otak (vmpfc‐hippocampus).')
+SCORE            : 0.9535
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data fmri dari sepuluh peserta lansia (usia 65–80 tahun) selama tugas emosional dengan gambar negatif')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'sepuluh peserta berusia 65–80 tahun yang menjalani pemindaian fmri sambil melakukan tugas emosional yang menampilkan gambar negatif.')
+SCORE            : 0.9436
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis kontras aktivitas otak (p < .005 | fwe-corrected) dan analisis korelasi konektivitas fungsional (r = 0.62 | p = .03)')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', '- analisis kontras statistik (p < .005, fwe‐corrected) untuk mengidentifikasi perbedaan aktivasi vmpfc dan amigdala antara reappraisal dan suppression.- korelasi pearson (r = 0.62, p = .03) antara kekuatan konektivitas vmpfc‐hippocampus dan skor penurunan intensitas emosi.')
+SCORE            : 0.9170
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'strategi reappraisal menunjukkan peningkatan aktivitas pada vmpfc dan amigdala dibandingkan suppression.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'reappraisal menghasilkan peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc) dan amigdala dibandingkan dengan suppression.')
+SCORE            : 0.9713
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'konektivitas antara vmpfc dan hippocampus berkorelasi positif dengan penurunan intensitas emosi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'kekuatan konektivitas fungsional antara vmpfc dan hippocampus berhubungan positif dengan penurunan intensitas emosi yang dilaporkan peserta.')
+SCORE            : 0.9933
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'reappraisal lebih efektif sebagai strategi regulasi emosi pada lansia.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.')
+SCORE            : 0.9467
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'efektivitas didukung oleh jaringan saraf yang melibatkan kontrol top-down dan memori emosional.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.')
+SCORE            : 0.9180
+--------------------------------------------------
+GT               : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak')
+BEST MATCH PRED  : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+SCORE            : 0.8721
+--------------------------------------------------
+GT               : ('perbedaan aktivasi otak', 'selama', 'regulasi emosi')
+BEST MATCH PRED  : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+SCORE            : 0.5971
+--------------------------------------------------
+GT               : ('regulasi emosi', 'menggunakan', 'strategi reappraisal')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.')
+SCORE            : 0.4909
+--------------------------------------------------
+GT               : ('regulasi emosi', 'menggunakan', 'strategi suppression')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan ini menunjukkan bahwa reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut, didukung oleh jaringan saraf yang melibatkan kontrol top‐down dan memori emosional.')
+SCORE            : 0.4271
+--------------------------------------------------
+GT               : ('penelitian neuroimaging', 'pada', 'populasi lansia (usia 65–80 tahun)')
+BEST MATCH PRED  : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+SCORE            : 0.6448
+--------------------------------------------------
+GT               : ('sepuluh peserta', 'menjalani', 'pemindaian fmri')
+BEST MATCH PRED  : ('sepuluh peserta', 'menjalani', 'pemindaian fmri')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('pemindaian fmri', 'saat melakukan', 'tugas emosional')
+BEST MATCH PRED  : ('peserta', 'melakukan', 'tugas emosional yang melibatkan gambar negatif')
+SCORE            : 0.6392
+--------------------------------------------------
+GT               : ('tugas emosional', 'melibatkan', 'gambar negatif')
+BEST MATCH PRED  : ('peserta', 'melakukan', 'tugas emosional yang melibatkan gambar negatif')
+SCORE            : 0.6348
+--------------------------------------------------
+GT               : ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc)')
+BEST MATCH PRED  : ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di vmpfc dan amigdala pada kondisi reappraisal dibandingkan suppression')
+SCORE            : 0.9109
+--------------------------------------------------
+GT               : ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di amigdala')
+BEST MATCH PRED  : ('analisis kontras', 'menunjukkan', 'peningkatan aktivitas di vmpfc dan amigdala pada kondisi reappraisal dibandingkan suppression')
+SCORE            : 0.9164
+--------------------------------------------------
+GT               : ('peningkatan aktivitas di ventromedial prefrontal', 'lebih tinggi pada', 'strategi reappraisal')
+BEST MATCH PRED  : ('hasil', 'menyiratkan', 'reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut')
+SCORE            : 0.4554
+--------------------------------------------------
+GT               : ('peningkatan aktivitas di amigdala', 'lebih tinggi pada', 'strategi reappraisal')
+BEST MATCH PRED  : ('hasil', 'menyiratkan', 'reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut')
+SCORE            : 0.4639
+--------------------------------------------------
+GT               : ('konektivitas fungsi', 'terjadi antara', 'ventromedial prefrontal cortex (vmpfc)')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'reappraisal menghasilkan peningkatan aktivitas di ventromedial prefrontal cortex (vmpfc) dan amigdala dibandingkan dengan suppression.')
+SCORE            : 0.6367
+--------------------------------------------------
+GT               : ('konektivitas fungsi', 'terjadi antara', 'hippocampus')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'kekuatan konektivitas fungsional antara vmpfc dan hippocampus berhubungan positif dengan penurunan intensitas emosi yang dilaporkan peserta.')
+SCORE            : 0.5543
+--------------------------------------------------
+GT               : ('konektivitas fungsi', 'berhubungan positif dengan', 'skor penurunan emosi (r = 0.62, p = .03)')
+BEST MATCH PRED  : ('kekuatan konektivitas fungsi antara vmpfc dan hippocampus', 'berhubungan positif dengan', 'skor penurunan intensitas emosi')
+SCORE            : 0.7319
+--------------------------------------------------
+GT               : ('hasil', 'menyiratkan', 'strategi reappraisal')
+BEST MATCH PRED  : ('hasil', 'menyiratkan', 'reappraisal tetap menjadi strategi regulasi emosi yang lebih efektif pada usia lanjut')
+SCORE            : 0.8359
+--------------------------------------------------
+GT               : ('strategi reappraisal', 'menjadi', 'strategi regulasi emosi yang lebih efektif')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'neural correlates of emotion regulation strategies pada lansia')
+SCORE            : 0.6743
+--------------------------------------------------
+GT               : ('hasil', 'didukung oleh', 'jaringan saraf')
+BEST MATCH PRED  : ('efektivitas reappraisal', 'didukung oleh', 'jaringan saraf yang melibatkan kontrol top‐down dan memori emosional')
+SCORE            : 0.7175
+--------------------------------------------------
+GT               : ('jaringan saraf', 'melibatkan', 'kontrol top-down')
+BEST MATCH PRED  : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+SCORE            : 0.5047
+--------------------------------------------------
+GT               : ('jaringan saraf', 'melibatkan', 'memori emosional')
+BEST MATCH PRED  : ('penelitian neuroimaging', 'menyelidiki', 'perbedaan aktivasi otak selama regulasi emosi dengan strategi reappraisal versus suppression pada populasi lansia')
+SCORE            : 0.6406
+--------------------------------------------------
+PRECISION : 0.7647
+RECALL    : 0.5000
+F1 SCORE  : 0.6047
+================================================================================
+
+================================================================================
+ID: 139
+GT               : ('penelitian', 'memiliki masalah', 'perlu dievaluasi efektivitas program literasi media berbasis permainan dalam meningkatkan kemampuan kritis siswa smp.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kurangnya pemahaman tentang bagaimana portal berita lokal memframing isu perubahan iklim, khususnya dominasi framing ekonomi dan keterbatasan framing ilmiah yang dapat menghambat kesadaran publik serta dukungan kebijakan lingkungan berbasis bukti.')
+SCORE            : 0.7234
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'pendidikan / literasi media / teknologi pendidikan')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'komunikasi massa / media studies – lingkungan (perubahan iklim)')
+SCORE            : 0.8434
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'efektivitas program literasi berbasis game pada siswa sekolah menengah pertama')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'keseimbangan framing dianggap penting untuk memperkuat kesadaran publik dan mendukung kebijakan lingkungan yang berbasis bukti.')
+SCORE            : 0.6973
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'penelitian tindakan kelas dengan desain eksperimen (kelompok eksperimen dan kontrol)')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'penelitian kualitatif dengan metode analisis wacana kritis (critical discourse analysis).')
+SCORE            : 0.8060
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data dari 120 siswa kelas vii dengan hasil pre-test dan post-test menggunakan skala critical media literacy')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', '200 artikel yang dipilih secara purposif dari lima portal berita lokal selama tahun 2022.')
+SCORE            : 0.7763
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'perbandingan pre-test dan post-test dengan uji signifikansi (p < 0.001) serta analisis kualitatif')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'analisis tematik terhadap kategori framing (ilmiah, ekonomi, politik) untuk mengidentifikasi dominasi dan kekurangan masing‐masing kerangka.')
+SCORE            : 0.7303
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'kelompok eksperimen mengalami peningkatan skor rata-rata sebesar 23 poin.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.')
+SCORE            : 0.7214
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'program game interaktif meningkatkan kemampuan kritis siswa.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.')
+SCORE            : 0.7369
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'terjadi peningkatan motivasi belajar.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.')
+SCORE            : 0.7735
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'siswa lebih mampu mengidentifikasi bias media.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'keseimbangan framing dianggap penting untuk memperkuat kesadaran publik dan mendukung kebijakan lingkungan yang berbasis bukti.')
+SCORE            : 0.7892
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pendekatan gamifikasi efektif untuk integrasi dalam kurikulum literasi media.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'keseimbangan framing dianggap penting untuk memperkuat kesadaran publik dan mendukung kebijakan lingkungan yang berbasis bukti.')
+SCORE            : 0.7568
+--------------------------------------------------
+GT               : ('penelitian tindakan kelas', 'menguji', 'dampak program literasi media')
+BEST MATCH PRED  : ('penelitian kualitatif', 'memeriksa', 'strategi framing yang diterapkan oleh lima portal berita lokal')
+SCORE            : 0.6798
+--------------------------------------------------
+GT               : ('dampak program literasi media', 'dirancang sebagai', 'permainan edukatif')
+BEST MATCH PRED  : ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+SCORE            : 0.4777
+--------------------------------------------------
+GT               : ('dampak program literasi media', 'terhadap', 'kemampuan kritis siswa smp')
+BEST MATCH PRED  : ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+SCORE            : 0.5571
+--------------------------------------------------
+GT               : ('penelitian', 'melibatkan', '120 siswa kelas vii')
+BEST MATCH PRED  : ('penelitian kualitatif', 'memilih', '200 artikel secara purposif')
+SCORE            : 0.6758
+--------------------------------------------------
+GT               : ('120 siswa kelas vii', 'dibagi menjadi', 'kelompok eksperimen')
+BEST MATCH PRED  : ('200 artikel', 'dikategorikan ke dalam', 'tiga kerangka utama (ilmiah, ekonomi, politik)')
+SCORE            : 0.4737
+--------------------------------------------------
+GT               : ('120 siswa kelas vii', 'dibagi menjadi', 'kelompok kontrol')
+BEST MATCH PRED  : ('200 artikel', 'dikategorikan ke dalam', 'tiga kerangka utama (ilmiah, ekonomi, politik)')
+SCORE            : 0.5012
+--------------------------------------------------
+GT               : ('kelompok eksperimen', 'mengikuti', 'modul game interaktif')
+BEST MATCH PRED  : ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+SCORE            : 0.5340
+--------------------------------------------------
+GT               : ('kelompok kontrol', 'menerima', 'pembelajaran konvensional')
+BEST MATCH PRED  : ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+SCORE            : 0.5045
+--------------------------------------------------
+GT               : ('modul game interaktif', 'berlangsung selama', '8 minggu')
+BEST MATCH PRED  : ('penelitian kualitatif', 'dilakukan pada', 'tahun 2022')
+SCORE            : 0.4136
+--------------------------------------------------
+GT               : ('pre-test', 'menggunakan', 'skala critical media literacy')
+BEST MATCH PRED  : ('penelitian kualitatif', 'menggunakan', 'metode analisis wacana kritis')
+SCORE            : 0.6108
+--------------------------------------------------
+GT               : ('post-test', 'menggunakan', 'skala critical media literacy')
+BEST MATCH PRED  : ('penelitian kualitatif', 'menggunakan', 'metode analisis wacana kritis')
+SCORE            : 0.6236
+--------------------------------------------------
+GT               : ('kelompok eksperimen', 'menunjukkan peningkatan', 'skor rata-rata sebesar 23 poin')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'studi menyoroti kebutuhan peningkatan keseimbangan framing antara dimensi ilmiah, ekonomi, dan politik.')
+SCORE            : 0.4706
+--------------------------------------------------
+GT               : ('analisis kualitatif', 'mengungkapkan', 'peningkatan motivasi belajar')
+BEST MATCH PRED  : ('penelitian kualitatif', 'dilakukan pada', 'tahun 2022')
+SCORE            : 0.6097
+--------------------------------------------------
+GT               : ('analisis kualitatif', 'mengungkapkan', 'peningkatan kemampuan mengidentifikasi bias media')
+BEST MATCH PRED  : ('penelitian kualitatif', 'memeriksa', 'strategi framing yang diterapkan oleh lima portal berita lokal')
+SCORE            : 0.6927
+--------------------------------------------------
+GT               : ('hasil', 'mendukung', 'integrasi pendekatan gamifikasi')
+BEST MATCH PRED  : ('studi', 'menyoroti', 'kebutuhan peningkatan keseimbangan framing')
+SCORE            : 0.5836
+--------------------------------------------------
+GT               : ('integrasi pendekatan gamifikasi', 'dalam', 'kurikulum literasi media')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'komunikasi massa / media studies – lingkungan (perubahan iklim)')
+SCORE            : 0.4650
+--------------------------------------------------
+PRECISION : 0.2727
+RECALL    : 0.2222
+F1 SCORE  : 0.2449
+================================================================================
+
+================================================================================
+ID: 224
+GT               : ('penelitian', 'memiliki masalah', 'emisi karbon indonesia masih melebihi target mitigasi sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'emisi karbon indonesia masih berada di atas target mitigasi yang ditetapkan dalam perjanjian paris, sehingga diperlukan evaluasi kebijakan energi terbarukan yang komprehensif.')
+SCORE            : 0.9705
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'energi / lingkungan / kebijakan publik')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'energi terbarukan, kebijakan publik, perubahan iklim, sistem dinamika')
+SCORE            : 0.9624
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'model dinamika sistem untuk evaluasi kebijakan energi terbarukan dalam mengurangi emisi karbon nasional indonesia')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'model dinamika sistem untuk evaluasi kebijakan energi terbarukan dalam mengurangi emisi karbon nasional indonesia')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'model dinamika sistem (system dynamics) menggunakan vensim dengan integrasi variabel ekonomi, energi, dan lingkungan')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'pemodelan dinamika sistem (system dynamics) menggunakan perangkat vensim, dengan integrasi variabel ekonomi, energi, dan lingkungan untuk periode 2020‐2050.')
+SCORE            : 0.9745
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'proyeksi konsumsi energi sektor industri dan transportasi serta kapasitas pembangkit listrik terbarukan berdasarkan rencana umum energi nasional')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'proyeksi konsumsi energi sektor industri, proyeksi konsumsi energi sektor transportasi, dan kapasitas pembangkit listrik terbarukan yang bersumber dari rencana umum energi nasional.')
+SCORE            : 0.9910
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'simulasi skenario hingga tahun 2050 untuk menganalisis dampak peningkatan pangsa energi terbarukan terhadap emisi co2 dan biaya energi')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'simulasi skenario yang mengukur dampak perubahan pangsa energi terbarukan terhadap emisi co2 nasional dan biaya energi pada tahun 2050.')
+SCORE            : 0.9955
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'peningkatan pangsa energi terbarukan menjadi 45% menurunkan emisi co2 nasional sebesar 28% pada tahun 2050.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'meningkatkan pangsa energi terbarukan menjadi 45 % dapat menurunkan emisi co2 nasional sebesar 28 % pada tahun 2050.')
+SCORE            : 0.9963
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'biaya energi menurun sebesar 12%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'peningkatan tersebut juga menghasilkan penurunan biaya energi sebesar 12 %.')
+SCORE            : 0.9623
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mendukung pengambilan keputusan dalam menyeimbangkan pertumbuhan ekonomi dan mitigasi iklim.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model dinamika sistem berfungsi sebagai alat keputusan bagi pembuat kebijakan untuk menyeimbangkan pertumbuhan ekonomi dengan upaya mitigasi iklim.')
+SCORE            : 0.9641
+--------------------------------------------------
+GT               : ('emisi karbon indonesia', 'berada di atas', 'target mitigasi')
+BEST MATCH PRED  : ('emisi karbon indonesia', 'berada di atas', 'target mitigasi')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('target mitigasi', 'ditetapkan dalam', 'perjanjian paris')
+BEST MATCH PRED  : ('target mitigasi', 'ditetapkan dalam', 'perjanjian paris')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('emisi karbon indonesia', 'menuntut', 'evaluasi kebijakan energi terbarukan yang komprehensif')
+BEST MATCH PRED  : ('emisi karbon indonesia', 'berada di atas', 'target mitigasi')
+SCORE            : 0.6033
+--------------------------------------------------
+GT               : ('penelitian', 'mengembangkan', 'model dinamika sistem')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model dinamika sistem (system dynamics)')
+SCORE            : 0.9897
+--------------------------------------------------
+GT               : ('model dinamika sistem', 'dengan', 'vensim')
+BEST MATCH PRED  : ('model dinamika sistem', 'dibangun dengan', 'vensim')
+SCORE            : 0.9045
+--------------------------------------------------
+GT               : ('model dinamika sistem', 'menggabungkan', 'variabel ekonomi, energi, dan lingkungan')
+BEST MATCH PRED  : ('model dinamika sistem', 'menggabungkan', 'variabel lingkungan')
+SCORE            : 0.9211
+--------------------------------------------------
+GT               : ('variabel ekonomi, energi, dan lingkungan', 'selama', 'periode 2020-2050')
+BEST MATCH PRED  : ('model dinamika sistem', 'berlaku selama', 'periode 2020‐2050')
+SCORE            : 0.7513
+--------------------------------------------------
+GT               : ('data input', 'meliputi', 'proyeksi konsumsi energi')
+BEST MATCH PRED  : ('data input', 'meliputi', 'proyeksi konsumsi energi sektor industri')
+SCORE            : 0.9596
+--------------------------------------------------
+GT               : ('proyeksi konsumsi energi', 'mencakup', 'sektor industri')
+BEST MATCH PRED  : ('kapasitas pembangkit listrik terbarukan', 'berdasarkan', 'rencana umum energi nasional (ruen)')
+SCORE            : 0.6103
+--------------------------------------------------
+GT               : ('proyeksi konsumsi energi', 'mencakup', 'sektor transportasi')
+BEST MATCH PRED  : ('data input', 'meliputi', 'proyeksi konsumsi energi sektor transportasi')
+SCORE            : 0.6361
+--------------------------------------------------
+GT               : ('data input', 'meliputi', 'kapasitas pembangkit listrik terbarukan')
+BEST MATCH PRED  : ('data input', 'meliputi', 'kapasitas pembangkit listrik terbarukan')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('kapasitas pembangkit listrik terbarukan', 'berdasarkan', 'rencana umum energi nasional')
+BEST MATCH PRED  : ('kapasitas pembangkit listrik terbarukan', 'berdasarkan', 'rencana umum energi nasional (ruen)')
+SCORE            : 0.9933
+--------------------------------------------------
+GT               : ('simulasi', 'mengindikasikan', 'peningkatan pangsa energi terbarukan 45%')
+BEST MATCH PRED  : ('simulasi', 'mengindikasikan bahwa', 'pangsa energi terbarukan (45 %) dapat menurunkan emisi co2 nasional (28 %) pada tahun 2050')
+SCORE            : 0.8617
+--------------------------------------------------
+GT               : ('peningkatan pangsa energi terbarukan 45%', 'menurunkan', 'emisi co2 nasional sebesar 28%')
+BEST MATCH PRED  : ('pangsa energi terbarukan (45 %)', 'menurunkan', 'biaya energi (12 %)')
+SCORE            : 0.7639
+--------------------------------------------------
+GT               : ('emisi co2 nasional sebesar 28%', 'terjadi pada', 'tahun 2050')
+BEST MATCH PRED  : ('model dinamika sistem', 'berlaku selama', 'periode 2020‐2050')
+SCORE            : 0.5596
+--------------------------------------------------
+GT               : ('peningkatan pangsa energi terbarukan 45%', 'menurunkan', 'biaya energi sebesar 12%')
+BEST MATCH PRED  : ('pangsa energi terbarukan (45 %)', 'menurunkan', 'biaya energi (12 %)')
+SCORE            : 0.9608
+--------------------------------------------------
+GT               : ('model dinamika sistem', 'menyediakan alat bagi', 'pembuat kebijakan')
+BEST MATCH PRED  : ('model dinamika sistem', 'menyediakan', 'alat keputusan bagi pembuat kebijakan')
+SCORE            : 0.8963
+--------------------------------------------------
+GT               : ('pembuat kebijakan', 'untuk menyeimbangkan', 'pertumbuhan ekonomi')
+BEST MATCH PRED  : ('alat keputusan', 'membantu menyeimbangkan', 'pertumbuhan ekonomi')
+SCORE            : 0.8250
+--------------------------------------------------
+GT               : ('pembuat kebijakan', 'untuk menyeimbangkan', 'mitigasi iklim')
+BEST MATCH PRED  : ('alat keputusan', 'membantu menyeimbangkan', 'mitigasi iklim')
+SCORE            : 0.8250
+--------------------------------------------------
+PRECISION : 1.0000
+RECALL    : 0.8571
+F1 SCORE  : 0.9231
+================================================================================
+
+================================================================================
+ID: 291
+GT               : ('penelitian', 'memiliki masalah', 'pengembangan aplikasi iot pada edge computing menghadapi tantangan heterogenitas perangkat dan keterbatasan sumber daya.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'pengembangan aplikasi internet of things (iot) pada lingkungan edge computing masih menghadapi tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya.')
+SCORE            : 0.9727
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'rekayasa perangkat lunak / iot / edge computing')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'computer science – software engineering, internet of things, edge computing')
+SCORE            : 0.9305
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'pendekatan model-driven engineering untuk pengembangan aplikasi iot berbasis edge computing')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pendekatan model-driven engineering untuk pengembangan aplikasi iot berbasis edge computing')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'model-driven engineering (mde) dengan meta-model khusus iot untuk otomatisasi generasi kode dan adaptor komunikasi')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'model-driven engineering (mde) dengan meta‐model khusus iot untuk otomatisasi generasi kode konfigurasi dan adaptor komunikasi.')
+SCORE            : 0.9941
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'implementasi prototipe pada tiga skenario smart-city dan pengukuran waktu pengembangan | konsumsi memori | serta latensi jaringan')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengukuran waktu pengembangan, konsumsi memori, dan latensi jaringan; perbandingan dengan pendekatan tradisional (metrik: pengurangan waktu pengkodean 42 % dan penurunan penggunaan memori hingga 18 %).')
+SCORE            : 0.8818
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'waktu pengkodean berkurang sebesar 42%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional.')
+SCORE            : 0.9754
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'penggunaan memori menurun hingga 18%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional.')
+SCORE            : 0.9811
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'interoperabilitas antar perangkat meningkat.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'peningkatan konsistensi interoperabilitas antar perangkat.')
+SCORE            : 0.9619
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pendekatan mde lebih efisien dibandingkan pendekatan tradisional.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional.')
+SCORE            : 0.7918
+--------------------------------------------------
+GT               : ('pengembangan aplikasi iot', 'pada', 'edge computing')
+BEST MATCH PRED  : ('pengembangan aplikasi iot pada edge computing', 'menghadapi', 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya')
+SCORE            : 0.6734
+--------------------------------------------------
+GT               : ('pengembangan aplikasi iot', 'menghadapi', 'tantangan heterogenitas perangkat')
+BEST MATCH PRED  : ('pengembangan aplikasi iot pada edge computing', 'menghadapi', 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya')
+SCORE            : 0.9000
+--------------------------------------------------
+GT               : ('pengembangan aplikasi iot', 'menghadapi', 'tantangan kepatuhan pada batasan sumber daya')
+BEST MATCH PRED  : ('pengembangan aplikasi iot pada edge computing', 'menghadapi', 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya')
+SCORE            : 0.8293
+--------------------------------------------------
+GT               : ('penelitian', 'mengusulkan', 'kerangka kerja model-driven engineering (mde)')
+BEST MATCH PRED  : ('penelitian', 'mengusulkan', 'kerangka kerja mde')
+SCORE            : 0.8401
+--------------------------------------------------
+GT               : ('kerangka kerja model-driven engineering (mde)', 'memanfaatkan', 'meta-model khusus iot')
+BEST MATCH PRED  : ('kerangka kerja mde', 'memanfaatkan', 'meta‐model khusus iot')
+SCORE            : 0.8377
+--------------------------------------------------
+GT               : ('meta-model khusus iot', 'untuk menghasilkan', 'kode konfigurasi')
+BEST MATCH PRED  : ('meta‐model khusus iot', 'secara otomatis menghasilkan', 'kode konfigurasi dan adaptor komunikasi')
+SCORE            : 0.8365
+--------------------------------------------------
+GT               : ('meta-model khusus iot', 'untuk menghasilkan', 'adaptor komunikasi')
+BEST MATCH PRED  : ('meta‐model khusus iot', 'secara otomatis menghasilkan', 'kode konfigurasi dan adaptor komunikasi')
+SCORE            : 0.8857
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'metode evaluasi')
+BEST MATCH PRED  : ('penelitian', 'mengusulkan', 'kerangka kerja mde')
+SCORE            : 0.7616
+--------------------------------------------------
+GT               : ('metode evaluasi', 'dengan mengimplementasi', 'prototipe')
+BEST MATCH PRED  : ('evaluasi', 'dilakukan dengan mengimplementasikan', 'prototipe pada tiga skenario smart‐city')
+SCORE            : 0.8000
+--------------------------------------------------
+GT               : ('prototipe', 'diterapkan pada', 'skenario smart-city')
+BEST MATCH PRED  : ('evaluasi', 'dilakukan dengan mengimplementasikan', 'prototipe pada tiga skenario smart‐city')
+SCORE            : 0.6893
+--------------------------------------------------
+GT               : ('skenario smart-city', 'melibatkan', 'sensor suhu')
+BEST MATCH PRED  : ('skenario smart‐city', 'melibatkan', 'sensor suhu, kamera cctv, dan actuator lampu jalan')
+SCORE            : 0.9216
+--------------------------------------------------
+GT               : ('skenario smart-city', 'melibatkan', 'kamera cctv')
+BEST MATCH PRED  : ('skenario smart‐city', 'melibatkan', 'sensor suhu, kamera cctv, dan actuator lampu jalan')
+SCORE            : 0.8683
+--------------------------------------------------
+GT               : ('skenario smart-city', 'melibatkan', 'aktuator lampu jalan')
+BEST MATCH PRED  : ('skenario smart‐city', 'melibatkan', 'sensor suhu, kamera cctv, dan actuator lampu jalan')
+SCORE            : 0.8852
+--------------------------------------------------
+GT               : ('metode evaluasi', 'mengukur', 'waktu pengembangan')
+BEST MATCH PRED  : ('evaluasi', 'mengukur', 'waktu pengembangan, konsumsi memori, dan latensi jaringan')
+SCORE            : 0.8370
+--------------------------------------------------
+GT               : ('metode evaluasi', 'mengukur', 'konsumsi memori')
+BEST MATCH PRED  : ('evaluasi', 'mengukur', 'waktu pengembangan, konsumsi memori, dan latensi jaringan')
+SCORE            : 0.9022
+--------------------------------------------------
+GT               : ('metode evaluasi', 'mengukur', 'latensi jaringan')
+BEST MATCH PRED  : ('evaluasi', 'mengukur', 'waktu pengembangan, konsumsi memori, dan latensi jaringan')
+SCORE            : 0.7759
+--------------------------------------------------
+GT               : ('hasil', 'menunjukkan', 'pengurangan waktu pengodean sebesar 42%')
+BEST MATCH PRED  : ('hasil', 'menunjukkan', 'pengurangan waktu pengkodean sebesar 42 % dibandingkan pendekatan tradisional')
+SCORE            : 0.9447
+--------------------------------------------------
+GT               : ('hasil', 'menunjukkan', 'penurunan penggunaan memori hingga 18%')
+BEST MATCH PRED  : ('hasil', 'menunjukkan', 'penurunan penggunaan memori hingga 18 % dibandingkan pendekatan tradisional')
+SCORE            : 0.9882
+--------------------------------------------------
+GT               : ('penurunan penggunaan memori hingga 18%', 'dibandingkan', 'pendekatan tradisional')
+BEST MATCH PRED  : ('pengembangan aplikasi iot pada edge computing', 'menghadapi', 'tantangan integrasi heterogenitas perangkat dan kepatuhan terhadap batasan sumber daya')
+SCORE            : 0.4263
+--------------------------------------------------
+GT               : ('hasil', 'menunjukkan', 'meningkatkan konsistensi interoperabilitas antar perangkat')
+BEST MATCH PRED  : ('hasil', 'meningkatkan', 'konsistensi interoperabilitas antar perangkat')
+SCORE            : 0.8876
+--------------------------------------------------
+PRECISION : 0.9474
+RECALL    : 0.8966
+F1 SCORE  : 0.9213
+================================================================================
+
+================================================================================
+ID: 308
+GT               : ('penelitian', 'memiliki masalah', 'ketidakpastian ekonomi akibat covid-19 memerlukan evaluasi efektivitas kebijakan fiskal sebagai instrumen stabilisasi ekonomi di negara berkembang.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'ketidakpastian ekonomi yang dipicu oleh pandemi covid‐19 dan kebutuhan untuk menilai sejauh mana kebijakan fiskal dapat menstabilkan ekonomi negara‐negara berkembang.')
+SCORE            : 0.9628
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'ekonomi makro / kebijakan fiskal')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'ekonomi makro / kebijakan fiskal / ekonomi pembangunan')
+SCORE            : 0.9695
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid-19 di negara berkembang')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid‐19 di negara berkembang')
+SCORE            : 0.9976
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'model var struktural dengan analisis data kuartalan')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'model var struktural yang diaplikasikan pada data kuartalan tahun 2018‐2022.')
+SCORE            : 0.9491
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data kuartalan tahun 2018-2022 dari 15 negara berkembang')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data kuartalan 2018‐2022 dari 15 negara berkembang, meliputi variabel pengeluaran pemerintah, defisit fiskal, dan pdb riil.')
+SCORE            : 0.9434
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'stimulus fiskal sebesar 5% pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'stimulus fiskal sebesar 5 % pdb meningkatkan pertumbuhan ekonomi sebesar 1,2 poin persentase dalam jangka pendek.')
+SCORE            : 0.9997
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'stimulus fiskal menurunkan tingkat pengangguran sebesar 0,8 poin persentase.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'stimulus fiskal yang sama menurunkan tingkat pengangguran sebesar 0,8 poin persentase dalam jangka pendek.')
+SCORE            : 0.9889
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'respons fiskal yang cepat dan terarah penting dalam stabilisasi ekonomi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'respons fiskal yang cepat dan terarah terbukti penting untuk menstabilkan ekonomi selama krisis.')
+SCORE            : 0.9832
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi perancangan paket stimulus pada krisis kesehatan serupa.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi pembuat kebijakan dalam merancang paket stimulus yang efektif pada krisis kesehatan serupa.')
+SCORE            : 0.9882
+--------------------------------------------------
+GT               : ('ketidakpastian ekonomi', 'dipicu oleh', 'covid-19')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'efektivitas kebijakan fiskal dalam menstabilkan ekonomi selama pandemi covid‐19 di negara berkembang')
+SCORE            : 0.4713
+--------------------------------------------------
+GT               : ('kebijakan fiskal', 'sebagai', 'instrumen stabilisasi')
+BEST MATCH PRED  : ('kebijakan fiskal', 'berperan sebagai', 'instrumen stabilisasi')
+SCORE            : 0.9534
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'model var struktural')
+BEST MATCH PRED  : ('penelitian', 'menggabungkan', 'model var struktural')
+SCORE            : 0.8918
+--------------------------------------------------
+GT               : ('model var struktural', 'dengan', 'data kuartalan 2018-2022')
+BEST MATCH PRED  : ('model var struktural', 'menggunakan', 'data kuartalan 2018‐2022')
+SCORE            : 0.9324
+--------------------------------------------------
+GT               : ('data kuartalan 2018-2022', 'berasal dari', '15 negara berkembang')
+BEST MATCH PRED  : ('data kuartalan 2018‐2022', 'mencakup', '15 negara berkembang')
+SCORE            : 0.9112
+--------------------------------------------------
+GT               : ('data kuartalan 2018-2022', 'mencakup', 'pengeluaran pemerintah')
+BEST MATCH PRED  : ('data kuartalan 2018‐2022', 'mencakup', 'pengeluaran pemerintah')
+SCORE            : 0.9950
+--------------------------------------------------
+GT               : ('data kuartalan 2018-2022', 'mencakup', 'defisit fiskal')
+BEST MATCH PRED  : ('data kuartalan 2018‐2022', 'mencakup', 'defisit fiskal')
+SCORE            : 0.9950
+--------------------------------------------------
+GT               : ('data kuartalan 2018-2022', 'mencakup', 'pdb riil')
+BEST MATCH PRED  : ('data kuartalan 2018‐2022', 'mencakup', 'pdb riil')
+SCORE            : 0.9950
+--------------------------------------------------
+GT               : ('stimulus fiskal 5% pdb', 'meningkatkan', 'pertumbuhan ekonomi 1.2 poin persentase dalam jangka pendek')
+BEST MATCH PRED  : ('stimulus fiskal 5 % pdb', 'meningkatkan', 'pertumbuhan ekonomi (1,2 poin persentase, jangka pendek)')
+SCORE            : 0.9868
+--------------------------------------------------
+GT               : ('stimulus fiskal 5% pdb', 'menurunkan', 'tingkat pengangguran 0.8 poin persentase')
+BEST MATCH PRED  : ('stimulus fiskal 5 % pdb', 'menurunkan', 'tingkat pengangguran (0,8 poin persentase, jangka pendek)')
+SCORE            : 0.9784
+--------------------------------------------------
+GT               : ('temuan penelitian', 'menegaskan', 'pentingnya respons fiskal yang cepat dan terarah')
+BEST MATCH PRED  : ('temuan', 'menegaskan pentingnya', 'respons fiskal cepat dan terarah')
+SCORE            : 0.8845
+--------------------------------------------------
+GT               : ('temuan penelitian', 'memberi dasar dalam', 'merancang paket stimulus yang efektif')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi pembuat kebijakan dalam merancang paket stimulus yang efektif pada krisis kesehatan serupa.')
+SCORE            : 0.7839
+--------------------------------------------------
+GT               : ('merancang paket stimulus yang efektif', 'pada', 'krisis kesehatan serupa')
+BEST MATCH PRED  : ('paket stimulus', 'efektif pada', 'krisis kesehatan serupa')
+SCORE            : 0.8925
+--------------------------------------------------
+PRECISION : 0.8750
+RECALL    : 0.9545
+F1 SCORE  : 0.9130
+================================================================================
+
+================================================================================
+ID: 353
+GT               : ('penelitian', 'memiliki masalah', 'implementasi kebijakan pendidikan inklusif menghadapi tantangan infrastruktur dan kompetensi guru dalam mencapai integrasi penuh serta meningkatkan pencapaian akademik siswa berkebutuhan khusus.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat menghadapi tantangan infrastruktur dan kompetensi guru, serta perlu dievaluasi dampaknya terhadap pencapaian akademik siswa berkebutuhan khusus.')
+SCORE            : 0.9746
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'pendidikan / pendidikan inklusif / kebijakan pendidikan')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'pendidikan / kebijakan pendidikan inklusif')
+SCORE            : 0.9930
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'implementasi kebijakan pendidikan inklusif: analisis kasus di jawa barat')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'implementasi kebijakan pendidikan inklusif: analisis kasus di jawa barat')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'pendekatan mixed-methods dengan analisis dokumen, survei, dan wawancara mendalam')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'pendekatan mixed‐methods yang mencakup analisis dokumen kebijakan, survei terhadap 1.200 guru, dan wawancara mendalam dengan 45 orang tua serta kepala sekolah.')
+SCORE            : 0.8989
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'survei terhadap 1.200 guru serta wawancara dengan 45 orang tua dan kepala sekolah')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', '- dokumen kebijakan pendidikan inklusif- data survei dari 1.200 guru- transkrip wawancara mendalam dengan 45 orang tua dan kepala sekolah')
+SCORE            : 0.9326
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'nilai ujian nasional siswa inklusif meningkat sebesar 7,5%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'nilai ujian nasional siswa inklusif meningkat rata‐rata sebesar 7,5 %.')
+SCORE            : 0.9967
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15% setelah pelatihan diferensiasi kurikulum.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15 % setelah mengikuti pelatihan diferensiasi kurikulum.')
+SCORE            : 0.9988
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pelatihan diferensiasi kurikulum berkontribusi pada peningkatan kesiapan guru dan hasil akademik.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15 % setelah mengikuti pelatihan diferensiasi kurikulum.')
+SCORE            : 0.9274
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'rekomendasi mencakup penguatan program pelatihan guru dan penyediaan sumber belajar adaptif.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.')
+SCORE            : 0.9777
+--------------------------------------------------
+GT               : ('penelitian', 'mengeksplorasi', 'implementasi kebijakan pendidikan inklusif')
+BEST MATCH PRED  : ('penelitian', 'mengeksplorasi', 'implementasi kebijakan pendidikan inklusif di provinsi jawa barat')
+SCORE            : 0.9721
+--------------------------------------------------
+GT               : ('implementasi kebijakan pendidikan inklusif', 'di', 'provinsi jawa barat')
+BEST MATCH PRED  : ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'infrastruktur')
+SCORE            : 0.6036
+--------------------------------------------------
+GT               : ('implementasi kebijakan pendidikan inklusif', 'memiliki dampak terhadap', 'pencapaian akademik siswa berkebutuhan khusus')
+BEST MATCH PRED  : ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'kompetensi guru')
+SCORE            : 0.6965
+--------------------------------------------------
+GT               : ('latar belakangnya', 'adalah', 'kebijakan nasional')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'analisis dokumen kebijakan')
+SCORE            : 0.5970
+--------------------------------------------------
+GT               : ('kebijakan nasional', 'menuntut', 'integrasi penuh')
+BEST MATCH PRED  : ('kebijakan nasional', 'menuntut', 'integrasi penuh')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('kebijakan nasional', 'masih menghadapi', 'tantangan infrastruktur')
+BEST MATCH PRED  : ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'infrastruktur')
+SCORE            : 0.6687
+--------------------------------------------------
+GT               : ('kebijakan nasional', 'masih menghadapi', 'tantangan kompetensi guru')
+BEST MATCH PRED  : ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'kompetensi guru')
+SCORE            : 0.6298
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'pendekatan mixed-methods')
+BEST MATCH PRED  : ('metode', 'merupakan', 'mixed‐methods')
+SCORE            : 0.7874
+--------------------------------------------------
+GT               : ('pendekatan mixed-methods', 'meliputi', 'analisis dokumen kebijakan')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'analisis dokumen kebijakan')
+SCORE            : 0.9745
+--------------------------------------------------
+GT               : ('pendekatan mixed-methods', 'meliputi', 'survei')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'analisis dokumen kebijakan')
+SCORE            : 0.7617
+--------------------------------------------------
+GT               : ('survei', 'dilakukan pada', '1.200 guru')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'survei terhadap 1.200 guru')
+SCORE            : 0.6847
+--------------------------------------------------
+GT               : ('pendekatan mixed-methods', 'meliputi', 'wawancara mendalam')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'wawancara mendalam dengan 45 orang tua dan kepala sekolah')
+SCORE            : 0.8277
+--------------------------------------------------
+GT               : ('wawancara mendalam', 'dilakukan dengan', '45 orang tua dan kepala sekolah')
+BEST MATCH PRED  : ('mixed‐methods', 'meliputi', 'wawancara mendalam dengan 45 orang tua dan kepala sekolah')
+SCORE            : 0.6343
+--------------------------------------------------
+GT               : ('temuan utama', 'menunjukkan', 'peningkatan rata-rata nilai ujian nasional siswa inklusi')
+BEST MATCH PRED  : ('temuan utama', 'menunjukkan peningkatan', 'nilai ujian nasional siswa inklusif sebesar 7, 5 %')
+SCORE            : 0.7965
+--------------------------------------------------
+GT               : ('peningkatan rata-rata nilai ujian nasional siswa inklusi', 'sebesar', '75%')
+BEST MATCH PRED  : ('implementasi kebijakan pendidikan inklusif', 'menghadapi tantangan', 'infrastruktur')
+SCORE            : 0.4545
+--------------------------------------------------
+GT               : ('temuan utama', 'menunjukkan', 'peningkatan persepsi kesiapan guru')
+BEST MATCH PRED  : ('temuan utama', 'menunjukkan peningkatan', 'persepsi kesiapan guru sebesar 15 % setelah pelatihan diferensiasi kurikulum')
+SCORE            : 0.7802
+--------------------------------------------------
+GT               : ('peningkatan persepsi kesiapan guru', 'sebesar', '15%')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'persepsi kesiapan guru meningkat sebesar 15 % setelah mengikuti pelatihan diferensiasi kurikulum.')
+SCORE            : 0.4715
+--------------------------------------------------
+GT               : ('peningkatan persepsi kesiapan guru', 'setelah', 'pelatihan diferensiasi kurikulum')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.')
+SCORE            : 0.5607
+--------------------------------------------------
+GT               : ('penelitian', 'memberikan', 'rekomendasi kebijakan')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.')
+SCORE            : 0.7333
+--------------------------------------------------
+GT               : ('rekomendasi kebijakan', 'untuk memperkuat', 'program pelatihan guru')
+BEST MATCH PRED  : ('penelitian', 'memberikan rekomendasi kebijakan untuk memperkuat', 'program pelatihan guru')
+SCORE            : 0.6879
+--------------------------------------------------
+GT               : ('rekomendasi kebijakan', 'untuk memperkuat', 'penyediaan sumber belajar adaptif')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi kebijakan: memperkuat program pelatihan guru dan menyediakan sumber belajar adaptif.')
+SCORE            : 0.6062
+--------------------------------------------------
+PRECISION : 0.8182
+RECALL    : 0.5667
+F1 SCORE  : 0.6696
+================================================================================
+
+================================================================================
+ID: 532
+GT               : ('penelitian', 'memiliki masalah', 'penjadwalan produksi merupakan masalah kombinatorial np-hard yang sulit diselesaikan secara optimal dalam konteks industri manufaktur.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kurangnya transparansi dalam rantai pasokan menimbulkan risiko keamanan dan efisiensi, sehingga diperlukan solusi teknologi yang dapat meningkatkan visibilitas dan keandalan pencatatan transaksi.')
+SCORE            : 0.7686
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'komputasi kuantum / optimasi / manufaktur')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'blockchain / teknologi ledger terdistribusi, manajemen rantai pasokan, keamanan informasi')
+SCORE            : 0.7187
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'algoritma kuantum variasional untuk penyelesaian masalah penjadwalan produksi')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'implementasi konsensus proof-of-stake pada blockchain untuk transparansi rantai pasokan')
+SCORE            : 0.7377
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'pendekatan quantum approximate optimization algorithm (qaoa) dengan pemetaan fungsi biaya ke hamiltonian kuantum')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'perancangan protokol blockchain berbasis proof-of-stake (pos) yang diintegrasikan dengan smart contract untuk pencatatan transaksi logistik, diikuti dengan eksperimen simulasi pada jaringan 200 node.')
+SCORE            : 0.7074
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'eksperimen pada simulator ibm qiskit dan perangkat d-wave advantage, perbandingan dengan algoritma genetika konvensional, serta analisis sensitivitas parameter gamma dan beta')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengukuran throughput, finalitas, dan konsumsi energi pada simulasi jaringan; perbandingan hasil dengan protokol proof-of-work tradisional.')
+SCORE            : 0.7694
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'qaoa menghasilkan nilai gap optimal rata-rata 2,8% lebih baik dibandingkan algoritma genetika konvensional.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'throughput meningkat hingga 1,8 kali lipat dibandingkan protokol proof-of-work.')
+SCORE            : 0.7695
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'evaluasi dilakukan pada ukuran masalah 20 tugas.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.')
+SCORE            : 0.7541
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'parameter gamma dan beta menunjukkan stabilitas konvergensi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.')
+SCORE            : 0.7723
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'stabilitas konvergensi dicapai pada kedalaman ansatz ≤ 3.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.')
+SCORE            : 0.7456
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'algoritma kuantum berpotensi untuk optimasi produksi skala menengah.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan mendukung adopsi konsensus proof-of-stake sebagai solusi skalabel untuk meningkatkan transparansi rantai pasokan.')
+SCORE            : 0.7585
+--------------------------------------------------
+GT               : ('penjadwalan produksi', 'merupakan', 'masalah kombinatorial np-hard')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.5493
+--------------------------------------------------
+GT               : ('masalah kombinatorial np-hard', 'sering dihadapi oleh', 'industri manufaktur')
+BEST MATCH PRED  : ('smart contract', 'digunakan untuk', 'pencatatan transaksi logistik')
+SCORE            : 0.4660
+--------------------------------------------------
+GT               : ('studi', 'memperkenalkan', 'quantum approximate optimization algorithm (qaoa)')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'throughput meningkat hingga 1,8 kali lipat dibandingkan protokol proof-of-work.')
+SCORE            : 0.5834
+--------------------------------------------------
+GT               : ('quantum approximate optimization algorithm (qaoa)', 'memetakan', 'fungsi biaya penjadwalan')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.4356
+--------------------------------------------------
+GT               : ('fungsi biaya penjadwalan', 'ke dalam', 'hamiltonian kuantum')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.4081
+--------------------------------------------------
+GT               : ('studi', 'menggunakan', 'simulator ibm qiskit')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengukuran throughput, finalitas, dan konsumsi energi pada simulasi jaringan; perbandingan hasil dengan protokol proof-of-work tradisional.')
+SCORE            : 0.6737
+--------------------------------------------------
+GT               : ('simulator ibm qiskit', 'menggunakan', '12 qubit')
+BEST MATCH PRED  : ('simulasi jaringan 200 node', 'menggunakan', 'dataset transaksi barang konsumen')
+SCORE            : 0.4938
+--------------------------------------------------
+GT               : ('studi', 'menggunakan', 'perangkat keras quantum annealer d-wave advantage')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengukuran throughput, finalitas, dan konsumsi energi pada simulasi jaringan; perbandingan hasil dengan protokol proof-of-work tradisional.')
+SCORE            : 0.6226
+--------------------------------------------------
+GT               : ('hasil eksperimen', 'menunjukkan', 'solusi')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.6560
+--------------------------------------------------
+GT               : ('solusi', 'memiliki', 'nilai gap optimal 2.8%')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.5739
+--------------------------------------------------
+GT               : ('nilai gap optimal 2.8%', 'lebih baik dibandingkan', 'algoritma genetika konvensional')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.3348
+--------------------------------------------------
+GT               : ('perbandingan', 'dilakukan pada', 'ukuran masalah 20 tugas')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.6682
+--------------------------------------------------
+GT               : ('analisis sensitivitas', 'dengan', 'parameter gamma')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.5990
+--------------------------------------------------
+GT               : ('analisis sensitivitas', 'dengan', 'parameter beta')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.5971
+--------------------------------------------------
+GT               : ('stabilitas konvergensi', 'pada', 'kedalaman ansatz ≤ 3')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.4991
+--------------------------------------------------
+GT               : ('stabilitas konvergensi', 'membuka', 'peluang penggunaan algoritma kuantum')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'finalitas')
+SCORE            : 0.3922
+--------------------------------------------------
+GT               : ('peluang penggunaan algoritma kuantum', 'dalam', 'optimasi produksi skala menengah')
+BEST MATCH PRED  : ('evaluasi', 'mencakup', 'konsumsi energi')
+SCORE            : 0.4357
+--------------------------------------------------
+PRECISION : 0.2083
+RECALL    : 0.2222
+F1 SCORE  : 0.2151
+================================================================================
+
+================================================================================
+ID: 576
+GT               : ('penelitian', 'memiliki masalah', 'perlu dianalisis hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional di indonesia serta faktor-faktor yang memengaruhinya.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kurangnya pemahaman yang kuantitatif tentang bagaimana investasi infrastruktur memengaruhi pertumbuhan ekonomi regional di indonesia, khususnya variasi dampaknya antar provinsi dengan tingkat urbanisasi yang berbeda.')
+SCORE            : 0.9482
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'ekonomi regional / pembangunan ekonomi / kebijakan publik')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'ekonomi regional / kebijakan publik / ekonomi pembangunan')
+SCORE            : 0.9985
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'pengaruh investasi infrastruktur terhadap pertumbuhan ekonomi regional di indonesia')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pengaruh investasi infrastruktur terhadap pertumbuhan ekonomi regional di indonesia')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'regresi panel data dengan teknik fixed effects dan generalized method of moments')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'regresi panel data dengan teknik estimasi fixed effects dan generalized method of moments (gmm), mengontrol variabel‐variabel seperti tingkat pendidikan, sumber daya alam, dan kebijakan fiskal.')
+SCORE            : 0.9208
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data panel dari 34 provinsi indonesia selama periode 2005-2020')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data panel provinsi indonesia (34 provinsi) selama periode 2005‐2020, mencakup variabel belanja infrastruktur publik, pdb regional, tingkat pendidikan, sumber daya alam, kebijakan fiskal, dan tingkat urbanisasi.')
+SCORE            : 0.9298
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis regresi dengan kontrol variabel pendidikan, sumber daya alam, dan kebijakan fiskal')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'estimasi koefisien regresi (dampak persentase) dan uji signifikansi statistik untuk menilai pengaruh investasi infrastruktur terhadap pertumbuhan pdb regional; analisis heterogenitas efek berdasarkan tingkat urbanisasi provinsi.')
+SCORE            : 0.8491
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'peningkatan 1% belanja infrastruktur publik meningkatkan pdb regional sebesar 0,45%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'setiap peningkatan 1 % dalam belanja infrastruktur publik meningkatkan rata‐rata pdb regional sebesar 0,45 %.')
+SCORE            : 0.9901
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'dampak lebih signifikan pada provinsi dengan tingkat urbanisasi rendah.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'efek positif investasi infrastruktur lebih kuat di provinsi dengan tingkat urbanisasi rendah.')
+SCORE            : 0.9258
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'investasi infrastruktur berperan sebagai katalisator pembangunan ekonomi terdesentralisasi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'alokasi anggaran infrastruktur yang terarah diidentifikasi sebagai katalisator utama bagi pembangunan ekonomi terdesentralisasi.')
+SCORE            : 0.9698
+--------------------------------------------------
+GT               : ('penelitian', 'mengkaji', 'hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional')
+BEST MATCH PRED  : ('penelitian', 'mengkaji hubungan antara', 'investasi infrastruktur dan pertumbuhan ekonomi regional')
+SCORE            : 0.8818
+--------------------------------------------------
+GT               : ('hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional', 'pada', '34 provinsi indonesia')
+BEST MATCH PRED  : ('penelitian', 'mencakup', '34 provinsi indonesia')
+SCORE            : 0.6752
+--------------------------------------------------
+GT               : ('hubungan antara investasi infrastruktur dan pertumbuhan ekonomi regional', 'selama', 'periode 2005-2020')
+BEST MATCH PRED  : ('penelitian', 'mencakup periode', '2005‐2020')
+SCORE            : 0.5699
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'model regresi panel data')
+BEST MATCH PRED  : ('analisis', 'menggunakan', 'model regresi panel data')
+SCORE            : 0.9054
+--------------------------------------------------
+GT               : ('model regresi panel data', 'dengan', 'teknik estimasi fixed effects')
+BEST MATCH PRED  : ('model regresi panel data', 'menggunakan teknik estimasi', 'fixed effects')
+SCORE            : 0.7536
+--------------------------------------------------
+GT               : ('model regresi panel data', 'dengan', 'generalized method of moments')
+BEST MATCH PRED  : ('model regresi panel data', 'menggunakan teknik estimasi', 'generalized method of moments (gmm)')
+SCORE            : 0.7959
+--------------------------------------------------
+GT               : ('analisis', 'mengontrol', 'variabel kontrol')
+BEST MATCH PRED  : ('analisis', 'mengontrol', 'variabel kontrol')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('variabel kontrol', 'mencakup', 'tingkat pendidikan')
+BEST MATCH PRED  : ('variabel kontrol', 'meliputi', 'tingkat pendidikan')
+SCORE            : 0.9923
+--------------------------------------------------
+GT               : ('variabel kontrol', 'mencakup', 'sumber daya alam')
+BEST MATCH PRED  : ('variabel kontrol', 'meliputi', 'sumber daya alam')
+SCORE            : 0.9923
+--------------------------------------------------
+GT               : ('variabel kontrol', 'mencakup', 'kebijakan fiskal')
+BEST MATCH PRED  : ('variabel kontrol', 'meliputi', 'kebijakan fiskal')
+SCORE            : 0.9923
+--------------------------------------------------
+GT               : ('setiap peningkatan 1% dalam belanja infrastruktur publik', 'berkontribusi pada', 'kenaikan rata-rata 0,45% pdb regional')
+BEST MATCH PRED  : ('setiap peningkatan 1 % dalam, belanja infrastruktur publik', 'berkontribusi pada kenaikan rata-rata 0', '45 % pdb regional')
+SCORE            : 0.7585
+--------------------------------------------------
+GT               : ('kenaikan rata-rata 0,45% pdb regional', 'lebih signifikan pada', 'provinsi dengan tingkat urbanisasi rendah')
+BEST MATCH PRED  : ('efek', 'lebih signifikan pada', 'provinsi dengan tingkat urbanisasi rendah')
+SCORE            : 0.7382
+--------------------------------------------------
+GT               : ('temuan penelitian', 'menegaskan', 'pentingnya alokasi anggaran infrastruktur yang terarah')
+BEST MATCH PRED  : ('temuan', 'menegaskan pentingnya', 'alokasi anggaran infrastruktur terarah')
+SCORE            : 0.8747
+--------------------------------------------------
+GT               : ('pentingnya alokasi anggaran infrastruktur yang terarah', 'sebagai', 'katalisator pembangunan ekonomi terdesentralisasi')
+BEST MATCH PRED  : ('alokasi anggaran infrastruktur terarah', 'menjadi', 'katalisator pembangunan ekonomi terdesentralisasi')
+SCORE            : 0.9567
+--------------------------------------------------
+PRECISION : 0.9130
+RECALL    : 0.8696
+F1 SCORE  : 0.8908
+================================================================================
+
+================================================================================
+ID: 661
+GT               : ('penelitian', 'memiliki masalah', 'perlu diketahui tingkat literasi media digital remaja serta faktor-faktor yang memengaruhi kemampuan kritis | etika | dan produksi konten di era pasca pandemi.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'menilai tingkat literasi media digital pada remaja usia 13‐18 tahun di jakarta setelah pandemi covid‐19 serta mengidentifikasi faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten media, khususnya rendahnya kemampuan evaluasi sumber.')
+SCORE            : 0.9584
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'pendidikan / literasi digital / ilmu komunikasi')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'pendidikan / media studies / digital literacy')
+SCORE            : 0.9567
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post-pandemi')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post‐pandemi')
+SCORE            : 0.9995
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'survei kuantitatif dengan kuesioner terstandardisasi dan analisis statistik deskriptif serta regresi berganda')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'survei kuantitatif dengan kuesioner terstandardisasi (adaptasi media literacy scale), analisis statistik deskriptif dan regresi berganda.')
+SCORE            : 0.9273
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data dari 842 responden remaja usia 13-18 tahun melalui kuesioner daring berbasis media literacy scale (mls)')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', '842 responden remaja berusia 13‐18 tahun yang mengisi kuesioner daring di wilayah jakarta.')
+SCORE            : 0.8812
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan regresi berganda dengan uji signifikansi (p < 0,01)')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan regresi berganda; signifikansi faktor‐faktor diuji dengan nilai p < 0,01.')
+SCORE            : 0.9791
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', '62% responden memiliki literasi media yang memadai.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', '62 % responden memiliki literasi media yang memadai, namun hanya 38 % yang memiliki kemampuan evaluasi sumber yang baik.')
+SCORE            : 0.9470
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'kemampuan evaluasi sumber masih rendah (38%).')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', '62 % responden memiliki literasi media yang memadai, namun hanya 38 % yang memiliki kemampuan evaluasi sumber yang baik.')
+SCORE            : 0.8469
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pendidikan orang tua, frekuensi penggunaan media sosial, dan program literasi sekolah berpengaruh signifikan terhadap literasi media digital.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'pendidikan orang tua, frekuensi penggunaan media sosial, dan partisipasi dalam program literasi sekolah terbukti menjadi faktor signifikan yang memengaruhi literasi media digital.')
+SCORE            : 0.9963
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'temuan mendukung pengembangan kebijakan pendidikan untuk integrasi literasi media dalam kurikulum menengah.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.')
+SCORE            : 0.9904
+--------------------------------------------------
+GT               : ('penelitian', 'menginvestigasi', 'literasi media digital')
+BEST MATCH PRED  : ('penelitian', 'menginvestigasi', 'tingkat literasi media digital pada remaja di wilayah jakarta pasca pandemi covid‐19')
+SCORE            : 0.9169
+--------------------------------------------------
+GT               : ('literasi media digital', 'di kalangan', 'remaja')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post‐pandemi')
+SCORE            : 0.4778
+--------------------------------------------------
+GT               : ('remaja', 'dengan', 'usia 13-18 tahun')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post‐pandemi')
+SCORE            : 0.5118
+--------------------------------------------------
+GT               : ('penelitian', 'dilakukan di', 'wilayah jakarta')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.')
+SCORE            : 0.6533
+--------------------------------------------------
+GT               : ('penelitian', 'dilakukan pasca', 'pandemi covid-19')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'literasi media digital pada remaja di era post‐pandemi')
+SCORE            : 0.6098
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'metode survei kuantitatif')
+BEST MATCH PRED  : ('penelitian', 'menggunakan', 'metode survei kuantitatif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('metode survei kuantitatif', 'menggunakan', 'kuesioner terstandardisasi')
+BEST MATCH PRED  : ('metode survei kuantitatif', 'menggunakan', 'kuesioner terstandardisasi yang diadaptasi dari media literacy scale (mls)')
+SCORE            : 0.8216
+--------------------------------------------------
+GT               : ('kuesioner terstandardisasi', 'diadaptasi dari', 'media literacy scale (mls)')
+BEST MATCH PRED  : ('metode survei kuantitatif', 'menggunakan', 'kuesioner terstandardisasi yang diadaptasi dari media literacy scale (mls)')
+SCORE            : 0.6742
+--------------------------------------------------
+GT               : ('kuesioner terstandardisasi', 'disebarkan kepada', '842 responden')
+BEST MATCH PRED  : ('kuesioner terstandardisasi', 'disebarkan secara daring kepada', '842 responden')
+SCORE            : 0.9327
+--------------------------------------------------
+GT               : ('analisis statistik deskriptif', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten')
+BEST MATCH PRED  : ('analisis statistik deskriptif dan regresi berganda', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, kemampuan etika, dan kemampuan produksi konten')
+SCORE            : 0.9598
+--------------------------------------------------
+GT               : ('regresi berganda', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, etika, dan produksi konten')
+BEST MATCH PRED  : ('analisis statistik deskriptif dan regresi berganda', 'digunakan untuk mengidentifikasi', 'faktor‐faktor yang memengaruhi kemampuan kritis, kemampuan etika, dan kemampuan produksi konten')
+SCORE            : 0.8697
+--------------------------------------------------
+GT               : ('62% responden', 'memiliki', 'literasi media yang memadai')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.')
+SCORE            : 0.6225
+--------------------------------------------------
+GT               : ('38% responden', 'memiliki', 'kemampuan evaluasi sumber masih rendah')
+BEST MATCH PRED  : ('hasil', 'menunjukkan', 'kemampuan evaluasi sumber masih rendah (38 %)')
+SCORE            : 0.6848
+--------------------------------------------------
+GT               : ('pendidikan orang tua', 'memengaruhi', 'literasi media digital')
+BEST MATCH PRED  : ('pendidikan orang tua', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+SCORE            : 0.9041
+--------------------------------------------------
+GT               : ('frekuensi penggunaan media sosial', 'memengaruhi', 'literasi media digital')
+BEST MATCH PRED  : ('frekuensi penggunaan media sosial', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+SCORE            : 0.9041
+--------------------------------------------------
+GT               : ('program literasi sekolah', 'memengaruhi', 'literasi media digital')
+BEST MATCH PRED  : ('partisipasi dalam program literasi sekolah', 'berpengaruh signifikan terhadap', 'literasi media digital (p < 0, 01)')
+SCORE            : 0.8822
+--------------------------------------------------
+GT               : ('temuan penelitian', 'memberikan dasar bagi', 'kebijakan pendidikan')
+BEST MATCH PRED  : ('temuan', 'memberikan dasar bagi', 'kebijakan pendidikan yang menekankan integrasi literasi media dalam kurikulum menengah')
+SCORE            : 0.8174
+--------------------------------------------------
+GT               : ('kebijakan pendidikan', 'menekankan', 'integrasi literasi media dalam kurikulum menengah.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi kebijakan pendidikan untuk mengintegrasikan literasi media secara lebih kuat ke dalam kurikulum menengah.')
+SCORE            : 0.6457
+--------------------------------------------------
+PRECISION : 1.0000
+RECALL    : 0.7143
+F1 SCORE  : 0.8333
+================================================================================
+
+================================================================================
+ID: 698
+GT               : ('penelitian', 'memiliki masalah', 'deteksi cepat covid-19 diperlukan untuk mempercepat respons klinis dan meningkatkan akurasi diagnosis awal.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kebutuhan akan deteksi covid‐19 yang cepat dan akurat melalui citra rontgen dada untuk mempercepat respons klinis.')
+SCORE            : 0.9590
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'kesehatan / computer vision / deep learning')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'kesehatan / radiologi medis / deep learning')
+SCORE            : 0.8724
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'penerapan deep learning untuk deteksi covid-19 pada citra rontgen dada')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'penerapan deep learning untuk deteksi covid‐19 pada citra rontgen dada')
+SCORE            : 0.9989
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'model cnn berbasis resnet-50 untuk klasifikasi citra rontgen dada')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'pengembangan model konvolusional neural network (cnn) dengan arsitektur resnet‐50, dilatih pada dataset nih chestx‐ray14 yang diperkaya 2.000 gambar covid‐19 terkonfirmasi; validasi menggunakan cross‐validation 5‐fold dan evaluasi dengan metrik auc, sensitivitas, serta spesifisitas.')
+SCORE            : 0.8913
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'dataset nih chestx-ray14 yang diperkaya dengan 2.000 gambar covid-19 terkonfirmasi')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'nih chestx‐ray14 yang diperkaya dengan 2.000 gambar covid‐19 terkonfirmasi.')
+SCORE            : 0.9808
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'cross-validation 5-fold dengan metrik auc, sensitivitas, dan spesifisitas serta pengujian pada set uji independen')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'cross‐validation 5‐fold; metrik evaluasi auc, sensitivitas, spesifisitas; perbandingan performa dengan radiologis manusia pada set uji independen.')
+SCORE            : 0.9530
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mencapai auc sebesar 0,96.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model mencapai auc = 0,96, sensitivitas = 92,3 %, dan spesifisitas = 94,1 %.')
+SCORE            : 0.9110
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'sensitivitas mencapai 92,3%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model mencapai auc = 0,96, sensitivitas = 92,3 %, dan spesifisitas = 94,1 %.')
+SCORE            : 0.9066
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'spesifisitas mencapai 94,1%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model mencapai auc = 0,96, sensitivitas = 92,3 %, dan spesifisitas = 94,1 %.')
+SCORE            : 0.9093
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model mengungguli radiologis manusia pada set uji independen.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'performa model mengungguli radiologis manusia pada set uji independen.')
+SCORE            : 0.9847
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'ai berpotensi meningkatkan akurasi diagnosis awal dan integrasi dalam sistem radiologi rumah sakit.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi integrasi sistem ai ke dalam alur kerja radiologi rumah sakit untuk mendukung keputusan klinis.')
+SCORE            : 0.9189
+--------------------------------------------------
+GT               : ('deteksi covid-19', 'melalui', 'citra rontgen dada')
+BEST MATCH PRED  : ('deteksi cepat covid‐19', 'mempercepat', 'respons klinis')
+SCORE            : 0.6828
+--------------------------------------------------
+GT               : ('citra rontgen dada', 'dapat mempercepat', 'respons klinis')
+BEST MATCH PRED  : ('deteksi cepat covid‐19', 'mempercepat', 'respons klinis')
+SCORE            : 0.7546
+--------------------------------------------------
+GT               : ('penelitian', 'mengembangkan', 'model cnn')
+BEST MATCH PRED  : ('penelitian', 'mengembangkan', 'model konvolusional neural network (cnn)')
+SCORE            : 0.8629
+--------------------------------------------------
+GT               : ('model cnn', 'berbasis', 'arsitektur resnet-50')
+BEST MATCH PRED  : ('model cnn', 'berbasis', 'arsitektur resnet‐50')
+SCORE            : 0.9891
+--------------------------------------------------
+GT               : ('model cnn', 'dilatih pada', 'dataset nih chestx-ray14')
+BEST MATCH PRED  : ('model cnn', 'dilatih pada', 'dataset nih chestx‐ray14')
+SCORE            : 0.9986
+--------------------------------------------------
+GT               : ('dataset nih chestx-ray14', 'diperkaya dengan', '2.000 gambar covid-19 terkonfirmasi')
+BEST MATCH PRED  : ('dataset nih chestx‐ray14', 'diperkaya dengan', '2.000 gambar covid‐19 terkonfirmasi')
+SCORE            : 0.9960
+--------------------------------------------------
+GT               : ('metode validasi', 'menggunakan', 'cross-validation 5-fold')
+BEST MATCH PRED  : ('metode validasi', 'menggunakan', 'cross‐validation 5‐fold')
+SCORE            : 0.9971
+--------------------------------------------------
+GT               : ('metode validasi', 'menggunakan', 'metrik auc, sensitivitas, serta spesifisitas')
+BEST MATCH PRED  : ('metode validasi', 'menggunakan', 'metrik sensitivitas')
+SCORE            : 0.9638
+--------------------------------------------------
+GT               : ('model cnn', 'mencapai', 'auc = 0,96, sensitivitas = 92,3%, dan spesifisitas = 94,1%')
+BEST MATCH PRED  : ('model', 'mencapai', 'sensitivitas = 92, 3 %')
+SCORE            : 0.8317
+--------------------------------------------------
+GT               : ('model cnn', 'mengungguli', 'radiologis manusia')
+BEST MATCH PRED  : ('model', 'mengungguli', 'radiologis manusia pada set uji independen')
+SCORE            : 0.8617
+--------------------------------------------------
+GT               : ('radiologis manusia', 'pada', 'set uji independen')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'performa model mengungguli radiologis manusia pada set uji independen.')
+SCORE            : 0.6011
+--------------------------------------------------
+GT               : ('kontribusi utama', 'adalah', 'demonstrasi kemampuan ai')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'performa model mengungguli radiologis manusia pada set uji independen.')
+SCORE            : 0.5812
+--------------------------------------------------
+GT               : ('demonstrasi kemampuan ai', 'untuk meningkatkan', 'akurasi diagnosis awal')
+BEST MATCH PRED  : ('ai', 'meningkatkan', 'akurasi diagnosis awal')
+SCORE            : 0.8365
+--------------------------------------------------
+GT               : ('kontribusi utama', 'adalah', 'rekomendasi integrasi sistem')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rekomendasi integrasi sistem ai ke dalam alur kerja radiologi rumah sakit untuk mendukung keputusan klinis.')
+SCORE            : 0.6462
+--------------------------------------------------
+GT               : ('rekomendasi integrasi sistem', 'ke dalam', 'alur kerja radiologi rumah sakit')
+BEST MATCH PRED  : ('model', 'mengungguli', 'radiologis manusia pada set uji independen')
+SCORE            : 0.5524
+--------------------------------------------------
+PRECISION : 0.9600
+RECALL    : 0.8077
+F1 SCORE  : 0.8773
+================================================================================
+
+================================================================================
+ID: 716
+GT               : ('penelitian', 'memiliki masalah', 'tingginya prevalensi defisiensi mikronutrien (zat besi, vitamin a, dan yodium) pada anak usia dini di wilayah pedesaan.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'tingginya beban defisiensi mikronutrien (zat besi, vitamin a, yodium) pada anak usia 6‐24 bulan di daerah pedesaan indonesia yang memerlukan data prevalensi dan identifikasi faktor risiko untuk merancang intervensi gizi yang tepat.')
+SCORE            : 0.9478
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'kesehatan masyarakat / gizi / epidemiologi')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'kesehatan masyarakat / gizi anak')
+SCORE            : 0.9356
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan indonesia')
+SCORE            : 0.9645
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'survei cross-sectional dengan analisis regresi logistik berganda')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'survei cross‐sectional dengan multistage random sampling; pengukuran status gizi melalui biomarker serum dan diet recall 24 jam; analisis regresi logistik berganda untuk mengidentifikasi faktor risiko.')
+SCORE            : 0.8280
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data dari 1.200 anak usia 6-24 bulan melalui biomarker serum dan wawancara diet recall 24 jam')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', '- 1.200 anak usia 6‐24 bulan yang dipilih secara multistage random sampling- biomarker serum (untuk status gizi)- wawancara diet recall 24 jam')
+SCORE            : 0.9860
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis regresi logistik berganda untuk mengidentifikasi faktor risiko')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'regresi logistik berganda digunakan untuk mengidentifikasi faktor risiko dan menguji signifikansi hubungan antara variabel (tingkat pendidikan ibu, kepemilikan ternak, asupan makanan hewani) dengan defisiensi mikronutrien.')
+SCORE            : 0.8852
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi sebesar 38,5%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi: 38,5 %')
+SCORE            : 0.9774
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a sebesar 27,2%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a: 27,2 %')
+SCORE            : 0.9853
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium sebesar 31,8%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium: 31,8 %')
+SCORE            : 0.9870
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'faktor signifikan meliputi tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'faktor risiko signifikan: tingkat pendidikan ibu, kepemilikan ternak, dan asupan makanan hewani')
+SCORE            : 0.9621
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'temuan mendukung intervensi gizi melalui diversifikasi makanan dan program suplementasi.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan memberikan dasar bagi intervensi gizi terfokus pada peningkatan diversifikasi makanan dan program suplementasi di wilayah pedesaan.')
+SCORE            : 0.9627
+--------------------------------------------------
+GT               : ('penelitian', 'menyoroti', 'tingginya beban defisiensi mikronutrien')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'prevalensi defisiensi mikronutrien pada anak usia dini di wilayah pedesaan indonesia')
+SCORE            : 0.8623
+--------------------------------------------------
+GT               : ('tingginya beban defisiensi mikronutrien', 'mencakup', 'zat besi')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi: 38,5 %')
+SCORE            : 0.5552
+--------------------------------------------------
+GT               : ('tingginya beban defisiensi mikronutrien', 'mencakup', 'vitamin a')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a: 27,2 %')
+SCORE            : 0.5826
+--------------------------------------------------
+GT               : ('tingginya beban defisiensi mikronutrien', 'mencakup', 'yodium')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium: 31,8 %')
+SCORE            : 0.5814
+--------------------------------------------------
+GT               : ('tingginya beban defisiensi mikronutrien', 'terjadi pada', 'anak usia 6-24 bulan')
+BEST MATCH PRED  : ('faktor risiko', 'meliputi', 'tingkat pendidikan ibu')
+SCORE            : 0.5027
+--------------------------------------------------
+GT               : ('tingginya beban defisiensi mikronutrien', 'di', 'daerah pedesaan')
+BEST MATCH PRED  : ('faktor risiko', 'meliputi', 'kepemilikan ternak')
+SCORE            : 0.4771
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'survei cross-sectional')
+BEST MATCH PRED  : ('metode', 'menggunakan', 'survei cross‐sectional')
+SCORE            : 0.8936
+--------------------------------------------------
+GT               : ('survei cross-sectional', 'melibatkan', '1.200 anak')
+BEST MATCH PRED  : ('survei cross‐sectional', 'melibatkan', '1.200 anak')
+SCORE            : 0.9983
+--------------------------------------------------
+GT               : ('1.200 anak', 'dipilih dengan', 'multistage random sampling')
+BEST MATCH PRED  : ('1.200 anak', 'dipilih dengan', 'multistage random sampling')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('status gizi', 'diukur dengan', 'biomarker serum')
+BEST MATCH PRED  : ('pengukuran status gizi', 'dilakukan melalui', 'biomarker serum')
+SCORE            : 0.7790
+--------------------------------------------------
+GT               : ('status gizi', 'diukur dengan', 'wawancara diet recall 24 jam')
+BEST MATCH PRED  : ('pengukuran status gizi', 'dilakukan melalui', 'wawancara diet recall 24 jam')
+SCORE            : 0.7790
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'analisis regresi logistik berganda')
+BEST MATCH PRED  : ('analisis', 'menggunakan', 'regresi logistik berganda')
+SCORE            : 0.8879
+--------------------------------------------------
+GT               : ('analisis regresi logistik berganda', 'mengidentifikasi', 'faktor risiko')
+BEST MATCH PRED  : ('regresi logistik berganda', 'mengidentifikasi', 'faktor risiko')
+SCORE            : 0.9825
+--------------------------------------------------
+GT               : ('prevalensi defisiensi zat besi', 'sebesar', '38.5%')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi zat besi: 38,5 %')
+SCORE            : 0.5122
+--------------------------------------------------
+GT               : ('prevalensi defisiensi vitamin a', 'sebesar', '27.2%')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi vitamin a: 27,2 %')
+SCORE            : 0.4807
+--------------------------------------------------
+GT               : ('prevalensi defisiensi yodium', 'sebesar', '31.8%')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'prevalensi defisiensi yodium: 31,8 %')
+SCORE            : 0.4866
+--------------------------------------------------
+GT               : ('faktor signifikan', 'meliputi', 'tingkat pendidikan ibu')
+BEST MATCH PRED  : ('faktor risiko', 'meliputi', 'tingkat pendidikan ibu')
+SCORE            : 0.8909
+--------------------------------------------------
+GT               : ('faktor signifikan', 'meliputi', 'kepemilikan ternak')
+BEST MATCH PRED  : ('faktor risiko', 'meliputi', 'kepemilikan ternak')
+SCORE            : 0.8909
+--------------------------------------------------
+GT               : ('faktor signifikan', 'meliputi', 'asupan makanan hewani')
+BEST MATCH PRED  : ('faktor risiko', 'meliputi', 'asupan makanan hewani')
+SCORE            : 0.8909
+--------------------------------------------------
+GT               : ('temuan', 'memberikan dasar bagi', 'intervensi gizi')
+BEST MATCH PRED  : ('temuan', 'memberikan dasar bagi', 'intervensi gizi')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('intervensi gizi', 'terfokus pada', 'peningkatan diversifikasi makanan')
+BEST MATCH PRED  : ('intervensi gizi', 'berfokus pada', 'diversifikasi makanan')
+SCORE            : 0.9718
+--------------------------------------------------
+GT               : ('intervensi gizi', 'terfokus pada', 'program suplementasi di wilayah tersebut')
+BEST MATCH PRED  : ('intervensi gizi', 'meliputi', 'program suplementasi')
+SCORE            : 0.8721
+--------------------------------------------------
+PRECISION : 0.8571
+RECALL    : 0.7576
+F1 SCORE  : 0.8043
+================================================================================
+
+================================================================================
+ID: 747
+GT               : ('penelitian', 'memiliki masalah', 'degradasi kualitas udara di kota besar mengancam kesehatan masyarakat sehingga diperlukan model prediksi yang akurat untuk konsentrasi pm2,5.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kualitas udara di kota‐kota besar indonesia mengalami degradasi yang mengancam kesehatan masyarakat, sehingga diperlukan model prediksi konsentrasi pm2,5 yang akurat untuk mendukung kebijakan mitigasi polusi udara.')
+SCORE            : 0.9726
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'lingkungan / data science / machine learning')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'lingkungan / kualitas udara – pembelajaran mesin (machine learning) – data science')
+SCORE            : 0.9476
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'model prediksi kualitas udara kota surabaya berbasis pembelajaran mesin ensembel')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'model prediksi kualitas udara kota surabaya berbasis pembelajaran mesin ensembel')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'pembelajaran mesin ensembel dengan integrasi random forest, gradient boosting, dan xgboost')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'ensembel pembelajaran mesin yang mengintegrasikan algoritma random forest, gradient boosting, dan xgboost; model dilatih dengan teknik cross‐validation 10‐fold.')
+SCORE            : 0.9778
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data historis 2018-2023 yang mencakup konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas dari stasiun pemantauan dan sensor iot')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data historis tahun 2018‐2023 yang mencakup 24‐jam konsentrasi pm2,5, parameter meteorologi, dan intensitas lalu lintas, diperoleh dari jaringan stasiun pemantauan dan sensor iot.')
+SCORE            : 0.9807
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'cross-validation 10-fold dengan metrik rmse, mae, dan r2')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik rmse, mae, dan r2; hasil ensembel dibandingkan dengan model tunggal.')
+SCORE            : 0.9202
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model ensembel mencapai rmse sebesar 5,2 μg/m3.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'ensembel menghasilkan rmse 5,2 μg/m3 dan r2 0,87, mengungguli model tunggal.')
+SCORE            : 0.9482
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model ensembel mencapai r2 sebesar 0,87.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'ensembel menghasilkan rmse 5,2 μg/m3 dan r2 0,87, mengungguli model tunggal.')
+SCORE            : 0.8971
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model ensembel mengungguli model tunggal.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model dapat berfungsi sebagai alat bantu kebijakan mitigasi polusi udara secara real‐time.')
+SCORE            : 0.8222
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'suhu udara dan volume kendaraan merupakan fitur paling berpengaruh.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'analisis fitur menunjukkan suhu udara dan volume kendaraan sebagai kontributor utama konsentrasi pm2,5.')
+SCORE            : 0.9127
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model dapat digunakan untuk mendukung kebijakan mitigasi polusi udara secara real-time.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model dapat berfungsi sebagai alat bantu kebijakan mitigasi polusi udara secara real‐time.')
+SCORE            : 0.9983
+--------------------------------------------------
+GT               : ('kualitas udara di kota-kota besar indonesia', 'mengalami', 'degradasi')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'rmse')
+SCORE            : 0.6030
+--------------------------------------------------
+GT               : ('degradasi', 'mengancam', 'kesehatan masyarakat')
+BEST MATCH PRED  : ('degradasi kualitas udara', 'mengancam', 'kesehatan masyarakat')
+SCORE            : 0.8468
+--------------------------------------------------
+GT               : ('penelitian', 'mengembangkan', 'model prediksi konsentrasi pm2,5')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'analisis fitur menunjukkan suhu udara dan volume kendaraan sebagai kontributor utama konsentrasi pm2,5.')
+SCORE            : 0.8356
+--------------------------------------------------
+GT               : ('model prediksi konsentrasi pm2,5', 'di', 'kota surabaya')
+BEST MATCH PRED  : ('kualitas udara', 'mengalami degradasi di', 'kota‐kota besar indonesia')
+SCORE            : 0.4997
+--------------------------------------------------
+GT               : ('model prediksi konsentrasi pm2,5', 'mengintegrasikan', 'algoritma random forest, gradient boosting, dan xgboost')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'mengintegrasikan', 'gradient boosting')
+SCORE            : 0.6933
+--------------------------------------------------
+GT               : ('algoritma random forest, gradient boosting, dan xgboost', 'dalam', 'kerangka ensembel')
+BEST MATCH PRED  : ('random forest', 'gradient boosting', 'xgboost, berada dalam, kerangka ensembel')
+SCORE            : 0.5436
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'data historis 2018-2023')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model dapat berfungsi sebagai alat bantu kebijakan mitigasi polusi udara secara real‐time.')
+SCORE            : 0.7053
+--------------------------------------------------
+GT               : ('data historis 2018-2023', 'mencakup', '24 jam konsentrasi pm2,5')
+BEST MATCH PRED  : ('data historis (2018‐2023)', 'meliputi', '24‐jam konsentrasi pm2,5')
+SCORE            : 0.9659
+--------------------------------------------------
+GT               : ('data historis 2018-2023', 'mencakup', 'parameter meteorologi')
+BEST MATCH PRED  : ('data historis (2018‐2023)', 'meliputi', 'parameter meteorologi')
+SCORE            : 0.9733
+--------------------------------------------------
+GT               : ('data historis 2018-2023', 'mencakup', 'intensitas lalu lintas')
+BEST MATCH PRED  : ('data historis (2018‐2023)', 'meliputi', 'intensitas lalu lintas')
+SCORE            : 0.9733
+--------------------------------------------------
+GT               : ('data historis 2018-2023', 'diambil dari', 'stasiun pemantauan')
+BEST MATCH PRED  : ('data historis (2018‐2023)', 'diambil dari', 'jaringan stasiun pemantauan')
+SCORE            : 0.9542
+--------------------------------------------------
+GT               : ('data historis 2018-2023', 'diambil dari', 'sensor iot')
+BEST MATCH PRED  : ('data historis (2018‐2023)', 'diambil dari', 'sensor iot')
+SCORE            : 0.9811
+--------------------------------------------------
+GT               : ('model prediksi konsentrasi pm2,5', 'dilatih dengan', 'teknik cross-validation 10-fold')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'dilatih dengan', 'teknik cross‐validation 10‐fold')
+SCORE            : 0.8099
+--------------------------------------------------
+GT               : ('model prediksi konsentrasi pm2,5', 'dievaluasi dengan', 'rmse, mae, serta r2')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'rmse')
+SCORE            : 0.7250
+--------------------------------------------------
+GT               : ('hasil ensembel', 'menunjukkan', 'rmse 5,2 μg/m3 dan r2 0,87')
+BEST MATCH PRED  : ('ensembel', 'menghasilkan', 'rmse 5, 2 μg/m3')
+SCORE            : 0.8192
+--------------------------------------------------
+GT               : ('hasil ensembel', 'mengungguli', 'model tunggal')
+BEST MATCH PRED  : ('ensembel', 'mengungguli', 'model tunggal')
+SCORE            : 0.9251
+--------------------------------------------------
+GT               : ('analisis fitur', 'mengidentifikasi', 'suhu udara dan volume kendaraan')
+BEST MATCH PRED  : ('analisis pentingnya fitur', 'mengidentifikasi', 'suhu udara sebagai kontributor utama')
+SCORE            : 0.8819
+--------------------------------------------------
+GT               : ('suhu udara dan volume kendaraan', 'sebagai', 'kontributor utama')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'dievaluasi menggunakan', 'rmse')
+SCORE            : 0.5646
+--------------------------------------------------
+GT               : ('model prediksi konsentrasi pm2,5', 'dapat menjadi alat bantu untuk', 'kebijakan mitigasi polusi udara secara real-time')
+BEST MATCH PRED  : ('model prediksi kualitas udara kota surabaya', 'dapat menjadi', 'alat bantu kebijakan mitigasi polusi udara secara real‐time')
+SCORE            : 0.7114
+--------------------------------------------------
+PRECISION : 0.6562
+RECALL    : 0.7333
+F1 SCORE  : 0.6927
+================================================================================
+
+================================================================================
+ID: 847
+GT               : ('penelitian', 'memiliki masalah', 'perlu dipahami bagaimana peran pembayaran digital dalam memperluas inklusi keuangan di wilayah pedesaan serta faktor-faktor yang mendorong adopsinya.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kurangnya inklusi keuangan di wilayah pedesaan indonesia dan kebutuhan untuk memahami bagaimana adopsi pembayaran digital dapat memperluas akses ke layanan keuangan serta mengurangi proporsi penduduk yang tidak memiliki rekening bank.')
+SCORE            : 0.9371
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'ekonomi / keuangan digital / inklusi keuangan')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'keuangan digital / inklusi keuangan')
+SCORE            : 0.9856
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'dampak adopsi pembayaran digital terhadap inklusi keuangan di kawasan pedesaan')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'dampak adopsi pembayaran digital terhadap inklusi keuangan di kawasan pedesaan')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'pendekatan campuran dengan analisis statistik deskriptif dan model logit serta wawancara mendalam')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'pendekatan campuran (mixed‐methods) yang menggabungkan analisis data transaksi mobile money (2022‐2023) dengan wawancara mendalam pada 150 responden; penggunaan statistik deskriptif dan model logit untuk mengidentifikasi faktor‐faktor pendorong adopsi.')
+SCORE            : 0.8474
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data transaksi mobile money selama tahun 2022-2023 dan wawancara terhadap 150 responden pengguna layanan')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', '- data transaksi mobile money selama dua tahun (2022‐2023)- wawancara mendalam dengan 150 responden pengguna layanan pembayaran digital')
+SCORE            : 0.9833
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis statistik deskriptif dan model logit untuk mengidentifikasi faktor pendorong adopsi')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', '- statistik deskriptif untuk menggambarkan pola adopsi- model logit untuk menguji pengaruh variabel‐variabel terhadap adopsi pembayaran digital')
+SCORE            : 0.8786
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'tingkat adopsi pembayaran digital meningkat sebesar 35 persen.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'tingkat adopsi pembayaran digital meningkat 35 % dalam periode studi.')
+SCORE            : 0.9913
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'rasio masyarakat yang tidak memiliki rekening bank menurun dari 58 persen menjadi 41 persen.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'rasio penduduk yang tidak memiliki rekening bank menurun dari 58 % menjadi 41 %.')
+SCORE            : 0.9980
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'akses ke kredit mikro meningkat sebesar 18 persen.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'akses ke kredit mikro meningkat 18 % berkat penggunaan data transaksi sebagai alternatif penilaian kelayakan.')
+SCORE            : 0.9753
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'data transaksi dimanfaatkan sebagai alternatif penilaian kelayakan kredit.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'akses ke kredit mikro meningkat 18 % berkat penggunaan data transaksi sebagai alternatif penilaian kelayakan.')
+SCORE            : 0.8639
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'infrastruktur digital berperan penting dalam mempercepat inklusi keuangan di daerah marginal.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'infrastruktur digital terbukti menjadi faktor kunci dalam mempercepat inklusi keuangan di daerah marginal.')
+SCORE            : 0.9953
+--------------------------------------------------
+GT               : ('penelitian', 'mengkaji', 'pembayaran digital dalam memperluas inklusi keuangan')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'dampak adopsi pembayaran digital terhadap inklusi keuangan di kawasan pedesaan')
+SCORE            : 0.8555
+--------------------------------------------------
+GT               : ('pembayaran digital dalam memperluas inklusi keuangan', 'di', 'wilayah pedesaan indonesia')
+BEST MATCH PRED  : ('inklusi keuangan', 'di', 'wilayah pedesaan indonesia')
+SCORE            : 0.8968
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'pendekatan campuran')
+BEST MATCH PRED  : ('penelitian', 'menerapkan', 'pendekatan campuran')
+SCORE            : 0.9484
+--------------------------------------------------
+GT               : ('pendekatan campuran', 'menggunakan', 'data transaksi mobile money')
+BEST MATCH PRED  : ('pendekatan campuran', 'mencakup', 'analisis data transaksi mobile money')
+SCORE            : 0.9152
+--------------------------------------------------
+GT               : ('data transaksi mobile money', 'berasal dari', 'tahun 2022-2023')
+BEST MATCH PRED  : ('analisis data transaksi mobile money', 'berlangsung selama', 'tahun 2022‐2023')
+SCORE            : 0.8756
+--------------------------------------------------
+GT               : ('pendekatan campuran', 'menggunakan', 'wawancara mendalam')
+BEST MATCH PRED  : ('pendekatan campuran', 'mencakup', 'wawancara mendalam')
+SCORE            : 0.9315
+--------------------------------------------------
+GT               : ('wawancara mendalam', 'dilakukan pada', '150 responden pengguna layanan')
+BEST MATCH PRED  : ('wawancara mendalam', 'dilakukan pada', '150 responden')
+SCORE            : 0.9280
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'metode statistik deskriptif')
+BEST MATCH PRED  : ('penelitian', 'menggunakan', 'metode statistik deskriptif')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'model logit')
+BEST MATCH PRED  : ('penelitian', 'menggunakan', 'model logit')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('metode statistik deskriptif', 'mengidentifikasi', 'faktor pendorong adopsi')
+BEST MATCH PRED  : ('metode statistik deskriptif & model logit', 'mengidentifikasi', 'faktor pendorong adopsi')
+SCORE            : 0.9196
+--------------------------------------------------
+GT               : ('model logit', 'mengidentifikasi', 'faktor pendorong adopsi')
+BEST MATCH PRED  : ('metode statistik deskriptif & model logit', 'mengidentifikasi', 'faktor pendorong adopsi')
+SCORE            : 0.9477
+--------------------------------------------------
+GT               : ('tingkat adopsi', 'meningkat', '35 persen')
+BEST MATCH PRED  : ('tingkat adopsi', 'meningkat sebesar', '35 %')
+SCORE            : 0.9737
+--------------------------------------------------
+GT               : ('rasio tidak memiliki rekening bank', 'menurun', 'menjadi 41 persen')
+BEST MATCH PRED  : ('rasio tidak memiliki rekening bank', 'berkurang dari', '58 % menjadi 41 %')
+SCORE            : 0.9252
+--------------------------------------------------
+GT               : ('akses ke kredit mikro', 'meningkat', '18 persen')
+BEST MATCH PRED  : ('akses ke kredit mikro', 'meningkat sebesar', '18 %')
+SCORE            : 0.9728
+--------------------------------------------------
+GT               : ('data transaksi', 'digunakan untuk', 'penilaian kelayakan')
+BEST MATCH PRED  : ('analisis data transaksi mobile money', 'berlangsung selama', 'tahun 2022‐2023')
+SCORE            : 0.5804
+--------------------------------------------------
+GT               : ('penelitian', 'mengaskan pentingnya', 'infrastruktur digital')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'infrastruktur digital terbukti menjadi faktor kunci dalam mempercepat inklusi keuangan di daerah marginal.')
+SCORE            : 0.7899
+--------------------------------------------------
+GT               : ('infrastruktur digital', 'mempercepat', 'inklusi keuangan di daerah marginal')
+BEST MATCH PRED  : ('infrastruktur digital', 'penting dalam', 'mempercepat inklusi keuangan')
+SCORE            : 0.7941
+--------------------------------------------------
+PRECISION : 0.8571
+RECALL    : 0.9643
+F1 SCORE  : 0.9076
+================================================================================
+
+================================================================================
+ID: 873
+GT               : ('penelitian', 'memiliki masalah', 'perlu dianalisis bagaimana persaingan fintech memengaruhi profitabilitas bank konvensional di asia tenggara.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'menilai dampak persaingan dari perusahaan fintech terhadap profitabilitas bank konvensional di wilayah asia tenggara selama periode 2010–2022.')
+SCORE            : 0.9740
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'keuangan / perbankan / fintech')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'keuangan / perbankan / fintech')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'pengaruh persaiangan fintech terhadap profibilitas bank konvensional di asia tenggara')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pengaruh persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara')
+SCORE            : 0.9706
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'regresi fixed-effect dengan data panel dan variabel kontrol makroekonomi serta ukuran bank')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'analisis panel data tahunan dengan model regresi fixed‐effect, termasuk variabel kontrol makroekonomi dan ukuran bank.')
+SCORE            : 0.9830
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data panel tahunan dari 45 bank komersial selama periode 2010-2022')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data panel tahunan (2010–2022) yang mencakup 45 bank komersial di asia tenggara.')
+SCORE            : 0.9353
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'analisis regresi fixed-effect terhadap pengaruh indeks kompetisi fintech pada rasio roa dan margin bunga bersih')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengukuran efek koefisien regresi: peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin dan margin bunga bersih sebesar 4,2 basis poin.')
+SCORE            : 0.9494
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'peningkatan satu poin indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'setiap kenaikan satu poin pada indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.')
+SCORE            : 0.9928
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'margin bunga bersih menurun sebesar 4,2 basis poin.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'margin bunga bersih bank turun sebesar 4,2 basis poin per poin kenaikan indeks kompetisi fintech.')
+SCORE            : 0.9485
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'persaingan fintech berdampak negatif terhadap profitabilitas bank konvensional.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'margin bunga bersih bank turun sebesar 4,2 basis poin per poin kenaikan indeks kompetisi fintech.')
+SCORE            : 0.8718
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'diperlukan strategi inovasi produk dan kolaborasi dengan fintech untuk mempertahankan profitabilitas.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'temuan menekankan pentingnya strategi inovasi produk dan kolaborasi antara bank konvensional dan fintech untuk mempertahankan profitabilitas.')
+SCORE            : 0.9661
+--------------------------------------------------
+GT               : ('penelitian', 'meneliti', 'dampak persaingan fintech')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'keuangan / perbankan / fintech')
+SCORE            : 0.7982
+--------------------------------------------------
+GT               : ('dampak persaingan fintech', 'terhadap', 'profitabilitas bank konvensional')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.6379
+--------------------------------------------------
+GT               : ('profitabilitas bank konvensional', 'di', 'asia tenggara')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pengaruh persaingan fintech terhadap profitabilitas bank konvensional di asia tenggara')
+SCORE            : 0.4125
+--------------------------------------------------
+GT               : ('profitabilitas bank konvensional', 'selama', '2010-2022')
+BEST MATCH PRED  : ('penelitian', 'menggunakan', 'data panel tahunan (2010–2022)')
+SCORE            : 0.4393
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'data panel tahunan')
+BEST MATCH PRED  : ('penelitian', 'menggunakan', 'data panel tahunan (2010–2022)')
+SCORE            : 0.9682
+--------------------------------------------------
+GT               : ('data panel tahunan', 'dari', '45 bank komersial')
+BEST MATCH PRED  : ('data panel tahunan', 'mencakup', '45 bank komersial')
+SCORE            : 0.9456
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'model regresi fixed-effect')
+BEST MATCH PRED  : ('penelitian', 'mengestimasi', 'model regresi fixed‐effect')
+SCORE            : 0.8843
+--------------------------------------------------
+GT               : ('model regresi fixed-effect', 'menggunakan', 'variabel kontrol makroekonomi')
+BEST MATCH PRED  : ('model regresi fixed‐effect', 'mengontrol', 'variabel kontrol makroekonomi dan ukuran bank')
+SCORE            : 0.7974
+--------------------------------------------------
+GT               : ('model regresi fixed-effect', 'mengestimasi', 'ukuran bank')
+BEST MATCH PRED  : ('model regresi fixed‐effect', 'mengontrol', 'variabel kontrol makroekonomi dan ukuran bank')
+SCORE            : 0.7344
+--------------------------------------------------
+GT               : ('indeks kompetisi fintech', 'dibangun dari', 'jumlah penyedia layanan pembayaran digital')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.9123
+--------------------------------------------------
+GT               : ('indeks kompetisi fintech', 'dibangun dari', 'pinjaman peer-to-peer')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.9098
+--------------------------------------------------
+GT               : ('indeks kompetisi fintech', 'dibangun dari', 'platform investasi online')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.9323
+--------------------------------------------------
+GT               : ('indeks kompetisi fintech', 'memengaruhi', 'rasio roa bank')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.6576
+--------------------------------------------------
+GT               : ('indeks kompetisi fintech', 'memengaruhi', 'margin bunga bersih')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.5485
+--------------------------------------------------
+GT               : ('peningkatan 1 poin indeks kompetisi', 'menurunkan', 'rasio roa bank sebesar 0.15 poin')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'setiap kenaikan satu poin pada indeks kompetisi fintech menurunkan rasio roa bank sebesar 0,15 poin.')
+SCORE            : 0.5673
+--------------------------------------------------
+GT               : ('peningkatan 1 poin indeks kompetisi', 'menurunkan', 'margin bunga bersih 4.2 poin')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'margin bunga bersih bank turun sebesar 4,2 basis poin per poin kenaikan indeks kompetisi fintech.')
+SCORE            : 0.5846
+--------------------------------------------------
+GT               : ('persaingan fintech', 'menurunkan', 'margin bunga bersih')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.4759
+--------------------------------------------------
+GT               : ('temuan penelitian', 'menegaskan perlunya', 'strategi inovasi produk dan kolaborasi dengan fintech')
+BEST MATCH PRED  : ('temuan', 'menegaskan perlunya', 'strategi inovasi produk dan kolaborasi dengan fintech')
+SCORE            : 0.9602
+--------------------------------------------------
+GT               : ('strategi inovasi produk dan kolaborasi dengan fintech', 'untuk mempertahankan', 'profibilitas')
+BEST MATCH PRED  : ('indeks kompetisi fintech', 'dibangun dari', 'penyedia layanan pembayaran digital, pinjaman peer‐to‐peer, platform investasi online')
+SCORE            : 0.4336
+--------------------------------------------------
+PRECISION : 0.8889
+RECALL    : 0.6552
+F1 SCORE  : 0.7543
+================================================================================
+
+================================================================================
+ID: 992
+GT               : ('penelitian', 'memiliki masalah', 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang mampu mengintegrasikan sumber energi terbarukan secara efisien dan stabil.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'ketergantungan pada sumber energi fosil mendorong kebutuhan pengembangan mikrogrid yang dapat mengintegrasikan pembangkit tenaga surya dan angin serta mengatur aliran daya secara efektif untuk meningkatkan keandalan sistem dan mengurangi emisi co2.')
+SCORE            : 0.9759
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'sistem tenaga listrik / energi terbarukan / kontrol sistem')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'energi terbarukan; sistem kelistrikan; kontrol fuzzy')
+SCORE            : 0.9368
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'pengendalian fuzzy logic pada mikrogrid berbasis energi terbarukan')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'pengendalian fuzzy logic pada mikrogrid berbasis energi terbarukan')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'perancangan pengendali fuzzy logic dengan pemodelan mikrogrid menggunakan matlab/simulink')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'perancangan pengendali fuzzy logic dengan aturan adaptif; pemodelan mikrogrid di matlab/simulink; penyesuaian aturan fuzzy berdasarkan kondisi lingkungan.')
+SCORE            : 0.9718
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data curah hujan dan irradiance historis selama tiga tahun di wilayah tropis.')
+SCORE            : 0.9975
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'pengujian skenario beban puncak dan fluktuasi produksi serta perbandingan dengan kontrol pid konvensional menggunakan metrik koefisien keandalan (saidi) dan emisi co2')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'pengujian skenario beban puncak dan fluktuasi produksi; pengukuran koefisien keandalan (saidi) dan emisi co2; perbandingan hasil dengan kontrol pid konvensional.')
+SCORE            : 0.9892
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'peningkatan koefisien keandalan (saidi) sebesar 18%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'penerapan pengendali fuzzy logic meningkatkan koefisien keandalan (saidi) sebesar 18 % dibandingkan kontrol pid konvensional.')
+SCORE            : 0.7998
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'penurunan emisi co2 sebesar 12%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'emisi co2 berkurang sebesar 12 % dibandingkan kontrol pid konvensional.')
+SCORE            : 0.9604
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pengendali fuzzy adaptif meningkatkan stabilitas mikrogrid.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'aturan fuzzy yang adaptif terhadap kondisi lingkungan meningkatkan stabilitas mikrogrid.')
+SCORE            : 0.9720
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'pengendali fuzzy adaptif meningkatkan efisiensi operasional mikrogrid.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'aturan fuzzy yang adaptif meningkatkan efisiensi operasional mikrogrid.')
+SCORE            : 0.9875
+--------------------------------------------------
+GT               : ('ketergantungan pada sumber energi fosil', 'mendorong pengembangan', 'mikrogrid')
+BEST MATCH PRED  : ('ketergantungan pada', 'mendorong', 'pengembangan mikrogrid')
+SCORE            : 0.6213
+--------------------------------------------------
+GT               : ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga surya')
+BEST MATCH PRED  : ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga surya')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga angin')
+BEST MATCH PRED  : ('mikrogrid', 'mengintegrasikan', 'pembangkit tenaga angin')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'merancang', 'pengendali fuzzy logic')
+BEST MATCH PRED  : ('penelitian', 'merancang', 'pengendali fuzzy logic')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('pengendali fuzzy logic', 'mengatur', 'aliran daya')
+BEST MATCH PRED  : ('pengendali fuzzy logic', 'mengatur', 'aliran daya')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('aliran daya', 'terjadi antara', 'sumber terbarukan')
+BEST MATCH PRED  : ('aliran daya', 'berada antara', 'sumber terbarukan')
+SCORE            : 0.9820
+--------------------------------------------------
+GT               : ('aliran daya', 'terjadi antara', 'penyimpanan baterai')
+BEST MATCH PRED  : ('aliran daya', 'berada antara', 'penyimpanan baterai')
+SCORE            : 0.9820
+--------------------------------------------------
+GT               : ('aliran daya', 'terjadi antara', 'beban kritis')
+BEST MATCH PRED  : ('aliran daya', 'berada antara', 'beban kritis')
+SCORE            : 0.9820
+--------------------------------------------------
+GT               : ('model mikrogrid', 'dibangun di', 'matlab/simulink')
+BEST MATCH PRED  : ('model mikrogrid', 'dibangun di', 'matlab/simulink')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('model mikrogrid', 'menggunakan', 'data curah hujan')
+BEST MATCH PRED  : ('model mikrogrid', 'menggunakan', 'data curah hujan')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('model mikrogrid', 'menggunakan', 'data irradiance historis')
+BEST MATCH PRED  : ('model mikrogrid', 'menggunakan', 'data irradiance historis')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('data curah hujan', 'berasal dari', 'wilayah tropis')
+BEST MATCH PRED  : ('data historis', 'dikumpulkan di', 'wilayah tropis')
+SCORE            : 0.7029
+--------------------------------------------------
+GT               : ('data irradiance historis', 'berasal dari', 'wilayah tropis')
+BEST MATCH PRED  : ('data historis', 'dikumpulkan di', 'wilayah tropis')
+SCORE            : 0.7228
+--------------------------------------------------
+GT               : ('pengujian skenario beban puncak', 'menunjukkan peningkatan', 'koefisien keandalan (saidi)')
+BEST MATCH PRED  : ('pengujian', 'menunjukkan peningkatan', 'koefisien keandalan (saidi) sebesar 18 %')
+SCORE            : 0.6242
+--------------------------------------------------
+GT               : ('fluktuasi produksi', 'menunjukkan peningkatan', 'koefisien keandalan (saidi)')
+BEST MATCH PRED  : ('pengujian', 'menunjukkan peningkatan', 'koefisien keandalan (saidi) sebesar 18 %')
+SCORE            : 0.4841
+--------------------------------------------------
+GT               : ('pengujian skenario beban puncak', 'menunjukkan penurunan', 'emisi co2')
+BEST MATCH PRED  : ('pengujian', 'menunjukkan penurunan', 'emisi co2 sebesar 12 %')
+SCORE            : 0.8016
+--------------------------------------------------
+GT               : ('fluktuasi produksi', 'menunjukkan penurunan', 'emisi co2')
+BEST MATCH PRED  : ('pengujian', 'menunjukkan penurunan', 'emisi co2 sebesar 12 %')
+SCORE            : 0.6615
+--------------------------------------------------
+GT               : ('koefisien keandalan (saidi)', 'dibandingkan dengan', 'kontrol pid konvensional')
+BEST MATCH PRED  : ('peningkatan saidi', 'dibandingkan dengan', 'kontrol pid konvensional')
+SCORE            : 0.7905
+--------------------------------------------------
+GT               : ('emisi co2', 'dibandingkan dengan', 'kontrol pid konvensional')
+BEST MATCH PRED  : ('penurunan emisi co2', 'dibandingkan dengan', 'kontrol pid konvensional')
+SCORE            : 0.9683
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan', 'aturan fuzzy adaptif')
+BEST MATCH PRED  : ('penelitian', 'menyesuaikan', 'aturan fuzzy adaptif')
+SCORE            : 0.9165
+--------------------------------------------------
+GT               : ('aturan fuzzy adaptif', 'menyesuaikan dengan', 'kondisi lingkungan')
+BEST MATCH PRED  : ('aturan fuzzy adaptif', 'menyesuaikan terhadap', 'kondisi lingkungan')
+SCORE            : 0.9896
+--------------------------------------------------
+GT               : ('aturan fuzzy adaptif', 'meningkatkan', 'stabilitas mikrogrid')
+BEST MATCH PRED  : ('aturan fuzzy adaptif', 'meningkatkan', 'stabilitas mikrogrid')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('aturan fuzzy adaptif', 'meningkatkan', 'efisiensi operasional mikrogrid')
+BEST MATCH PRED  : ('aturan fuzzy adaptif', 'meningkatkan', 'efisiensi operasional mikrogrid')
+SCORE            : 1.0000
+--------------------------------------------------
+PRECISION : 0.8000
+RECALL    : 0.8182
+F1 SCORE  : 0.8090
+================================================================================
+
+================================================================================
+ID: 1003
+GT               : ('penelitian', 'memiliki masalah', 'dampak penggunaan agregat daur ulang dalam beton terhadap respons seismik masih belum jelas.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'kebutuhan akan identifikasi kerusakan jalan yang cepat dan akurat untuk mendukung pemeliharaan jaringan jalan.')
+SCORE            : 0.7439
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'teknik sipil / material konstruksi / rekayasa gempa')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'transportasi / teknik sipil – pengolahan citra – deep learning')
+SCORE            : 0.7742
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'perilaku beton agregat daur ulang pada beban seismik')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'deteksi kerusakan permukaan jalan menggunakan citra uav dan algoritma deep learning')
+SCORE            : 0.7153
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'eksperimen dengan pengujian tabel geser dinamis dan analisis numerik menggunakan model non-linear opensees')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'pengolahan citra yang diambil oleh uav, pra‐pembersihan (koreksi geometrik dan normalisasi radiometrik), dan klasifikasi menggunakan jaringan saraf konvolusional resnet‐50.')
+SCORE            : 0.7434
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'pengujian spesimen pada tabel geser dinamis sesuai standar astm e2126 dan simulasi numerik pada spektrum frekuensi 1-5 hz')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', '- pengukuran akurasi klasifikasi (93,2 %) dan f1‐score (0,91) pada data uji independen.- validasi lapangan pada jalan provinsi dengan membandingkan hasil otomatis terhadap inspeksi manual, menghasilkan korespondensi 87 %.')
+SCORE            : 0.7831
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'beton dengan 30% ra menurunkan defleksi puncak sebesar 15%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+SCORE            : 0.7657
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'beton dengan 30% ra meningkatkan disipasi energi sebesar 10%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'implementasi sistem real‐time memungkinkan penentuan prioritas perbaikan berdasarkan indeks kerusakan, sehingga mempercepat alokasi anggaran pemeliharaan jalan.')
+SCORE            : 0.7374
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'beton dengan 50% ra menurunkan kapasitas beban maksimum sebesar 12%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+SCORE            : 0.7619
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'campuran 50% ra tetap memenuhi persyaratan kode.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+SCORE            : 0.8066
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'penggunaan ra hingga 30% direkomendasikan untuk struktur tahan gempa.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+SCORE            : 0.7527
+--------------------------------------------------
+GT               : ('kebutuhan material konstruksi berkelanjutan', 'mendorong', 'penggunaan agregat daur ulang (ra)')
+BEST MATCH PRED  : ('prioritas perbaikan', 'mempercepat', 'alokasi anggaran pemeliharaan')
+SCORE            : 0.5107
+--------------------------------------------------
+GT               : ('penggunaan agregat daur ulang (ra)', 'dalam', 'beton')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.4591
+--------------------------------------------------
+GT               : ('penggunaan agregat daur ulang (ra)', 'memiliki dampak terhadap', 'respons seismik yang belum jelas')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.4236
+--------------------------------------------------
+GT               : ('penelitian eksperimental', 'membandingkan', 'campuran beton kontrol')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', '- pengukuran akurasi klasifikasi (93,2 %) dan f1‐score (0,91) pada data uji independen.- validasi lapangan pada jalan provinsi dengan membandingkan hasil otomatis terhadap inspeksi manual, menghasilkan korespondensi 87 %.')
+SCORE            : 0.6039
+--------------------------------------------------
+GT               : ('penelitian eksperimental', 'membandingkan', 'campuran beton 30% ra')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'implementasi sistem real‐time memungkinkan penentuan prioritas perbaikan berdasarkan indeks kerusakan, sehingga mempercepat alokasi anggaran pemeliharaan jalan.')
+SCORE            : 0.5991
+--------------------------------------------------
+GT               : ('penelitian eksperimental', 'membandingkan', 'campuran beton 50% ra')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model cnn resnet‐50 berhasil mengklasifikasikan kerusakan jalan dengan akurasi 93,2 % dan f1‐score 0,91.')
+SCORE            : 0.6415
+--------------------------------------------------
+GT               : ('campuran beton kontrol', 'menggunakan', '100% agregat alami')
+BEST MATCH PRED  : ('metodologi', 'menggunakan', 'cnn resnet‐50')
+SCORE            : 0.5170
+--------------------------------------------------
+GT               : ('campuran beton', 'memiliki', 'rasio air-semen 0,45')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'normalisasi radiometrik')
+SCORE            : 0.5105
+--------------------------------------------------
+GT               : ('spesimen', 'diuji pada', 'tabel geser dinamis')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.5684
+--------------------------------------------------
+GT               : ('tabel geser dinamis', 'sesuai dengan', 'standar astm e2126')
+BEST MATCH PRED  : ('model', 'mencapai', 'f1‐score 0, 91 pada data uji independen')
+SCORE            : 0.5247
+--------------------------------------------------
+GT               : ('analisis numerik', 'menggunakan', 'model non-linear opensees')
+BEST MATCH PRED  : ('metodologi', 'menggunakan', 'cnn resnet‐50')
+SCORE            : 0.5796
+--------------------------------------------------
+GT               : ('pengujian', 'dilakukan pada', 'spektrum frekuensi 1-5 hz')
+BEST MATCH PRED  : ('validasi lapangan', 'dilakukan pada', 'jalan provinsi')
+SCORE            : 0.6358
+--------------------------------------------------
+GT               : ('campuran beton 30% ra', 'menunjukkan', 'penurunan defleksi puncak sebesar 15%')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.4535
+--------------------------------------------------
+GT               : ('campuran beton 30% ra', 'menunjukkan', 'peningkatan disipasi energi 10%')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'normalisasi radiometrik')
+SCORE            : 0.3957
+--------------------------------------------------
+GT               : ('peningkatan disipasi energi 10%', 'dibandingkan dengan', 'campuran beton kontrol')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.4121
+--------------------------------------------------
+GT               : ('campuran beton 50% ra', 'menurunkan', 'kapasitas beban maksimum 12%')
+BEST MATCH PRED  : ('prioritas perbaikan', 'mempercepat', 'alokasi anggaran pemeliharaan')
+SCORE            : 0.3730
+--------------------------------------------------
+GT               : ('campuran beton 50% ra', 'memenuhi', 'persyaratan kode')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.5133
+--------------------------------------------------
+GT               : ('hasil', 'mendukung', 'penggunaan agregat daur ulang (ra)')
+BEST MATCH PRED  : ('penelitian', 'mengusulkan', 'metodologi pengolahan citra uav')
+SCORE            : 0.5176
+--------------------------------------------------
+GT               : ('penggunaan agregat daur ulang (ra)', 'hingga', '30%')
+BEST MATCH PRED  : ('model', 'mencapai', 'akurasi klasifikasi 93, 2 %')
+SCORE            : 0.4781
+--------------------------------------------------
+GT               : ('agregat daur ulang (ra)', 'dalam', 'struktur tahan gempa')
+BEST MATCH PRED  : ('proses pra‐pembersihan', 'meliputi', 'koreksi geometrik')
+SCORE            : 0.4393
+--------------------------------------------------
+PRECISION : 0.2381
+RECALL    : 0.2000
+F1 SCORE  : 0.2174
+================================================================================
+
+================================================================================
+ID: 1073
+GT               : ('penelitian', 'memiliki masalah', 'ketidakpastian produksi energi terbarukan memerlukan metode peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.')
+BEST MATCH PRED  : ('penelitian', 'memiliki masalah', 'ketidakpastian produksi energi terbarukan memerlukan peramalan yang akurat untuk mengoptimalkan operasi jaringan listrik.')
+SCORE            : 0.9982
+--------------------------------------------------
+GT               : ('penelitian', 'bertopik', 'machine learning / energi terbarukan / time series forecasting')
+BEST MATCH PRED  : ('penelitian', 'bertopik', 'energi terbarukan • peramalan time series • machine learning • automl')
+SCORE            : 0.9481
+--------------------------------------------------
+GT               : ('penelitian', 'berjudul', 'automl untuk peramalan time series energi terbarukan')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'automl untuk peramalan time series energi terbarukan')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan metodologi', 'kerangka automl dengan eksplorasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima) serta optimasi hyperparameter menggunakan bayesian optimization')
+BEST MATCH PRED  : ('penelitian', 'menggunakan metodologi', 'kerangka automl yang secara otomatis mengekplorasi kombinasi preprocessing, feature engineering, dan algoritma (prophet, lstm, arima); pencarian hyperparameter menggunakan bayesian optimization.')
+SCORE            : 0.9729
+--------------------------------------------------
+GT               : ('penelitian', 'menggunakan sumber data', 'data time series panel dari 12 sumber energi di indonesia selama lima tahun')
+BEST MATCH PRED  : ('penelitian', 'menggunakan sumber data', 'data time series panel dari 12 sumber energi di indonesia selama lima tahun.')
+SCORE            : 0.9973
+--------------------------------------------------
+GT               : ('penelitian', 'dievaluasi menggunakan', 'evaluasi menggunakan metrik mae dan rmse serta perbandingan dengan model baseline arima')
+BEST MATCH PRED  : ('penelitian', 'dievaluasi menggunakan', 'evaluasi performa model dengan metrik mae dan rmse; perbandingan dengan model baseline arima; pengukuran peningkatan 18 % dan pengurangan waktu eksperimen sebesar 35 % melalui bayesian optimization.')
+SCORE            : 0.9145
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'model hybrid lstm-prophet mencapai mae sebesar 0.032 mw.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model hybrid lstm‐prophet terpilih mencapai mae 0.032 mw.')
+SCORE            : 0.9922
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'performa meningkat 18% dibandingkan model baseline arima.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'model terpilih memperbaiki akurasi sebesar 18 % dibandingkan baseline arima.')
+SCORE            : 0.9254
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'bayesian optimization mengurangi waktu eksperimen hingga 35%.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'pencarian hyperparameter dengan bayesian optimization mengurangi waktu eksperimen hingga 35 %.')
+SCORE            : 0.9582
+--------------------------------------------------
+GT               : ('penelitian', 'menghasilkan', 'automl efektif mempercepat deployment model peramalan energi yang handal.')
+BEST MATCH PRED  : ('penelitian', 'menghasilkan', 'automl terbukti dapat mempercepat deployment model peramalan energi yang handal.')
+SCORE            : 0.9942
+--------------------------------------------------
+GT               : ('ketidakpastian produksi energi terbarukan', 'memerlukan', 'peramalan yang akurat')
+BEST MATCH PRED  : ('produksi energi terbarukan', 'memerlukan', 'peramalan yang akurat')
+SCORE            : 0.9223
+--------------------------------------------------
+GT               : ('peramalan yang akurat', 'untuk mengoptimalkan', 'operasi jaringan listrik')
+BEST MATCH PRED  : ('peramalan yang akurat', 'diperlukan untuk', 'mengoptimalkan operasi jaringan listrik')
+SCORE            : 0.8171
+--------------------------------------------------
+GT               : ('studi', 'mengembangkan', 'kerangka automl')
+BEST MATCH PRED  : ('penelitian', 'berjudul', 'automl untuk peramalan time series energi terbarukan')
+SCORE            : 0.7003
+--------------------------------------------------
+GT               : ('kerangka automl', 'mengeksplorasi', 'preprocessing')
+BEST MATCH PRED  : ('kerangka automl', 'mengembangkan', 'kombinasi preprocessing, feature engineering, dan algoritma')
+SCORE            : 0.7453
+--------------------------------------------------
+GT               : ('kerangka automl', 'mengeksplorasi', 'feature engineering')
+BEST MATCH PRED  : ('kerangka automl', 'mengembangkan', 'kombinasi preprocessing, feature engineering, dan algoritma')
+SCORE            : 0.7724
+--------------------------------------------------
+GT               : ('kerangka automl', 'mengeksplorasi', 'algoritma (prophet, ltsm, arima)')
+BEST MATCH PRED  : ('kerangka automl', 'mengembangkan', 'kombinasi preprocessing, feature engineering, dan algoritma')
+SCORE            : 0.7180
+--------------------------------------------------
+GT               : ('data time series panel', 'mencakup', '12 sumber energi di indonesia')
+BEST MATCH PRED  : ('data time series panel', 'terdiri dari', '12 sumber energi di indonesia selama lima tahun')
+SCORE            : 0.9535
+--------------------------------------------------
+GT               : ('data time series panel', 'mencakup periode', 'lima tahun')
+BEST MATCH PRED  : ('data time series panel', 'terdiri dari', '12 sumber energi di indonesia selama lima tahun')
+SCORE            : 0.5777
+--------------------------------------------------
+GT               : ('evaluasi', 'menggunakan', 'mae')
+BEST MATCH PRED  : ('evaluasi', 'menggunakan', 'mae')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('evaluasi', 'menggunakan', 'rmse')
+BEST MATCH PRED  : ('evaluasi', 'menggunakan', 'rmse')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('model hybrid lstm-prophet', 'adalah', 'model terpilih')
+BEST MATCH PRED  : ('model terpilih (hybrid lstm‐prophet)', 'mencapai', 'mae 0.032 mw')
+SCORE            : 0.6507
+--------------------------------------------------
+GT               : ('model hybrid lstm-prophet', 'mencapai', 'mae 0.032 mw')
+BEST MATCH PRED  : ('model terpilih (hybrid lstm‐prophet)', 'mencapai', 'mae 0.032 mw')
+SCORE            : 0.9789
+--------------------------------------------------
+GT               : ('model hybrid lstm-prophet', 'memperbaiki', '18% dari model baseline arima')
+BEST MATCH PRED  : ('model terpilih', 'memperbaiki', '18 % dibandingkan model baseline arima')
+SCORE            : 0.7966
+--------------------------------------------------
+GT               : ('proses pencarian hyperparameter', 'menggunakan', 'bayesian optimization')
+BEST MATCH PRED  : ('proses pencarian hyperparameter', 'menggunakan', 'bayesian optimization')
+SCORE            : 1.0000
+--------------------------------------------------
+GT               : ('bayesian optimization', 'mengurangi', 'waktu eksperimen hingga 35 persen')
+BEST MATCH PRED  : ('bayesian optimization', 'mengurangi', 'waktu eksperimen hingga 35 %')
+SCORE            : 0.9986
+--------------------------------------------------
+GT               : ('automl', 'memiliki potensi dalam mempercepat', 'deployment model peramal energi yang handal')
+BEST MATCH PRED  : ('hasil', 'menegaskan potensi', 'automl dalam mempercepat deployment model peramalan energi yang handal')
+SCORE            : 0.6580
+--------------------------------------------------
+PRECISION : 0.8333
+RECALL    : 0.7692
+F1 SCORE  : 0.8000
+================================================================================
+
+
+SUMMARY
+================================================================================
+triple_precision: 0.7582
+triple_recall: 0.6716
+triple_f1: 0.7080
+redundancy: 0.0364
+node_precision: 0.7115
+node_recall: 0.7509
+node_f1: 0.7292
+edge_precision: 0.8608
+edge_recall: 0.8630
+edge_f1: 0.8602

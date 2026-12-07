@@ -1,0 +1,82 @@
+[
+  {
+    "id": 294,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | install | aplikasi FitLife\n- Aku | ikut | tantangan 10k steps tiap hari\n- Hari pertama | mencapai | 7k steps\n- Aku | merasakan | energi naik\n- Aku | berjalan keliling | kantor\n- Aktivitas berjalan | dilakukan saat | istirahat kerja\n- Aku | menyukai | challenge\n[Topik Utama]\nPengalaman menggunakan aplikasi FitLife dan mengikuti tantangan langkah harian untuk meningkatkan aktivitas fisik\n[Sentimen]\n- Positif: penulis merasa energi meningkat dan menunjukkan antusiasme terhadap challenge"
+  },
+  {
+    "id": 996,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | menonton | debat\n- debat | terkait dengan | #Pilpres2024\n- Aku | menggunakan | Zoom\n- Aku | menonton bersama | teman\n- Kandidat A | membahas | ekonomi\n- Kandidat A | berbicara | ngelantur\n- @KPU | harus mengatur | waktu\n- waktu | dengan | lebih adil\n- waktu | mempengaruhi | panggung\n[Topik Utama]\nPengalaman menonton debat Pilpres 2024 dan opini tentang performa kandidat serta pengaturan waktu oleh KPU\n[Sentimen]\n- Positif: penulis merasa debat seru\n- Negatif: penulis menilai Kandidat A berbicara ngelantur\n- Negatif: penulis mengkritik pengaturan waktu oleh KPU"
+  },
+  {
+    "id": 955,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | mendapatkan | order GoFood\n- driver | nyasar ke | kantor pos\n- driver | terlambat | 30 menit\n- makanan | dalam kondisi | panas\n- pelanggan | tetap | senyum\n[Topik Utama]\nPengalaman keterlambatan pengiriman GoFood akibat driver tersesat namun pelanggan tetap puas karena makanan masih panas\n[Sentimen]\n- Negatif: keterlambatan pengiriman karena driver nyasar\n- Positif: makanan masih panas dan pelanggan tetap senyum"
+  },
+  {
+    "id": 656,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | pulang dari | Pantai Kuta\n- Pantai Kuta | di | Bali\n- cuaca | dalam kondisi | cerah\n- pasir putih | memiliki kondisi | halus\n- ombak | cocok untuk | surfing\n- @BaliTourism | memberikan | info spot tersembunyi\n- info spot tersembunyi | membuat | tidak rame\n[Topik Utama]\nPengalaman liburan di Pantai Kuta Bali dengan kondisi pantai yang menyenangkan dan tidak terlalu ramai berkat rekomendasi spot tersembunyi\n[Sentimen]\n- Positif: penulis menikmati cuaca, kondisi pantai, dan suasana yang tidak ramai"
+  },
+  {
+    "id": 337,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | menonton | live streaming\n- live streaming | tentang | final Olimpiade Beijing 2024\n- Kento Momota | bermain di | final Olimpiade Beijing 2024\n- Kento Momota | melawan | anak muda\n- Kento Momota | dengan | stamina luar biasa\n[Topik Utama]\nPengalaman menonton final Olimpiade Beijing 2024 dan kekaguman terhadap performa Kento Momota\n[Sentimen]\n- Positif: penulis kagum terhadap performa dan stamina Kento Momota"
+  },
+  {
+    "id": 232,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- ChatGPT | masuk | kelas bahasa Indonesia\n- guru | menggunakan | @OpenAI API\n- @OpenAI API | untuk membantu | koreksi tugas\n- murid | merasa | senang\n- murid | merasa | takut\n- AI | berpotensi menggantikan | guru\n[Topik Utama]\nPenggunaan ChatGPT dan OpenAI API dalam pembelajaran bahasa Indonesia serta reaksi murid terhadap kehadiran AI\n[Sentimen]\n- Positif: murid senang dengan bantuan AI dalam koreksi tugas\n- Negatif: ada kekhawatiran AI akan menggantikan guru"
+  },
+  {
+    "id": 684,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | mengikuti | workshop\n- workshop | di | @AccelerateID\n- workshop | pada | minggu lalu\n- mentor | memberikan | insight\n- insight | tentang | product-market fit\n- ruang | memiliki kondisi | sempit\n- vibe | memiliki kondisi | inspiratif\n[Topik Utama]\nPengalaman mengikuti workshop di AccelerateID dengan insight tentang product-market fit serta suasana acara\n[Sentimen]\n- Positif: mentor memberikan insight yang bermanfaat dan suasana inspiratif\n- Negatif: ruang workshop sempit"
+  },
+  {
+    "id": 995,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | membuat | playlist 'Travel Asia'\n- playlist 'Travel Asia' | di | Spotify\n- playlist 'Travel Asia' | berisi | lagu tradisional Thailand\n- playlist 'Travel Asia' | berisi | lagu tradisional Vietnam\n- playlist 'Travel Asia' | berisi | lagu tradisional Malaysia\n- playlist 'Travel Asia' | berisi | hits K-pop terbaru\n- lagu | membuat jadi terbayang | liburan di Bangkok\n- lagu | membuat jadi terbayang | liburan di Seoul\n[Topik Utama]\nEksperimen membuat playlist bertema Travel Asia di Spotify yang membangkitkan suasana liburan ke berbagai negara Asia\n[Sentimen]\n- Positif: penulis menikmati playlist dan merasa terinspirasi suasana liburan"
+  },
+  {
+    "id": 897,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Squid Game | menjadi | ikon\n- All of Us Are Dead | termasuk dalam | drama Korea\n- All of Us Are Dead | membuat | penonton deg-degan\n- kualitas produksi | menjadi | semakin tinggi\n[Topik Utama]\nPerbandingan popularitas dan kualitas drama Korea seperti Squid Game dan All of Us Are Dead serta peningkatan kualitas produksinya\n[Sentimen]\n- Positif: penulis mengapresiasi kualitas produksi dan efek menegangkan dari drama Korea"
+  },
+  {
+    "id": 984,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | menghadiri | konser\n- konser | menampilkan | @StrayKidsOfficial\n- konser | di | Gelora Bung Karno\n- konser | memiliki | vibe\n- konser | memiliki | stage lighting\n- konser | memiliki | fan chant\n- @StrayKidsOfficial | menyanyikan | Back Door\n- Back Door | dinyanyikan bersama | penonton\n[Topik Utama]\nPengalaman menghadiri konser Stray Kids di Gelora Bung Karno dengan suasana meriah dan momen berkesan saat menyanyikan Back Door bersama penonton\n[Sentimen]\n- Positif: penulis sangat menikmati konser dan menilai pengalaman tersebut sangat berkesan serta worth it"
+  },
+  {
+    "id": 347,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Marvel | merilis | Guardians of the Galaxy Vol. 4\n- Guardians of the Galaxy Vol. 4 | memiliki | visual memukau\n- Guardians of the Galaxy Vol. 4 | memiliki | humor\n- Guardians of the Galaxy Vol. 4 | memiliki | ending\n- ending | bersifat | cliffhanger\n- aku | menunggu | sequel selanjutnya\n[Topik Utama]\nTanggapan terhadap film Guardians of the Galaxy Vol. 4 dari Marvel termasuk visual, humor, dan ending yang menggantung\n[Sentimen]\n- Positif: penulis mengapresiasi visual dan humor film\n- Netral: penulis menyebut ending cliffhanger sebagai catatan tanpa penilaian ekstrem\n- Positif: penulis antusias menunggu sequel selanjutnya"
+  },
+  {
+    "id": 651,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | mencoba | ramen\n- ramen | di | warung baru @RamenJakarta\n- kuah | memiliki rasa | legit\n- ramen | memiliki tingkat | pedas yang pas\n- ramen | memiliki | topping chashu lembut\n- jakarta | memiliki | spot ramen\n- spot ramen | mengingatkan pada | Jepang\n[Topik Utama]\nPengalaman mencoba ramen di warung baru di Jakarta dengan rasa yang autentik seperti di Jepang\n[Sentimen]\n- Positif: penulis sangat puas dengan rasa ramen dan merekomendasikan untuk pecinta kuliner"
+  },
+  {
+    "id": 527,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- aku | merasa | kecewa\n- kecewa | terhadap | keputusan MA\n- keputusan MA | terkait dengan | sengketa tanah\n- sengketa tanah | di | Bandung\n- keputusan MA | menguatkan | hak pengembang\n- warga setempat | tinggal selama | puluhan tahun\n- keputusan MA | dianggap tidak memberikan | keadilan\n- keputusan MA | dianggap melindungi | korporasi\n[Topik Utama]\nKekecewaan terhadap keputusan Mahkamah Agung terkait sengketa tanah di Bandung yang dianggap merugikan warga dan menguntungkan pengembang\n[Sentimen]\n- Negatif: penulis kecewa terhadap keputusan MA yang dinilai tidak adil\n- Negatif: penulis menilai keputusan lebih berpihak pada pengembang/korporasi daripada warga"
+  },
+  {
+    "id": 863,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- BRT Surabaya | membuka | rute baru\n- rute baru | ke | Gubeng\n- penumpang | menunjukkan | antusias\n- jam operasional | belum | optimal\n- bus | terlambat | 15 menit\n- operator | diharapkan memperbaiki | jadwal\n[Topik Utama]\nPembukaan rute baru BRT Surabaya ke Gubeng disertai antusiasme penumpang namun masih ada masalah pada jam operasional dan ketepatan waktu\n[Sentimen]\n- Positif: penumpang antusias terhadap rute baru\n- Negatif: jam operasional belum optimal dan bus sering terlambat"
+  },
+  {
+    "id": 44,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | mampir ke | perpustakaan SMP @SMPN12\n- perpustakaan SMP @SMPN12 | memiliki | suasana cozy\n- perpustakaan SMP @SMPN12 | memiliki | buku-buku baru\n- buku-buku baru | mencakup | novel sci-fi\n[Topik Utama]\nPengalaman mengunjungi perpustakaan SMP dengan suasana nyaman dan koleksi buku baru yang menarik\n[Sentimen]\n- Positif: penulis menikmati suasana perpustakaan dan tertarik dengan buku-buku yang tersedia"
+  },
+  {
+    "id": 631,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | menghadiri | konser @JakartaConcert\n- konser @JakartaConcert | berlangsung di | Senayan\n- konser @JakartaConcert | memiliki | vibe luar biasa\n- konser @JakartaConcert | memiliki | sound system yang mantap\n- penonton | menunjukkan | antusias\n- @RaisaOfficial | menjadi | guest appearance\n- guest appearance | membuat | malam makin epic\n- Aku | menantikan | tour selanjutnya\n[Topik Utama]\nPengalaman menghadiri konser di Senayan dengan suasana meriah dan penampilan tamu spesial Raisa\n[Sentimen]\n- Positif: penulis sangat menikmati konser dan antusias menunggu tour berikutnya"
+  },
+  {
+    "id": 798,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- perpustakaan Unpad | buka sampai | jam 22.00\n- kebijakan baru | mulai pada | minggu depan\n- kebijakan baru | memungkinkan bisa | belajar lebih lama\n[Topik Utama]\nInformasi tentang perpanjangan jam operasional perpustakaan Unpad yang memungkinkan mahasiswa belajar lebih lama\n[Sentimen]\n- Positif: penulis senang dengan kebijakan baru dan berterima kasih kepada admin"
+  },
+  {
+    "id": 189,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | meminjam uang melalui | platform P2P lending @LendMeID\n- platform P2P lending @LendMeID | menawarkan | suku bunga 8% per tahun\n- proses | berlangsung selama | 2 hari\n- pinjaman | digunakan untuk | renovasi rumah kecil-kecilan\n[Topik Utama]\nPengalaman menggunakan platform P2P lending untuk pinjaman dengan proses cepat serta pentingnya memilih borrower dengan reputasi baik\n[Sentimen]\n- Positif: proses cepat dan bunga jelas membuat platform terasa cocok digunakan\n- Netral: ada peringatan untuk berhati-hati dalam memilih borrower"
+  },
+  {
+    "id": 1002,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- Aku | melihat | program KUR 2024\n- program KUR 2024 | dari | @Kemenkeu\n- program KUR 2024 | memiliki | bunga 3%\n- program KUR 2024 | ditujukan untuk | UMKM\n- teman gue | membangun | kafe\n- kafe | berlokasi di | Surabaya\n- dana | digunakan sebagai | modal\n- dana | diharapkan cepat cair untuk | teman gue\n[Topik Utama]\nInformasi tentang program KUR 2024 dengan bunga rendah untuk UMKM serta harapan agar teman penulis mendapatkan pendanaan untuk usaha kafe\n[Sentimen]\n- Positif: penulis melihat program sebagai peluang emas bagi UMKM dan harapan dana cepat cair untuk mendukung usaha temannya"
+  },
+  {
+    "id": 706,
+    "Ground Truth": "[Entitas]\n[Relasi Antar Entitas]\n- tarif MRT Jakarta | mengalami | kenaikan\n- penumpang | harus membayar | tarif ekstra MRT Jakarta\n- tarif ekstra MRT Jakarta | berlaku untuk | tiap perjalanan\n[Topik Utama]\nKenaikan tarif MRT Jakarta dan pertanyaan mengenai kewajaran kenaikan tersebut\n[Sentimen]\n- Negatif: penulis terkejut dan keberatan dengan kenaikan tarif\n- Netral: penulis meminta pendapat orang lain tentang kewajaran kenaikan"
+  }
+]

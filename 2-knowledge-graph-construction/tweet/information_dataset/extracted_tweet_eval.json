@@ -1,0 +1,62 @@
+[
+  {
+    "id": 31,
+    "text": "[Entitas]\n- 35%\n- permasalahan hidup\n- offering\n- Saudi Aramco\n\n[Relasi Antar Entitas]\n- permasalahan hidup | dapat diselesaikan sebagian (35%) | dengan offering Saudi Aramco\n- offering | berasal dari | Saudi Aramco\n\n[Topik Utama]\nPengaruh penawaran (offering) dari Saudi Aramco dalam menyelesaikan sebagian masalah hidup.\n\n[Sentimen]\n- Positif: penulis menganggap offering dari Saudi Aramco dapat menyelesaikan 35 % permasalahan hidup."
+  },
+  {
+    "id": 32,
+    "text": "**[Entitas]**\n- 2 pelaku\n- publik\n- yang lain  \n\n**[Relasi Antar Entitas]**\n- 2 pelaku | muncul di | publik  \n- yang lain | tidak muncul di | publik  \n\n**[Topik Utama]**  \nPertanyaan/keluhan mengapa hanya dua pelaku yang muncul di publik dan menanyakan keberadaan pelaku‑pelaku lainnya.  \n\n**[Sentimen]**  \n- Negatif: Penulis mengungkapkan kekecewaan atau kemarahan karena hanya dua pelaku yang muncul di publik, sementara yang lain tidak terlihat."
+  },
+  {
+    "id": 33,
+    "text": "**[Entitas]**\n- Aku (pembicara implisit)\n- Rekan kerja\n- 2004 (tahun kelahiran)\n- 2005 (tahun kelahiran)\n- SMP\n\n**[Relasi Antar Entitas]**\n- Aku | bertemu | Rekan kerja\n- Rekan kerja | lahir pada | 2004\n- Rekan kerja | lahir pada | 2005\n- Rekan kerja | seharusnya masih di | SMP\n\n**[Topik Utama]**\nKejutan karena bertemu rekan kerja yang lahir pada tahun 2004‑2005, yang menurut penulis seharusnya masih berada di tingkat SMP.\n\n**[Sentimen]**\n- Netral: Penulis menyatakan keheranan/surprise tanpa mengekspresikan perasaan positif atau negatif yang kuat."
+  },
+  {
+    "id": 34,
+    "text": "**[Entitas]**\n- Aku\n- Ujan\n- Pohon\n- Anime\n\n**[Relasi Antar Entitas]**\n- Aku | mau | berada di bawah pohon\n- Aku | dipeluk dari belakang oleh | Anime\n- Ujan | terjadi | (kondisi saat kejadian)\n\n**[Topik Utama]**\nAku ingin beristirahat di bawah pohon saat hujan, namun tiba‑tiba dipeluk dari belakang oleh seorang karakter anime.\n\n**[Sentimen]**\n- Netral: Penulis hanya mendeskripsikan kejadian tanpa menyatakan penilaian positif atau negatif."
+  },
+  {
+    "id": 35,
+    "text": "**[Entitas]**\n- orang\n- konten kreator\n- kantoran\n- pabrik\n- jaman sekarang  \n\n**[Relasi Antar Entitas]**\n- orang | lebih pilih menjadi | konten kreator  \n- orang | lebih pilih daripada | kerja di kantoran  \n- orang | lebih pilih daripada | kerja di pabrik  \n- pilihan orang | dipengaruhi oleh | jaman sekarang  \n\n**[Topik Utama]**\nPreferensi orang masa kini untuk menjadi konten kreator dibandingkan bekerja di kantor atau pabrik.  \n\n**[Sentimen]**\n- Netral: Pernyataan menyampaikan observasi tentang pilihan karier tanpa mengekspresikan penilaian positif atau negatif."
+  },
+  {
+    "id": 36,
+    "text": "**[Entitas]**\n- Ayam no. 1  \n- Korea  \n- Jakarta  \n- Goblin (drakor)  \n- Crash Landing On You (drakor)  \n- Aku  \n\n**[Relasi Antar Entitas]**\n- Ayam no. 1 | berada di | Korea  \n- Ayam no. 1 | sekarang ada di | Jakarta  \n- Goblin & Crash Landing On You | memungkinkan | Aku bisa icip Ayam no. 1  \n- Aku | dapat icip | Ayam no. 1  \n\n**[Topik Utama]**  \nAyam no. 1 yang populer di Korea kini tersedia di Jakarta, dan penulis dapat mencicipinya berkat drama Korea *Goblin* serta *Crash Landing On You*.\n\n**[Sentimen]**  \n- **Positif**: Penulis mengekspresikan kegembiraan dan kepuasan karena dapat mencicipi ayam tersebut."
+  },
+  {
+    "id": 37,
+    "text": "**[Entitas]**\n- gw (penulis)\n- dangdut\n- soft power Indonesia\n- global\n- kita semua\n- musik negara (Indonesia)\n\n**[Relasi Antar Entitas]**\n- gw | berpendapat | dangdut bisa jadi soft power Indonesia untuk global  \n- kita semua | harus merayakan | dangdut  \n- dangdut | adalah | musik negara (Indonesia)\n\n**[Topik Utama]**  \nDangdut sebagai soft power Indonesia yang dapat memperkenalkan budaya Indonesia ke dunia serta ajakan untuk merayakan musik dangdut.\n\n**[Sentimen]**  \n- **Positif**: Penulis menyatakan keyakinan bahwa dangdut dapat menjadi kekuatan lunak (soft power) Indonesia secara global dan mengajak semua orang merayakannya, menunjukkan sikap mendukung dan antusias terhadap dangdut."
+  },
+  {
+    "id": 38,
+    "text": "**[Entitas]**  \n- Kuliah  \n- Kerja  \n- Menabung  \n- Kelangsungan hidup  \n- Belajar  \n- Relasi / friendship  \n- Fasilitas terjamin  \n- Fokus  \n\n**[Relasi Antar Entitas]**  \n- Kuliah | asik banget kalau tidak memikirkan | Kerja  \n- Kuliah | asik banget kalau tidak memikirkan | Menabung demi Kelangsungan hidup  \n- Fokus | diarahkan pada | Belajar  \n- Fokus | diarahkan pada | Membangun Relasi / friendship  \n- Relasi / friendship | dibangun dengan | Fasilitas terjamin  \n\n**[Topik Utama]**  \nKuliah yang menyenangkan ketika tidak dipikirkan tentang kerja atau menabung, dengan fokus pada belajar dan membangun relasi menggunakan fasilitas yang terjamin.  \n\n**[Sentimen]**  \n- **Positif**: Penulis menilai kuliah “asik banget” dan menekankan manfaat belajar serta membangun relasi dengan fasilitas terjamin.  \n- **Netral**: Penyebutan kerja, menabung, dan kelangsungan hidup tidak disertai penilaian emosional, hanya sebagai kondisi yang tidak dipikirkan."
+  },
+  {
+    "id": 39,
+    "text": "**[Entitas]**\n- #Knetz  \n- #SEAblings  \n- orang Indo  \n- orang Korea  \n- kita  \n\n**[Relasi Antar Entitas]**\n- #Knetz vs #SEAblings | bersaing dengan | #SEAblings  \n- orang Indo | memberikan | balesan (yang bikin ngakak)  \n- orang Korea | bersikap | ciyus2 (terlalu serius)  \n- kita | ingin | membuat orang lain kesel  \n- kita | tidak ingin | menang  \n\n**[Topik Utama]**  \nPertarungan/pertandingan antara #Knetz dan #SEAblings yang dianggap sangat menghibur, dengan reaksi lucu dari orang Indonesia dan komentar bahwa orang Korea terlalu serius; penulis menyatakan niat hanya untuk membuat lawan kesal, bukan untuk menang.\n\n**[Sentimen]**  \n- **Positif:** Penulis menganggap situasi #Knetz vs #SEAblings “bangke hiburan” dan balesan orang Indo “bikin ngakak”, menunjukkan rasa hiburan dan kesenangan.  \n- **Negatif:** Penulis menilai orang Korea “pada ciyus2 amat”, mengekspresikan ketidaksetujuan atau rasa kurang suka terhadap sikap terlalu serius mereka."
+  },
+  {
+    "id": 40,
+    "text": "**[Entitas]**  \n- Gue (penulis)  \n- Nyokap (ibu)  \n- Mama (ibu, disebut dalam kutipan)  \n- Tanah makam  \n- Sekeluarga  \n- Karawang  \n- Sepetak tanah  \n- Tempat pemakaman (tempat dimana kelak aku dimakamkan)  \n\n**[Relasi Antar Entitas]**  \n- Gue | berumur | belasan  \n- Nyokap | membeli | tanah makam  \n- Tanah makam | untuk | sekeluarga  \n- Nyokap | mengajak | sekeluarga | berangkat ke | Karawang  \n- Sekeluarga | melihat | sepetak tanah  \n- Sepetak tanah | menjadi | tempat pemakaman Aku  \n- Aku | merasa | aneh  \n\n**[Topik Utama]**  \nPengumuman pembelian tanah makam untuk keluarga dan perasaan tidak nyaman penulis saat melihat tempat pemakaman masa depannya di Karawang.  \n\n**[Sentimen]**  \n- Negatif: Penulis merasa aneh dan tidak nyaman dengan fakta bahwa tanah pemakaman sudah dibeli untuknya."
+  },
+  {
+    "id": 41,
+    "text": "**[Entitas]**  \n- Grok edit button  \n- techbros  \n- bubble (metafora)  \n- abuse use‑case (kasus penyalahgunaan)  \n- fitur (fitur AI)  \n- railguards (pengaman)  \n- user (pengguna)  \n- angka penggunaan fitur AI  \n- masyarakat  \n- AI  \n\n**[Relasi Antar Entitas]**  \n- Grok edit button | merupakan bukti | techbros lived in a bubble  \n- techbros | tidak memikirkan | abuse use‑case dari fiturnya  \n- techbros | tidak memiliki | railguards terhadap apa yang user minta  \n- techbros | memikirkan | cara meningkatkan angka penggunaan fitur AI  \n- peningkatan angka penggunaan fitur AI | memberi kesan | masyarakat sudah menerima AI  \n\n**[Topik Utama]**  \nKritik terhadap sikap techbros yang mengabaikan potensi penyalahgunaan fitur AI (seperti Grok edit button) dan hanya fokus pada peningkatan angka penggunaan untuk menampilkan bahwa masyarakat telah menerima AI.  \n\n**[Sentimen]**  \n- **Negatif**: Penulis mengkritik techbros karena tidak mempertimbangkan penyalahgunaan dan hanya mengejar angka penggunaan, menunjukkan ketidakpuasan terhadap pendekatan mereka."
+  },
+  {
+    "id": 42,
+    "text": "**[Entitas]**  \n- kucing  \n- cara makan kucing  \n- bentuk pakannya  \n- lidah  \n- bagian bawah lidah  \n- bibir/gigi  \n- anatomi mulut kucing  \n- breed tertentu  \n\n**[Relasi Antar Entitas]**  \n- cara makan kucing | tergantung pada | bentuk pakannya  \n- cara makan kucing | dibantu dengan | lidah  \n- cara makan kucing | ditarik dengan | bagian bawah lidah  \n- cara makan kucing | menggunakan | bibir/gigi  \n- anatomi mulut kucing (breed tertentu) | berhubungan dengan | bentuk pakannya  \n\n**[Topik Utama]**  \nVariasi cara kucing makan yang dipengaruhi oleh bentuk pakannya serta anatomi mulut (breed tertentu).  \n\n**[Sentimen]**  \n- Netral: Penulis hanya memberikan informasi tentang cara makan kucing tanpa mengekspresikan sikap positif atau negatif."
+  },
+  {
+    "id": 43,
+    "text": "**[Entitas]**  \n- Hidup  \n- Stress  \n- Tidak olahraga  \n- Kurang kena matahari  \n- Makan sembarangan  \n- Jarang doa atau meditasi  \n- Suka nunda‑nunda  \n- Jam tidur berantakan  \n- Kebanyakan scroll sosmed  \n- Tidak punya hobi atau passion  \n- Manajemen waktu yang buruk  \n- Jauh dari diri sendiri  \n\n**[Relasi Antar Entitas]**  \n- Hidup | mengalami | stress  \n- Stress | disebabkan oleh | tidak olahraga  \n- Stress | disebabkan oleh | kurang kena matahari  \n- Stress | disebabkan oleh | makan sembarangan  \n- Stress | disebabkan oleh | jarang doa atau meditasi  \n- Stress | disebabkan oleh | suka nunda‑nunda  \n- Stress | disebabkan oleh | jam tidur berantakan  \n- Stress | disebabkan oleh | kebanyakan scroll sosmed  \n- Stress | disebabkan oleh | tidak punya hobi atau passion  \n- Stress | disebabkan oleh | manajemen waktu yang buruk  \n- Stress | disebabkan oleh | jauh dari diri sendiri  \n\n**[Topik Utama]**  \nAlasan‑alasan yang membuat hidup menjadi stres.\n\n**[Sentimen]**  \n- Netral: Teks hanya menyajikan daftar penyebab stres tanpa mengekspresikan penilaian positif atau negatif terhadap entitas‑entitas tersebut."
+  },
+  {
+    "id": 44,
+    "text": "**[Entitas]**\n- suami istri penerima LPDP  \n- LPDP  \n- duit pajak  \n- Indonesia  \n- kaum ultra privileged penerima LPDP  \n- gue  \n- essay penerima LPDP  \n- publik  \n- mereka (merujuk pada penerima LPDP)\n\n**[Relasi Antar Entitas]**\n- duit pajak | dipakai untuk | suami istri penerima LPDP (model beginian)  \n- suami istri penerima LPDP | merendahkan | Indonesia  \n- suami istri penerima LPDP | merupakan | kaum ultra privileged penerima LPDP  \n- gue | mendukung | mempublikasikan essay penerima LPDP ke publik  \n- mempublikasikan essay penerima LPDP ke publik | memungkinkan | mengetahui hipokrit dan manipulatifnya mereka  \n\n**[Topik Utama]**  \nKritik terhadap suami istri penerima beasiswa LPDP yang dianggap menggunakan dana pajak secara tidak pantas, serta dukungan untuk mempublikasikan esai mereka agar dapat mengungkap hipokrisi dan manipulasi.\n\n**[Sentimen]**  \n- **Negatif**: Penulis menilai penerima LPDP sebagai ultra‑privileged, hipokrit, dan manipulatif, serta menganggap penggunaan dana pajak merendahkan Indonesia.  \n- **Positif**: Penulis mendukung publikasi esai penerima LPDP untuk mengungkap kebenaran."
+  },
+  {
+    "id": 45,
+    "text": "**[Entitas]**\n- Agnez\n- sumbu pendek\n- akun\n- followers (3 biji)\n- fanbase\n- “set up acc”\n- fans Agnez\n- artis lain\n- #intinyadeh (hashtag)\n\n**[Relasi Antar Entitas]**\n- Agnez | memiliki | sumbu pendek  \n- akun | memiliki | followers 3 biji  \n- akun | bukan | fanbase  \n- fanbase | biasanya memiliki | followers banyak  \n- akun yang merusak nama artis | disebut | “set up acc”  \n- “set up acc” | mengaku | fans Agnez  \n- fans Agnez | meremehkan | artis lain  \n\n**[Topik Utama]**  \nKritik terhadap akun dengan sedikit followers yang diperlakukan sebagai “set up acc”, serta tuduhan bahwa akun‑akun tersebut mengaku sebagai fans Agnez dan meremehkan artis lain, yang dianggap menjadi masalah besar bagi Agnez.\n\n**[Sentimen]**  \n- Negatif: Penulis mengkritik keras “set up acc” dan perilaku mereka yang menjelekkan artis lain serta menimbulkan masalah besar bagi Agnez."
+  }
+]
